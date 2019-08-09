@@ -1,0 +1,120 @@
+<style>
+  * { box-sizing: border-box; }
+
+  /* inherit height from window */
+  html, body { height: 100%; }
+
+  body { font-family: sans-serif; }
+
+  /* ---- grid ---- */
+  h1 {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+  .grid {
+    background: #f1f2f6;
+    height: 100%; /* inherit height from body */
+    width: 1020px;
+  }
+
+  /* clear fix */
+  .grid:after {
+    content: '';
+    display: block;
+    clear: both;
+  }
+
+  /* ---- .grid-item ---- */
+
+  .grid-item {
+    float: left;
+    width: 200px;
+    height: 200px;
+    background: #0D8;
+    border: 2px solid #333;
+    border-color: hsla(0, 0%, 0%, 0.7);
+  }
+
+  .video { background: #ffa502;}
+  .photos { background: #ff4757;}
+  .infographics { background: #70a1ff;}
+  .programs { background: #a29bfe;}
+  .articles { background: #fff;}
+
+  div.grid.media-tiles {
+    margin-top: 50px; 
+  }
+</style>
+
+
+<h1 id="explore">Explore Kazakhstan</h1>
+<div class="row mb-2">
+  <div class="col">
+      <div class="sortable">
+        <div class="menu justify-content-center mb-2">
+          <div class="item active usa-button" data-filter="*">All</div>
+          <div class="item usa-button" data-filter=".photos">Photos</div>
+          <div class="item usa-button" data-filter=".videos">Videos</div>
+          <div class="item usa-button" data-filter=".infographics">Infographics</div>
+          <div class="item usa-button" data-filter=".programs">Programs</div>
+          <div class="item usa-button" data-filter=".articles">Articles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="grid media-tiles">
+
+  {% for image in site.static_files %}
+    {% if image.path contains 'img/site-image/visitAlmaty' %}
+        <div class="grid-item photos">
+          <img src="{{ site.baseurl }}{{ image.path }}" alt="image" />
+        </div>
+    {% elsif image.path contains 'img/programs' %}
+    <div class="grid-item photos">
+      <img src="{{ site.baseurl }}{{ image.path }}" alt="image" />
+    </div>
+        <div class="grid-item programs">
+          <img src="{{ site.baseurl }}{{ image.path }}" alt="image" />
+        </div>
+    {% endif %}
+  {% endfor %}
+
+  <div class="grid-item grid-item--height2 infographics"></div>
+  <div class="grid-item grid-item--width2 video"></div>
+  <div class="grid-item photos"></div>
+  <div class="grid-item photos"></div>
+  <div class="grid-item programs"></div>
+  <div class="grid-item grid-item--width2 grid-item--height2"></div>
+  <div class="grid-item grid-item--width2 video"></div>
+  <div class="grid-item grid-item--width2 video"></div>
+  <div class="grid-item grid-item--height2 infographics"></div>
+  <div class="grid-item photos"></div>
+  <div class="grid-item programs"></div>
+  <div class="grid-item grid-item--width2"></div>
+  <div class="grid-item grid-item--height2 infographics"></div>
+  <div class="grid-item photos"></div>
+  <div class="grid-item photos"></div>
+  <div class="grid-item programs"></div>
+</div>
+
+<script
+  src="https://code.jquery.com/jquery-3.4.1.min.js"
+  integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
+  crossorigin="anonymous"></script>
+
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+<script>
+  // init Isotope
+  var $grid = $('.grid').isotope({
+    itemSelector: '.grid-item',
+    layoutMode: 'fitRows'
+  });
+  // filter items on button click
+  $('.menu').on( 'click', '.item', function() {
+    var filterValue = $(this).attr('data-filter');
+    $grid.isotope({ filter: filterValue });
+  });
+</script>

@@ -1,0 +1,95 @@
+<div id="infographic" class="map-modal">
+  <span class="map-close" id="map-modal-close">&times;</span>
+  <img class="map-modal-content" id="infographic-img">
+</div>
+
+<div id="mapid" style="height: 550px;"></div>
+
+<!-- oblasts data for map -->
+<script src="assets/js/kz-oblasts.js"></script>
+
+<script type="text/javascript">
+  var mapboxtoken = 'pk.eyJ1IjoidGhlb25lc2VhbiIsImEiOiJjang2b3NkcnEwMXhpM29reW16dTAxdmM3In0.o9IhW6n0P7hvqvngY0sy6A';
+  var geojson;
+  var kzmap = L.map('mapid', { zoomControl: false }).setView([48.5, 67.5], 5);
+  kzmap.doubleClickZoom.disable();
+  kzmap.scrollWheelZoom.disable();
+  kzmap.boxZoom.disable();
+  kzmap.keyboard.disable();
+
+  var modal = document.getElementById("infographic");
+  var modalImg = document.getElementById("infographic-img");
+  var span = document.getElementById("map-modal-close");
+
+  span.onclick = function() {
+    modal.style.display = "none";
+    document.getElementById('mapid').classList.remove('map-behind');
+  }
+
+  function overlay(feature) { // style for the oblasts overlay
+    return {
+      fillColor: '#3096AA',
+      weight: 1,
+      opacity: 1,
+      color: 'gray',
+      fillOpacity: 0.5
+    }
+  }
+
+  function highlightFeature(e) {
+    var layer = e.target;
+
+    layer.setStyle({
+        fillColor: '#06687B',
+        fillOpacity: 0.5
+    });
+
+    if (!L.Browser.ie && !L.Browser.opera && !L.Browser.edge) {
+        layer.bringToFront();
+    }
+
+    layer.bindTooltip(layer.feature.properties.NAME_1).openTooltip();
+
+  }
+
+  function resetHighlight(e) {
+      geojson.resetStyle(e.target);
+  }
+
+  function openModal(e) {
+    var country = e.target.feature.properties.NAME_1;
+    var graphic = "assets/img/project-images/oblasts-fdi/" + country.toLowerCase() + ".png"
+    if (imageExists(graphic)) {
+      modalImg.src = graphic;
+      modal.style.display = "block";
+      document.getElementById('mapid').classList.add('map-behind');
+    }
+  }
+
+  function imageExists(image_url){
+
+    var http = new XMLHttpRequest();
+
+    http.open('HEAD', image_url, false);
+    http.send();
+
+    return http.status != 404;
+
+}
+
+  function onEachFeature(feature, layer) { // handles all event listeners
+    layer.on({
+      mouseover: highlightFeature,
+      mouseout: resetHighlight,
+      click: openModal
+    });
+  }
+
+  L.tileLayer('https://api.tiles.mapbox.com/v4/{id}/{z}/{x}/{y}.png?access_token=' + mapboxtoken, {
+    id: 'mapbox.light',
+    attribution: '&copy; <a href="https://www.mapbox.com/about/maps/">Mapbox</a> | &copy; <a href="http://www.openstreetmap.org/copyright"> OpenStreetMap</a> | Content by <a href="https://trevian.xyz/">Trevian</a>',
+    maxZoom: 16
+  }).addTo(kzmap);
+
+  geojson = L.geoJson(oblasts, {style: overlay, onEachFeature: onEachFeature}).addTo(kzmap);
+</script>

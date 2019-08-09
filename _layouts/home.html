@@ -1,0 +1,124 @@
+---
+layout: default
+main:
+  class: usa-grid usa-section usa-content usa-layout-docs
+---
+
+
+<style>
+  * { box-sizing: border-box; }
+
+  /* inherit height from window */
+  html, body { height: 100%; }
+
+  body { font-family: sans-serif; }
+
+  /* ---- grid ---- */
+
+  .grid {
+    background: #f1f2f6;
+    width: 1020px;
+    height: 100%
+  }
+
+  /* clear fix */
+  .grid:after {
+    content: '';
+    display: block;
+    clear: both;
+  }
+
+  /* ---- .grid-item ---- */
+
+  .grid-item {
+    float: left;
+    width: 200px;
+    height: 200px;
+    background: #0D8;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+  }
+
+.video { background: #ffa502;
+  height: auto;
+  }
+.photos {
+  background: white;
+  height: auto;
+}
+.infographics {
+  background: white;
+  height: auto;
+}
+.programs { background: #a29bfe;
+  height: auto;
+  }
+.articles { background: #fff;
+  height: auto;
+}
+
+</style>
+
+{% include components/hero.html %}
+{% include components/3-cards.html %}
+ <!--
+  <div class="row mb-5">
+    <div class="col">
+<h1 id="explore">Explore Kazakhstan</h1>
+      <div class="sortable">
+        <div class="menu justify-content-center mb-2">
+          <div class="item active usa-button" data-filter="*">All</div>
+          <div class="item usa-button" data-filter=".photos">Photos</div>
+          <div class="item usa-button" data-filter=".videos">Videos</div>
+          <div class="item usa-button" data-filter=".infographics">Infographics</div>
+          <div class="item usa-button" data-filter=".programs">Programs</div>
+          <div class="item usa-button" data-filter=".articles">Articles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<div class="grid media-tiles">
+
+  {% for image in site.static_files %}
+    {% if image.path contains 'img/site-images/visitAlmaty' or image.path contains 'img/project-images/oblasts-fdi' or image.path contains 'img/infographics' or image.path contains 'img/programs' %}
+      {% if image.path contains 'img/site-images/visitAlmaty' %}
+        {% assign class = "photos" %}
+      {% elsif image.path contains 'img/project-images/oblasts-fdi' %}
+        {% assign class = "infographics" %}
+      {% elsif image.path contains 'img/infographics' %}
+        {% assign class = "infographics" %}
+      {% elsif image.path contains 'img/programs' %}
+        {% assign class = "programs" %}
+      {% endif %}
+
+        <div class="grid-item {{ class }}">
+          <img src="{{ site.baseurl }}{{ image.path }}" alt="image" />
+        </div>
+
+    {% endif %}
+  {% endfor %}
+
+</div>
+
+<script
+  src="https://code.jquery.com/jquery-3.4.1.min.js"
+  integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
+  crossorigin="anonymous"></script>
+
+<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+
+<script>
+  // init Isotope
+  var $grid = $('.grid').isotope({
+    itemSelector: '.grid-item',
+    layoutMode: 'fitRows'
+  });
+  // filter items on button click
+  $('.menu').on( 'click', '.item', function() {
+    var filterValue = $(this).attr('data-filter');
+    $grid.isotope({ filter: filterValue });
+  });
+</script>
+-->
+
+{{ content }}

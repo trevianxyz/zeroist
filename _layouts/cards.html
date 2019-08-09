@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="assets/kzassets/bootstrap.min.css">
+
+    {% include styles.html %}
+
+    {% include meta.html %}
+  </head>
+  <body>
+
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.3"></script>
+
+    <!-- top bar with logo and site title -->
+
+    <div id="topbar" class="topbar vw-100 shadow">
+      <div class="topbar-info shadow">
+        <a class="topbar-link" href="/">
+          <!--<img class="topbar-logo" src="assets/img/kz-favicon.png"> -->
+          {{ site.title }}
+        </a>
+      </div>
+    </div>
+
+    <!-- right sidebar: twitter, instagram, facebook, telegram [@mfa_kz] -->
+
+    <div id="sidebar" class="sidebar float-md-right d-none d-md-block bg-dark text-white p-3 ">
+      <span id="social-close" class="map-close d-none">&times;</span>
+      <div id="social-buttons" class="social-container">
+        <div class="social">
+          <button type="button" name="twitter" class="btn btn-primary d-block mx-auto btn-tw">
+            <i class="fab fa-twitter-square d-block pb-2"></i>@thezeroist
+          </button>
+        </div>
+        <div class="social">
+          <a href="https://instagram.com/mfa_kz" target="_blank">
+          <button type="button" name="instagram" class="btn btn-primary d-block mx-auto btn-ig">
+            <i class="fab fa-instagram d-block pb-2"></i>@mfa_kz
+          </button>
+          </a>
+        </div>
+        <div class="social">
+          <button type="button" name="facebook" class="btn btn-primary d-block mx-auto btn-fb">
+            <i class="fab fa-facebook-square d-block pb-2"></i>KazakhstanMFA
+          </button>
+          </div>
+        <div class="social">
+          <button type="button" name="telegram" class="btn btn-primary d-block mx-auto btn-tl">
+            <i class="fab fa-telegram d-block pb-2"></i>MFA Qazaqstan
+          </button>
+        </div>
+      </div>
+
+      <div id="slideout-container" class="d-inline">
+
+        <div id="social-embed-header" class="d-none social-embed">
+          <i id="soc-i" class="fab social-embed-header-icon"></i>
+          <span id="soc-t" class="social-embed-header-text"></span>
+        </div>
+
+        <div class="d-none social-embed mx-auto pt-3" id="twitter-container">
+          <a class="twitter-timeline" data-width="450" data-dnt="true" href="https://twitter.com/MFA_KZ?ref_src=twsrc%5Etfw">Tweets by MFA_KZ</a>
+          <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        </div>
+
+        <div class="d-none social-embed" id="instagram-container" style="font-size: 2em;">
+          Follow <a href="https://instagram.com/mfa_kz">@mfa_kz</a> on Instagram.
+        </div>
+
+        <div class="d-none social-embed mx-auto pt-3" id="facebook-container">
+          <div class="fb-page" data-href="https://www.facebook.com/KazakhstanMFA/" data-tabs="timeline" data-width="450" data-height="" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true"><blockquote cite="https://www.facebook.com/KazakhstanMFA/" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/KazakhstanMFA/">Ministry of Foreign Affairs, Republic of Kazakhstan</a></blockquote></div>
+        </div>
+
+        <div class="d-none social-embed mx-auto pt-3" id="telegram-container">
+          <script async src="https://telegram.org/js/telegram-widget.js?6" data-telegram-post="pressmfakz/3336" data-width="100%"></script>
+          <script async src="https://telegram.org/js/telegram-widget.js?6" data-telegram-post="pressmfakz/3335" data-width="100%"></script>
+          <script async src="https://telegram.org/js/telegram-widget.js?6" data-telegram-post="pressmfakz/3334" data-width="100%"></script>
+          <script async src="https://telegram.org/js/telegram-widget.js?6" data-telegram-post="pressmfakz/3333" data-width="100%"></script>
+        </div>
+      </div>
+    </div>
+
+    <!-- cards -->
+    <div id="content" class="container">
+
+      <!-- row of three cards: investment, economy, international initiatives -->
+      <div class="row">
+        <div class="col-md-4">
+          <a href="/investment">
+            <div class="card">
+              <img src="assets/sectors/fdi/img/Kazakhstan-growth-2.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Investment</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4 p-0">
+          <a href="/economy">
+            <div class="card">
+              <img src="assets/img/site-images/visitAlmaty/017.jpg" class="card-img-top" alt="...">
+              <div class="card-body text-white text-shadow">
+                <h3 class="card-title">Economy</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="/infographics">
+            <div class="card">
+              <img src="assets/img/infographics/KZ-Finland relations_V3.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Infographics</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- row of three cards: culture, tourism, regions -->
+      <div class="row">
+        <div class="col-md-4">
+          <a href="/culture">
+            <div class="card">
+              <video class="card-img-top" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
+                <source src="https://qazio.fra1.digitaloceanspaces.com/Nauryz.mp4" type="video/mp4">
+              </video>
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Culture</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4 p-0">
+          <a href="/tourism">
+            <div class="card">
+              <video class="card-img-top" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
+                <source src="https://qazio.fra1.digitaloceanspaces.com/turkestan.mp4" type="video/mp4">
+              </video>
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Tourism</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="/international-initiatives">
+            <div class="card">
+              <img src="assets/img/programs/theatomproject.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h3 class="card-title">Initiatives</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- row of two cards: photos, videos -->
+      <div class="row">
+        <div class="col-md-4 ml-auto card-2-l">
+          <a href="/photos">
+            <div class="card">
+              <img src="assets/img/site-images/visitAlmaty/15 2 Нурсултан DSC_9110--+.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Photos</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4 mr-auto pl-3 card-2-r">
+          <a href="/videos">
+            <div class="card">
+              <video class="card-img-top" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
+                <source src="https://qazio.fra1.digitaloceanspaces.com/astana-nur-sultan-fly-by-drone.mp4" type="video/mp4">
+              </video>
+              <div class="card-body">
+                <h3 class="card-title text-white text-shadow">Videos</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="band centered">
+    <img src="assets/img/site-images/band-blue.png" class="blue-band" type="image" />
+    </div>
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <script src="assets/kzassets/jquery-3.3.1.slim.min.js"></script>
+    <script src="assets/js/social.js"></script>
+
+  </body>
+</html>

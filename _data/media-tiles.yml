@@ -1,0 +1,5 @@
+media-tiles:
+  media-types:
+    - type: video
+      assets:
+      asset: "https://qazio.fra1.digitaloceanspaces.com/astana-nur-sultan-fly-by-drone.mp4"

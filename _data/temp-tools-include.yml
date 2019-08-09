@@ -1,0 +1,20 @@
+title: "Resources"
+tools:
+  - title: "Section Title"
+    body: "Each oblast or region of Kazakhstan holds unique opportunities for foreign investors. Kazakhstan is #28 in the 2019 World Bank’s Ease of Doing Business ranking and 31st on the World’s Bank Human Capital Development Index."
+    image: assets/img/project-images/oblast-map.png
+    action:
+      title: "See Map"
+      url: "/map"
+  - title: "Visualization Embeds"
+    body: "A collection of live embedded visualizations are available to the public for use in any website."
+    image: /assets/img/site-images/band-blue.png
+    action:
+      title: "Explore"
+      url: "https://www.qazaqstan.io/viz/"
+  - title: "Qazaqstan.io"
+    body: "A free-to-share collection of visualisations about the Republic of Kazakhstan."
+    image: /assets/img/eagle-sun.svg
+    action:
+      title: "Get Data"
+      url: "https://www.qazaqstan.io/"

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{{ content }}
+<div class="tile-grid">
+{% for image in site.static_files %}
+  {% if image.path contains page.filter-directory %}
+      <div class="tile-grid-item p-2">
+        <img src="{{ site.baseurl }}{{ image.path }}" alt="image" />
+      </div>
+  {% endif %}
+{% endfor %}
+</div>

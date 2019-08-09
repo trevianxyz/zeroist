@@ -1,0 +1,20 @@
+{% assign data = site.data.temp-tools-include %}
+
+<!-- <h1><span class="index-section">{{ data.title }}</span></h1> -->
+<div>
+    {% for tool in data.tools %}
+    {% capture toolImage %}{% include util/url.html url=tool.image %}{% endcapture %}
+    {% capture toolUrl %}{% include util/url.html url=tool.action.url %}{% endcapture %}
+
+    <div class="card card--big" onclick="location.href='{{ toolUrl }}';">
+        {% if tool.image %}<img class="card-img-top" src="{{ toolImage }}" >{% endif %}
+        <div class="card-body p-5">
+            <h3 class="card-title mt-4">{{ tool.title }}</h3>
+            <p class="card-text">{{ tool.body }}</p>
+            {% if tool.action %}<div class="text-right">
+                <a class="card-action" href="{{ toolUrl }}">{{ tool.action.title }}</a>
+            </div>{% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>

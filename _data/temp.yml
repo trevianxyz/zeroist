@@ -1,0 +1,20 @@
+pages:
+  - title: "Kassym-Jomart Tokayev took the Oath of Office"
+    desc: "Officially becomes the President of the Republic of Kazakhstan."
+    image: "//images.ctfassets.net/3u75lz35gn9w/RQgludkfyPRB6PkCFzXdG/0e9e167b39a8275e56e99877d5c5c1cc/tokayev-oath-carousel-slide.png"
+    action:
+      url: "http://www.akorda.kz/ru/speeches/internal_political_affairs/in_speeches_and_addresses/vystuplenie-kasym-zhomarta-tokaeva-na-oficialnoi-ceremonii-vstupleniya-v-dolzhnost-izbrannogo-prezidenta-respubliki-kazahstana"
+      title: "His Speech"
+  - title: "Economic Diplomacy to attract FDI"
+    desc: "Foreign Minister has a mandate to attract more FDI, and highlight Kazakhstan''s
+      success as an example for other nations to follow."
+    image: "//images.ctfassets.net/3u75lz35gn9w/4LpGcCkGbhII6uVrB87FOu/a5b228d4ed13df6a11b57e814f76737f/astanascape.jpg"
+    action:
+      url: " "
+      title: "Read More"
+  - title: "Kassym-Jomart Tokayev took the Oath of Office"
+    desc: "Officially becomes the President of the Republic of Kazakhstan."
+    image: "//images.ctfassets.net/3u75lz35gn9w/RQgludkfyPRB6PkCFzXdG/0e9e167b39a8275e56e99877d5c5c1cc/tokayev-oath-carousel-slide.png"
+    action:
+      url: "http://www.akorda.kz/ru/speeches/internal_political_affairs/in_speeches_and_addresses/vystuplenie-kasym-zhomarta-tokaeva-na-oficialnoi-ceremonii-vstupleniya-v-dolzhnost-izbrannogo-prezidenta-respubliki-kazahstana"
+      title: "His Speech"
