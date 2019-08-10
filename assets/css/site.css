@@ -62,7 +62,10 @@ a.topbar-link:visited {
 }
 
 .card-body {
-  padding: 5px 5px 5px 5px !important;
+  top: 200px;
+  z-index: 999;
+  right: 25px;
+  left: 25px;
   position: absolute;
 }
 
@@ -261,6 +264,19 @@ a.nav-link.dropdown-toggle:visited {
 .nav-link.dropdown-toggle {
   text-transform: uppercase;
   text-decoration: none;
+}
+
+span.carousel-header {
+  font-size: 5.5rem;
+font-family: 'Alegreya Sans SC', sans-serif;
+}
+
+.carousel-caption {
+  top: 200px;
+  z-index: 999;
+  right: 25px;
+  left: 25px;
+  font-weight: bold;
 }
 
 @media (min-width: 768px) {
