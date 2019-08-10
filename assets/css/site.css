@@ -70,13 +70,10 @@ a.topbar-link:visited {
   font-family: "Source Sans Pro", sans-serif;
 }
 
-@media (min-width: 768px) {
-  .container {
-    padding-top: 30px;
-    width: calc(100vw - 200px);
-    margin-left: 0px;
-  }
+.carousel-inner {
+  width: 90%;
 }
+
 
 .social {
   text-align: center;
@@ -141,7 +138,7 @@ a.topbar-link:visited {
 }
 
 .subpage-content {
-  margin-top: 80px;
+  margin-top: 0px;
 }
 
 .tile-grid {
@@ -243,4 +240,33 @@ a.social-link:visited {
 .social-embed-header-text {
   font-weight: bold;
   font-size: 1.5em;
+}
+
+.card-img-top {
+  padding: 20px;
+}
+
+.card-title {
+  z-index: 9999;
+}
+
+.card {
+  border: none !important;
+}
+
+a.nav-link.dropdown-toggle:visited {
+  color: #000;
+}
+
+.nav-link.dropdown-toggle {
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-top: 30px;
+    width: calc(100vw - 200px);
+    margin-left: 0px;
+  }
 }
