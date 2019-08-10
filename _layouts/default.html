@@ -10,10 +10,8 @@
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
 
-    <link rel="stylesheet" href="assets/kzassets/bootstrap.min.css">
-
+    <!--<link rel="stylesheet" href="assets/kzassets/bootstrap.min.css">-->
     {% include styles.html %}
-
     {% include meta.html %}
   </head>
   <body>
@@ -28,7 +26,9 @@
         </a>
       </div>
     </div>
-
+<div class="nav-links">
+  {% include components/nav.html %}
+</div>
     <div class="subpage-content w-75 mx-auto">
 
       <h1>{{ page.title }}</h1>
