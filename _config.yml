@@ -1,6 +1,9 @@
 title: thezeroist
 description:
 
+url: "https://trevianxyz.github.io"
+baseurl: "/zeroist"
+
 # GitHub information
 # This is used for adding an edit this page link to the footer
 github_info:
