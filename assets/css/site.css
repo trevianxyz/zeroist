@@ -294,6 +294,16 @@ font-family: 'Alegreya Sans SC', sans-serif;
   font-weight: bold;
 }
 
+img.beeka-pic {
+  border-radius: 50%;
+}
+
+div.header-title {
+  font-family: 'Volkhov', serif;
+  font-size: 2.25rem; 
+  padding-bottom: 10px;
+}
+
 @media (min-width: 768px) {
   .container {
     padding-top: 30px;
