@@ -64,7 +64,7 @@ a.nav-link.dropdown-toggle {
   text-align: center;
   position: relative;
   padding-left: 5px;
-  padding-right: 5px; 
+  padding-right: 5px;
 }
 
 .card-body {
@@ -81,7 +81,7 @@ a.nav-link.dropdown-toggle {
 
 .carousel-inner img {
   width: 100%;
-  max-width: 1150px;
+  max-width: 1085px;
 }
 
 
