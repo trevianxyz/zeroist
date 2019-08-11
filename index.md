@@ -6,3 +6,4 @@ layout: home
 {% include components/3-cards.html %}
 {% include components/card-deck-slider.html %}
 {% include components/jumbotron-hero.html %}
+{% include components/one-team-member.html %}
