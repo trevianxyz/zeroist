@@ -1,6 +1,5 @@
-pages:
-  - title: "Visit Kazakhstan"
-    desc: Explore the Great Steppe
+item:
+  - title: "7 Simple Ways To Reduce Kitchen Waste"
     image: "/assets/images/kz/visit-nur-sultan.jpg"
     action:
       url: https://kazakhstan.travel/
