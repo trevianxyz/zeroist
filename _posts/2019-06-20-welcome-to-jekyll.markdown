@@ -1,25 +1,20 @@
 ---
+permalink: "/easy-swaps-bathroom"
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "Easy Swaps to Reduce Waste in Your Bathroom"
 date:   2019-06-20 19:43:19 -0400
-categories: jekyll update
+subheading: "Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you."
+image: "assets/img/bathroom-swaps.jpg"
+categories: Bathroom
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+Small as it is, the bathroom can create a lot of trash!
 
-To add new posts, simply add a file in the `_posts` directory that follows the convention `YYYY-MM-DD-name-of-post.ext` and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+For commonly used bathroom products — like soaps and shampoos and cotton balls — there are so many high-quality, zero-waste alternatives to choose from, as well as easy do-it-yourself recipes. As a bonus, my hair and skin actually look and feel a lot better since I simplified my routine and started using more natural ingredients.
 
-Jekyll also offers powerful support for code snippets:
+Tackle bathroom swaps first by using up what products you currently have while looking for their zero waste replacements. As you replace items with more sustainable alternatives, your routine will really start to feel cleaner and waste free!
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+Here are some of my favorite bathroom swaps:
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+<img src="assets/img/tips-swaps/swaps-for-website-V33-4.jpg" class="responsive mx-auto" />
 
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+What are some of your favorite bathroom swaps?

@@ -1,0 +1,10 @@
+div.subheading {
+  font-style: italic;
+  font-size: 2.25rem;
+}
+
+.img-responsive {
+  width: 100%;
+  max-width: 750px;
+  height: auto;
+}
