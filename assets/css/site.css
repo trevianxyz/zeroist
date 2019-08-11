@@ -253,6 +253,12 @@ a.social-link:visited {
   padding: 20px;
 }
 
+img.card-img-top:hover {
+  opacity: .6;
+  transition: .5s ease;
+}
+
+
 .card-title {
   z-index: 9999;
 }
@@ -300,7 +306,7 @@ img.beeka-pic {
 
 div.header-title {
   font-family: 'Volkhov', serif;
-  font-size: 2.25rem; 
+  font-size: 2.25rem;
   padding-bottom: 10px;
 }
 
