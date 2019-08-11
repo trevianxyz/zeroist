@@ -63,6 +63,8 @@ a.nav-link.dropdown-toggle {
   width: 100%;
   text-align: center;
   position: relative;
+  padding-left: 5px;
+  padding-right: 5px; 
 }
 
 .card-body {
@@ -77,8 +79,9 @@ a.nav-link.dropdown-toggle {
   font-family: "Source Sans Pro", sans-serif;
 }
 
-.carousel-inner {
-  width: 90%;
+.carousel-inner img {
+  width: 100%;
+  max-width: 1150px;
 }
 
 

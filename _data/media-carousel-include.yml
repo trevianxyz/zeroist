@@ -1,18 +1,21 @@
-item:
+blogs:
   - title: "7 Simple Ways To Reduce Kitchen Waste"
-    image: "/assets/images/kz/visit-nur-sultan.jpg"
+    image: "/assets/img/bathroom-swaps.jpg"
     action:
-      url: https://kazakhstan.travel/
+      url: "/easy-swaps-bathroom"
       title: Read More
-  - title: "Do Business In Kazakhstan"
-    desc: "The Regions present FDI Opportunities"
-    image: "/assets/images/kz/invest-kazakh.png"
+  - title: "Zero Waste Cleaning Swaps"
+    image: "/assets/img/tips-swaps/AllPurposeCleaner1.png"
+    action:
+      url: "/cleaning-swaps"
+      title: "Read More"
+  - title: "Zero Waste Tips for Buying New Things"
+    image: "/assets/img/tips-swaps/BuySomethingNew.jpg"
+    action:
+      url: "/buy-something-new"
+      title: "Read More"
+  - title:
+    image: "/assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
       url: ""
-      title: "Read More"
-  - title: Kazakhstan 25 years NPT
-    desc: 'Kazakhstan stands for full and rigorous implementation of the NPT: 25 years of efforts and cooperation towards achieving a nuclear-free world'
-    image: "//images.ctfassets.net/3u75lz35gn9w/7KBTLvjatvaK38ePyR4jjT/92d55a66c06c7855cc60bb2238f6f9a7/25years_NPT.jpeg"
-    action:
-      url: "http://mfa.gov.kz/en/content-view/kazahstan-vystupaet-za-polnoe-i-neukosnitelnoe-vypolnenie-dnao-25-let-usilij-i-sotrudnicestva-v-dostizenii-bezadernogo-mira"
       title: "Read More"
