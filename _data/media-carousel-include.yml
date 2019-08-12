@@ -1,21 +1,21 @@
 blogs:
   - title: "7 Simple Ways To Reduce Kitchen Waste"
-    image: "/assets/img/bathroom-swaps.jpg"
+    image: "assets/img/bathroom-swaps.jpg"
     action:
       url: "/easy-swaps-bathroom"
       title: Read More
   - title: "Zero Waste Cleaning Swaps"
-    image: "/assets/img/tips-swaps/AllPurposeCleaner1.png"
+    image: "assets/img/tips-swaps/AllPurposeCleaner1.png"
     action:
       url: "/cleaning-swaps"
       title: "Read More"
   - title: "Zero Waste Tips for Buying New Things"
-    image: "/assets/img/tips-swaps/BuySomethingNew.jpg"
+    image: "assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
       url: "/buy-something-new"
       title: "Read More"
   - title:
-    image: "/assets/img/tips-swaps/BuySomethingNew.jpg"
+    image: "assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
       url: ""
       title: "Read More"
