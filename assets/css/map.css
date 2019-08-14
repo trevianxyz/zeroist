@@ -1,0 +1,55 @@
+#leafletmap-container,
+#leafletmap-popup {
+    padding: 0;
+    transition: width .25s;
+}
+
+.popup__container {
+    min-height: 100%;
+    padding: 0;
+    background-color: #E0E0E0;
+}
+
+.popup__img {
+    height: 15vh;
+    height: calc(15vh + 3vw);
+    background-size: cover;
+    background-position: top;
+    margin-bottom: 3rem;
+    background-color: #c23616;
+}
+
+.popup__heading,
+.popup__subheading,
+.popup__text {
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    margin: 1rem 3rem 0;
+}
+
+.popup__text {
+    font-size: 1.15em;
+    margin-bottom: 3rem;
+}
+
+.popup__subheading {
+    color: #c23616;
+    text-transform: uppercase;
+}
+
+.popup__heading {
+    color: #c23616;
+    margin-bottom: 3rem;
+}
+
+.popup__button {
+    display: inline-block;
+    margin-top: 2rem;
+
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 0.85em;
+    padding: 1rem 2rem;
+    background-color: #c23616;
+    color: #FFF !important;
+}

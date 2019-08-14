@@ -1,6 +1,7 @@
 ---
-title: FDI Map of Kazakhstan
+title: Map Search
 layout: page
+permalink: /map/
 ---
 
-{% include embeds/map.html %}
+{% include embeds/leafletmap.html data=site.data.locations %}

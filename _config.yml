@@ -4,6 +4,9 @@ description:
 url: "https://trevianxyz.github.io"
 baseurl: "/zeroist"
 
+mapbox:
+  token: 'pk.eyJ1IjoibWp6ZXJvaXN0IiwiYSI6ImNqemJxaXlkdzAwaDEzbG8zMWR6bWx1N20ifQ.315fGBLAIDL0mbw7KjW5YQ'
+
 # GitHub information
 # This is used for adding an edit this page link to the footer
 github_info:
