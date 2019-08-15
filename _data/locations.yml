@@ -3,13 +3,17 @@ lng: 4.8844743
 
 index:
   shop:
-    name: 'Shop'
-    icon: 'shopping-basket'
-    color: 'gray'
+    name: 'Kitchen & Gear'
+    icon: 'utensils'
+    color: 'black'
   eat:
     name: 'Eat'
-    icon: 'utensils'
-    color: 'red'
+    icon: 'carrot'
+    color: 'green'
+  bathCleaning:
+    name: 'Bath & Cleaning'
+    icon: 'bath'
+    color: 'orange'
   other:
     name: 'All'
     icon: 'circle'
@@ -29,7 +33,7 @@ markers:
     img: '/assets/img/map-ams/ecologish.JPG'
     name: "DIYS Soap"
     type: "Bath & Cleaning"
-    index: 'shop'
+    index: 'bathCleaning'
     desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
     url: "https://www.diysoap.nl/en/"
   - lat: 52.3837964
@@ -37,7 +41,7 @@ markers:
     img: '/assets/img/map-ams/ecologish.JPG'
     name: "Eco-Logisch"
     type: "Bath & Cleaning"
-    index: 'shop'
+    index: 'bathCleaning'
     desc: "Visit this warehouse-like store in West or their webshop to transform your home into an oasis of sustainability. Just about anything you need for maintaining your home in a sustainable way can be found here: compost bins, cleaning products, paint, laundry care, stationery, pet care, and a wide array of kitchen, personal care, and baby and child products are all on offer. They stock all the well-known brands like Ecover and Dr. Brommers, but also lots of harder-to-find items like menstrual cups and EcoEgg laundry eggs."
     url: "https://www.eco-logisch.nl/"
   - lat: 52.3785465
@@ -77,6 +81,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
+    index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
   - lat: 52.3786044
@@ -84,6 +89,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
+    index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
   - lat: 52.3741092
@@ -91,6 +97,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
+    index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
   - lat: 52.3740478
@@ -98,6 +105,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
+    index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
   - lat: 52.3522345
@@ -105,5 +113,6 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
+    index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
