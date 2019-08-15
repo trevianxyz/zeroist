@@ -51,3 +51,38 @@ markers:
     type: "Food"
     desc: "A fantastic addition to the Amsterdam zero-waste scene, Little Plant Pantry is a plant-based zero-waste wholefoods store on the charming and family-friendly Bosboom Toussaintstraat. With a focus on ethical consumerism and sustainability, owners Maria and Winter offer healthy, natural plant-based products and try to minimize waste by completely avoiding plastic, selling in bulk and finding compostable alternatives to traditional packaging. Sit down for a delicious coffee (with fresh homemade almond milk) and Winter will happily tell you all about it! Find here a wide range of cupboard staples including grains and legumes, loose leaf teas, dried fruits and seeds as well as oils, vinegars, and even Canadian maple syrup. They also sell a great range of zero-waste containers like mason jars and cotton bags, and their own-label brand of beauty and hygiene products – Winter Romanov. This is the place to go to get started on your zero-waste journey… and we’re sure you’ll be a regular in no time."
     url: "http://littleplantpantry.com/"
+  - lat: 52.3678471
+    lng: 4.9238546
+    img: '/assets/img/map-ams/odin.jpg'
+    name: "Odin Coöperatieve Supermarkt"
+    type: "Food"
+    desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
+    url: "https://www.odin.nl/"
+  - lat: 52.3786044
+    lng: 4.8481741
+    img: '/assets/img/map-ams/odin.jpg'
+    name: "Odin Coöperatieve Supermarkt"
+    type: "Food"
+    desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
+    url: "https://www.odin.nl/"
+  - lat: 52.3741092
+    lng: 4.8722228
+    img: '/assets/img/map-ams/odin.jpg'
+    name: "Odin Coöperatieve Supermarkt"
+    type: "Food"
+    desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
+    url: "https://www.odin.nl/"
+  - lat: 52.3740478
+    lng: 4.9354459
+    img: '/assets/img/map-ams/odin.jpg'
+    name: "Odin Coöperatieve Supermarkt"
+    type: "Food"
+    desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
+    url: "https://www.odin.nl/"
+  - lat: 52.3522345
+    lng: 4.8860284
+    img: '/assets/img/map-ams/odin.jpg'
+    name: "Odin Coöperatieve Supermarkt"
+    type: "Food"
+    desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
+    url: "https://www.odin.nl/"
