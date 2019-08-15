@@ -1,10 +1,35 @@
-#leafletmap-container,
-#leafletmap-popup {
+#leafletmap-close {
+    user-select: none;
+    cursor: pointer;
+    padding: 1.5rem;
+}
+
+#leafletmap-section {
+    position: relative;
+}
+
+#leafletmap-section > .col {
     padding: 0;
-    transition: width .25s;
+}
+
+#leafletmap-container, #leafletmap {
+    height: 100%;
+    transition: width .25s, flex .25s;
+}
+
+#leafletmap-popup {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
 }
 
 .popup__container {
+    position: relative;
+    overflow: hidden;
+}
+
+.popup {
     min-height: 100%;
     padding: 0;
     background-color: #E0E0E0;
@@ -52,4 +77,14 @@
     padding: 1rem 2rem;
     background-color: #c23616;
     color: #FFF !important;
+}
+
+.popup__container--visible .popup {
+    animation-name: popup-visibility;
+    animation-duration: .3s;
+}
+
+@keyframes popup-visibility {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
