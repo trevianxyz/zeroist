@@ -2,18 +2,22 @@ lat: 52.3793193
 lng: 4.8844743
 
 index:
-  shop:
+  kitchenGear:
     name: 'Kitchen & Gear'
     icon: 'utensils'
     color: 'black'
   eat:
-    name: 'Eat'
+    name: 'Eats'
     icon: 'carrot'
     color: 'green'
   bathCleaning:
     name: 'Bath & Cleaning'
     icon: 'bath'
-    color: 'orange'
+    color: 'red'
+  lifestyle:
+    name: 'Lifestyle'
+    icon: 'wine-glass-alt'
+    color: 'blue'
   other:
     name: 'All'
     icon: 'circle'
@@ -49,7 +53,7 @@ markers:
     img: '/assets/img/map-ams/DilleKamille.JPG'
     name: "Dille & Kamille"
     type: "Kitchen & Gear"
-    index: 'shop'
+    index: 'kitchenGear'
     desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
     url: "https://www.dille-kamille.nl"
   - lat: 52.3793193
@@ -116,3 +120,11 @@ markers:
     index: 'eat'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: "https://www.odin.nl/"
+  - lat: 52.3524094
+    lng: 4.8898065
+    img: '/assets/img/map-ams/studiojux.jpg'
+    name: "studio JUX"
+    type: "Lifestyle"
+    index: 'lifestyle'
+    desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
+    url: "https://studiojux.com/"
