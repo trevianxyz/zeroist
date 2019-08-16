@@ -58,7 +58,7 @@ marker = L.marker([{{ marker.lat }}, {{ marker.lng }}], {icon: icons['{{ marker.
 marker.on('click', function() {
     popup(true, `
 <div class="popup">
-    <div class="popup__img" style="background-image: url('{{ marker.img }}');"></div>
+    <div class="popup__img" style="background-image: url('{{ site.baseurl | append: marker.img }}');"></div>
     <h5 class="popup__subheading">{{ marker.type }}</h5>
     <h3 class="popup__heading">{{ marker.name }}</h3>
     <p class="popup__text">

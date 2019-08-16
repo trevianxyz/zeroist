@@ -122,7 +122,7 @@ markers:
     url: "https://www.odin.nl/"
   - lat: 52.3524094
     lng: 4.8898065
-    img: '/assets/img/map-ams/studiojux.jpg'
+    img: '/assets/img/map-ams/studioJUX.jpg'
     name: "studio JUX"
     type: "Lifestyle"
     index: 'lifestyle'
