@@ -319,4 +319,8 @@ div.header-title {
     width: calc(100vw - 200px);
     margin-left: 0px;
   }
+
+  .nav .dropdown:hover .dropdown-menu {
+    display: block;
+  }
 }
