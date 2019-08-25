@@ -263,6 +263,7 @@ img.card-img-top:hover {
 
 
 .card-title {
+  align-items: center;
   z-index: 9999;
 }
 
@@ -313,14 +314,37 @@ div.header-title {
   padding-bottom: 10px;
 }
 
-@media (min-width: 768px) {
-  .container {
+
+.cards3, .popular {
+flex-direction: row;
+}
+
+
+@media (max-width: 767.98px) {
+
+.cards3, .popular {
+flex-direction: column;
+}
+
+.container {
     padding-top: 30px;
     width: calc(100vw - 200px);
     margin-left: 0px;
   }
 
-  .nav .dropdown:hover .dropdown-menu {
+.nav .dropdown:hover .dropdown-menu {
     display: block;
   }
+
+.card-img-top {
+height: 60% !important;
+}
+
+
+.card-title {
+  align-items: flex-start;
+  z-index: 9999;
+}
+
+
 }

@@ -1,14 +1,14 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
 
-<div class="d-flex flex-column">
   <div class="header-text text-center">Popular on The Zeroist</div>
+<div class="d-flex popular">
    <div class="d-flex justify-content-center customer-logos slider">
      {% for item in site.data.media-carousel-include.blogs %}
-     <div class="col-3">
+
     <div class="slide">
       <a href="{{ item.action.url }}"> <img src="{{ item.image }}"> </a>
     </div>
-    </div>
+
   {% endfor %}
    </div>
 </div>

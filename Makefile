@@ -1,11 +1,14 @@
+.PHONY: start build install clean
 
-start:
+start: install
 	bundle exec jekyll serve --config _config.yml,_config-dev.yml
 
-build:
+build: install
 	bundle exec jekyll build --config _config.yml,_config-dev.yml
 
-install:
+install: Gemfile
+
+Gemfile:
 	bundle install
 
 clean:
