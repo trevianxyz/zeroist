@@ -9,7 +9,7 @@ img:
 
 ### [On the go](http://thezeroist.com/category/on-the-go/) <br>
 [Kitchen](http://thezeroist.com/category/kitchen) <br>
-[Bathroom](http://thezeroist.com/category/kitchen) <br>
+[Bathroom](http://thezeroist.com/category/bathroom) <br>
 [Bath & Beauty](http://thezeroist.com/category/bath-beauty/) <br>
 [Cleaning](http://thezeroist.com/category/cleaning) <br>
 [Food](http://thezeroist.com/category/food) <br>
