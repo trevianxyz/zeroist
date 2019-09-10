@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Tips & Swaps		"
+title: "Tips & Swaps"
 date: "2019-04-17"
-tags: 
+tags:
   - "All Geographies"
   - "Homepage Tiles"
   - "Post Archive"
@@ -18,13 +18,13 @@ routine.
 
 <!-- wp:heading {"level":3} -->
 
-### [On the go](http://thezeroist.com/category/on-the-go/)  
-[Kitchen](http://thezeroist.com/category/kitchen)  
-[Bathroom](http://thezeroist.com/category/kitchen)  
-[Bath & Beauty](http://thezeroist.com/category/bath-beauty/)  
-[Cleaning](http://thezeroist.com/category/cleaning)  
-[Food](http://thezeroist.com/category/food)  
-[Travel & Lifestyle](http://thezeroist.com/category/travel-lifestyle)  
-[Kids](http://thezeroist.com/category/kids)  
+### [On the go](http://thezeroist.com/category/on-the-go/)
+[Kitchen](http://thezeroist.com/category/kitchen)
+[Bathroom](http://thezeroist.com/category/kitchen)
+[Bath & Beauty](http://thezeroist.com/category/bath-beauty/)
+[Cleaning](http://thezeroist.com/category/cleaning)
+[Food](http://thezeroist.com/category/food)
+[Travel & Lifestyle](http://thezeroist.com/category/travel-lifestyle)
+[Kids](http://thezeroist.com/category/kids)
 
 <!-- /wp:heading -->

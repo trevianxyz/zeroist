@@ -7,8 +7,8 @@ img:
 
 # Tackling the “Getting Started” Hump
 
-<div class="d-flex flex-row">
-  <img src="{{ site.baseurl | append: '/assets/img/page-imgs/get-started.jpg' }}" width="20%" />
+<div class="d-flex flex-row mb-5">
+  <img src="/assets/img/page-imgs/get-started.jpg" width="20%" />
     <div class="w-100 m-4 p-4">
 Zero waste is a series of small and simple changes that when done consistently, add up to a lifestyle. But, with so much single-use plastic in our faces at all times, doing things consistently can sometimes be a challenge.
 
@@ -18,6 +18,30 @@ And while I know everyone’s path is a little different, having a method that b
   </div>
 </div>
 
-<div class="d-flex flex-column">
+<div class="w-50 mx-auto">
+<article>
+  {% for step in site.data.zerosteps.steps %}
+        <div>
+          <h1>
+            Step {{ step.order }}
+          </h1>
+          <div class="row">
+            <div class="col-4">
 
+              <img src="{{ site.baseurl }}{{ step.image }}" class="img-thumbnail" alt="Image" />
+
+
+            </div>
+          <div class="col-8">
+          <h2>
+            <a class="media-link" href="{{ site.baseurl}}{{ step.action.url }}" target="_blank" title="{{ step.title }}">
+              {{ step.title }}
+            </a>
+          </h2>
+            </div>
+
+          </div>
+        </div>
+        {% endfor %}
+      </article>
 </div>
