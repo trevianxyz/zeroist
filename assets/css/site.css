@@ -278,6 +278,9 @@ a.nav-link.dropdown-toggle:visited {
 a {
   color: #000 !important;
 }
+
+p a:hover {background: #7efff5;}
+
 .nav-link.dropdown-toggle {
   color: #000 !important;
   text-transform: uppercase;

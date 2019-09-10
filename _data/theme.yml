@@ -1,85 +1,63 @@
-## Color configurations
-## 'primary' - Defines content link color, primary button bg color, return to top link color
-## 'primary darker' - Defines content link hover color, primary button hover bg color, return to top link hover color
-## 'base' - Defines header site title, active top nav link color, left nav link color, link color in primary and main footer and text in usa-banner
-## 'visited' - Defines visited link color
+# Post Tags
 #
-colors:
-#   primary: 'DodgerBlue'
-#   primary-darker: 'pink'
-#   base: 'orange'
-#   visited: 'red'
+# Used to display the `tags` or `categories` variable in the front
+# matter of a post. Colors are chosen with a somewhat hacky method of
+# modulating the tag's string length by the number of colors.
 #
-# # USA banner colors
-#   usa-banner:
-#     usa-banner-bg: 'LightBlue'
-#     usa-banner-text: 'Black'
-#     usa-banner-link: 'Gray'
-#     usa-banner-link-hover: 'Gray'
+tags:
+  separator: ' &middot; '
+  colors:
+    - "#007849"
+    - "#A239CA"
+    - "#4717F6"
+    - "#6D7993"
+    - "#062F4F"
+    - "#B82601"
+
+# SCSS Variables
 #
-# # Header colors
-#  header:
-#    header-bg: '#48dbfb'
-#     header-title: 'Black'
-#     header-link: 'DarkSlateGray'
-#     header-link-hover: 'Indigo'
+# These can template into the `style.scss` file, generated during
+# the Jekyll build. Bootstrap themes can be overridden in this section.
 #
-# # Alt section colors
-#   alt-section:
-#     bg-color: '#0abde3'
-#     header-color: 'DarkSlateGray'
-#     text-color: 'Black'
-#     link-color: 'red'
-#     link-hover-color: 'orange'
+# Any variable defined in the `variables:` section is templated directly
+# into the SCSS - meaning that any bootstrap or SCSS variable can be
+# specified here. A non-exhaustive list of some of the variables that
+# can be defined will follow:
+# - primary ($blue)
+# - secondary ($gray-600)
+# - success ($green)
+# - info ($cyan)
+# - warning ($yellow)
+# - danger ($red)
+# - light ($gray-100)
+# - dark ($gray-800)
+# - enable-rounded (true)
+# - enable-shadows (false)
+# - enable-transitions (true)
+# - enable-caret (true)
+# - spacer (1rem)
+# - body-bg (#FFF)
+# - body-color (#212529)
+# - line-height-lg (1.5)
+# - line-height-sm (1.5)
+# - border-width (1px)
+# - box-shadow{-sm, -lg, -inset}
+# - font-family{-sans-serif, -monospace, -base}
+# - headings-font-family (null)
 #
-# # Hero colors
-#   hero:
-#     hero-bg: 'white'
-#     hero-header: 'DarkSlateGray'
-#     hero-header-alt: 'DarkSlateGray'
-#     hero-text: 'Gray'
-#     hero-link: 'DodgerBlue'
-#     hero-button-bg: 'DodgerBlue'
-#     hero-button-text: 'white'
+# A list of all of Bootstrap's themable variables can be found here:
+#   https://github.com/twbs/bootstrap/blob/master/scss/_variables.scss
 #
-# # Top navigation colors
-#   top-navigation:
-#     top-nav-bg: 'DarkSlateGray'
-#     top-nav-link: 'white'
-#     top-nav-link-hover: 'black'
-#     top-nav-link-hover-bg: '#6eb7b7'
-#     top-nav-link-current: 'black'
-#     top-nav-dropdown-bg: '#6eb7b7'
-#     top-nav-dropdown-link: 'orange'
-#     top-nav-dropdown-link-hover-bg: 'DarkSlateGray'
-#
-# # Side navigation colors
-#   side-navigation:
-#     side-nav-bg: 'white'
-#     side-nav-link: 'black'
-#     side-nav-link-hover: 'white'
-#     side-nav-link-hover-bg: 'DarkSlateGray'
-#     side-nav-link-current: 'DarkSlateGray'
-#
-# # Footer colors
-#   footer:
-#     primary-footer-bg: 'Gainsboro'
-#     primary-footer-link: 'black'
-#     footer-bg: 'DarkSlateGray'
-#     footer-text: 'white'
-#     footer-link: 'LightBlue'
-#
-#
-# # Font configurations
-# # 'sans' - Defines navigation and body text
-# # 'serif' - Defines headings
-# # 'normal' - Defines the default font weight
-# # 'bold' - Defines the bold font weight
-#
-# fonts:
-#   sans: >-
-#       "Source Sans Pro", "Helvetica Neue", "Helvetica", "Roboto", "Arial", sans-serif
-#   serif: >-
-#       "Baskerville", "Georgia", "Cambria", "Times New Roman", "Times", serif
-#   normal: 300
-#   bold: 500
+
+scss:
+  variables:
+    light: "#FFFF99"
+    dark: "#E8AC41"
+    body-bg: "#FFFACD"
+    body-color: "#212529"
+    spacer: "1rem"
+    enable-rounded: false
+    enable-shadows: true
+    enable-transitions: true
+    enable-caret: true
+    

@@ -2,14 +2,14 @@
 title: Meet Erica
 layout: page
 permalink: /meet-erica
-img: assets/img/meet-erica.jpg
+img: /assets/img/meet-erica.jpg
 ---
 
 <div class="d-flex bd-highlight">
-  <div class="p-1 flex-shrink-1 bd-highlight">
-  <img src="{{ page.img }}" width="60%" />
+  <div class="flex-shrink-1 bd-highlight mx-auto">
+  <img src="{{ page.img }}" width="75%" />
   </div>
-  <div class="p-1 w-100 bd-highlight">
+  <div class="w-100 bd-highlight">
   When my eldest daughter was five, she came home from school and told me what she learned that day: “Plastic is too strong for the planet. It will fill up the oceans and never go away.”
 
   I spent much of my career as a sustainability consultant, living around the world in Chicago, London, Paris and now Amsterdam. I loved the work—driving global companies toward a better way of doing business. But that day, I glanced at my own household trash and thought: am I really doing everything I can to show my kids how to take action?
@@ -18,7 +18,7 @@ img: assets/img/meet-erica.jpg
 </div>
 </div>
 
-### **The Zeroist is the guide I wish I had when getting started. It includes:**
+## The Zeroist is the guide I wish I had when getting started. It includes:
 
 **- A simple method to tackling unnecessary waste**—starting with the easiest swaps first and moving toward harder stuff as you build momentum and gain confidence.
 
@@ -36,4 +36,4 @@ To quote my daughter, “plastic is strong,” but together, **we got this**.
 
 Have questions, comments, tips, collaborations, or just want to nerd out on Zeroist ideas? I’d love to connect!
 
-Reach out by filling out the form below or DM me on Instagram!
+Reach out by filling out the form below or DM me on [Instagram](https://www.instagram.com/thezeroist/)!
