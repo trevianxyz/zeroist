@@ -8,7 +8,7 @@ img:
 # Tackling the “Getting Started” Hump
 
 <div class="d-flex flex-row mb-5">
-  <img src="/assets/img/page-imgs/get-started.jpg" width="20%" />
+  <img src="{{ site.baseurl }}/assets/img/page-imgs/get-started.jpg" width="20%" />
     <div class="w-100 m-4 p-4">
 Zero waste is a series of small and simple changes that when done consistently, add up to a lifestyle. But, with so much single-use plastic in our faces at all times, doing things consistently can sometimes be a challenge.
 
@@ -34,9 +34,7 @@ And while I know everyone’s path is a little different, having a method that b
             </a>
           </h2>
             </div>
-
           </div>
-        
         {% endfor %}
       </article>
 </div>
