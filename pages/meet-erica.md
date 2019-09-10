@@ -2,12 +2,11 @@
 title: Meet Erica
 layout: page
 permalink: /meet-erica
-img: /assets/img/meet-erica.jpg
 ---
 
 <div class="d-flex flex-row">
 
-  <img src="{{ page.img }}" width="30%" />
+  <img src="{{ site.baseurl | append: '/assets/img/meet-erica.jpg' }}" width="30%" />
 
   <div class="w-100 m-4 p-4">
   When my eldest daughter was five, she came home from school and told me what she learned that day: “Plastic is too strong for the planet. It will fill up the oceans and never go away.”
