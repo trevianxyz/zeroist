@@ -1,7 +1,7 @@
 ---
-title: Map Search
+title: Where to Shop in Amsterdam
 layout: page
-permalink: /map/
+permalink: /map
 ---
 
 {% include embeds/leafletmap.html data=site.data.locations %}
