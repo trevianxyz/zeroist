@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Beyond the Method: Principles for Future Purchases		"
+title: "Beyond the Method: Principles for Future Purchases		"
 date: "2019-06-11"
-tags: 
+tags:
   - "All Geographies"
   - "lifestyle"
   - "low waste"
@@ -25,13 +25,13 @@ tags:
 
 <!-- wp:paragraph -->
 
-If you've followed&nbsp;this 5 step method so far, you've radically reduced your waste. You've likely eliminated most of the common items that utilize single-use packaging. Well done! 
+If you've followed&nbsp;this 5 step method so far, you've radically reduced your waste. You've likely eliminated most of the common items that utilize single-use packaging. Well done!
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-If you weren't able to do everything but still made some changes towards zero waste, well done, too! Zero waste isn't about being perfect**. **It's about doing lots of little things as consistently as you can. Every change to reduce waste is a positive one. 
+If you weren't able to do everything but still made some changes towards zero waste, well done, too! Zero waste isn't about being perfect**. **It's about doing lots of little things as consistently as you can. Every change to reduce waste is a positive one.
 
 <!-- /wp:paragraph -->
 

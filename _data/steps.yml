@@ -1,0 +1,43 @@
+steps:
+  - order: '1'
+    title: Assemble your on the go essentials
+    subheading:
+    image: "/assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg"
+    action:
+      url: '/2019-06-11-step-1-assemble-your-on-the-go-essentials'
+      title: Read More
+  - order: '2'
+    title: "The Kitchen Swap"
+    subheading:
+    image: "/assets/images/2019-06-11-step-2-the-kitchen-swap-format-towels2.jpg"
+    action:
+      url: "/2019-06-11-step-2-the-kitchen-swap-format"
+      title: "Read More"
+  - order: '3'
+    title: "A Cleaner Way to Clean"
+    subheading:
+    image: "/assets/images/2019-06-11-step-3-a-cleaner-way-to-clean-format-zerowaste_455.jpg"
+    action:
+      url: "/2019-06-11-step-3-a-cleaner-way-to-clean-format"
+      title: "Read More"
+  - order: '4'
+    title: "Rethink Food Shopping"
+    subheading:
+    image: "/assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg"
+    action:
+      url: "/2019-06-11-step-4-rethink-food-shopping"
+      title: "Read More"
+  - order: '5'
+    title: "Start to Compost"
+    subheading:
+    image: "/assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg"
+    action:
+      url: "/2019-06-11-step-5-start-to-compost"
+      title: "Read More"
+  - order: '6'
+    title: "Beyond the Method: Principles for Future Purchases"
+    subheading:
+    image: "/assets/images/2019-06-11-principles-for-future-purchases-jeans-lifestyle.jpg"
+    action:
+      url: "/2019-06-11-principles-for-future-purchases"
+      title: "Read More"
