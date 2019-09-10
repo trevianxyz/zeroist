@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Get Started: the Zeroist Method		"
+title: "Get Started: the Zeroist Method	"
 date: "2019-06-11"
-tags: 
+tags:
   - "getstarted"
   - "method2"
 ---
@@ -14,7 +14,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1460,"align":"center","width":686,"height":456} -->
-<div class="wp-block-image"><figure class="aligncenter is-resized">![](/assets/images/2019-06-11-get-started-the-zeroist-method-Food-list.jpg)</figure></div>
+<div class="wp-block-image"><figure class="aligncenter is-resized">(/assets/images/2019-06-11-get-started-the-zeroist-method-Food-list.jpg)</figure></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -16,3 +16,4 @@ layout: home
 <p class="mx-auto">Living an imperfect zero waste life with her husband and three kids in Amsterdam.</p>
 <!--<p class="mx-auto">Read more about Erica <a href="/meet-erica">here</a>.</p>-->
 </div>
+ 

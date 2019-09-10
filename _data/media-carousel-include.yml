@@ -1,5 +1,5 @@
 blogs:
-  - title: "7 Simple Ways To Reduce Kitchen Waste"
+  - title: "7 Ways To Reduce Kitchen Waste"
     image: "assets/img/bathroom-swaps.jpg"
     action:
       url: "/easy-swaps-bathroom"
@@ -14,8 +14,8 @@ blogs:
     action:
       url: "/buy-something-new"
       title: "Read More"
-  - title:
+  - title: "Zero Waste Tips for Buying New Things"
     image: "assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
-      url: ""
+      url: "/buy-something-new"
       title: "Read More"
