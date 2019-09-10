@@ -5,11 +5,11 @@ permalink: /meet-erica
 img: /assets/img/meet-erica.jpg
 ---
 
-<div class="d-flex bd-highlight">
-  <div class="flex-shrink-1 bd-highlight mx-auto">
-  <img src="{{ page.img }}" width="75%" />
-  </div>
-  <div class="w-100 bd-highlight">
+<div class="d-flex flex-row">
+
+  <img src="{{ page.img }}" width="30%" />
+
+  <div class="w-100 m-4 p-4">
   When my eldest daughter was five, she came home from school and told me what she learned that day: “Plastic is too strong for the planet. It will fill up the oceans and never go away.”
 
   I spent much of my career as a sustainability consultant, living around the world in Chicago, London, Paris and now Amsterdam. I loved the work—driving global companies toward a better way of doing business. But that day, I glanced at my own household trash and thought: am I really doing everything I can to show my kids how to take action?
@@ -29,8 +29,6 @@ img: /assets/img/meet-erica.jpg
 Zero waste is not about being perfect; it’s about making small and simple changes that when done consistently, add up. I’ve found once my family got into a new routine, zero waste has become a creative and a fun way to show my kids how small actions can make a big difference.
 
 To quote my daughter, “plastic is strong,” but together, **we got this**.
-
-<hr>
 
 # Contact
 
