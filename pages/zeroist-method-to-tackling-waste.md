@@ -18,30 +18,25 @@ And while I know everyone’s path is a little different, having a method that b
   </div>
 </div>
 
-<div class="w-50 mx-auto">
+<div class="w-75 mx-auto">
+<h1 class="text-center mb-3">The Steps to the Zeroist Method</h1>
 <article>
   {% for step in site.data.zerosteps.steps %}
-        <div>
-          <h1>
-            Step {{ step.order }}
-          </h1>
-          <div class="row">
-            <div class="col-4">
 
+          <div class="d-flex flex-row align-self-center">
+            <div class="w-25">
               <img src="{{ site.baseurl }}{{ step.image }}" class="img-thumbnail" alt="Image" />
-
-
             </div>
-          <div class="col-8">
+          <div>
           <h2>
             <a class="media-link" href="{{ site.baseurl}}{{ step.action.url }}" target="_blank" title="{{ step.title }}">
-              {{ step.title }}
+              Step {{ step.order }}: {{ step.title }}
             </a>
           </h2>
             </div>
 
           </div>
-        </div>
+        
         {% endfor %}
       </article>
 </div>
