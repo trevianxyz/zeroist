@@ -2,7 +2,7 @@
 layout: "post"
 title: "How to Make Non-Toxic All Purpose Cleaner"
 date: "2019-04-18"
-tags: 
+tags:
   - "All Geographies"
   - "Blog post"
   - "Cleaning"
@@ -17,7 +17,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":816} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -55,25 +55,25 @@ for using conventional all purpose cleaners, it'll scare the sh*#t out of you.
 Before I started making my own cleaner, I bought natural or organic cleaners
 from the supermarket. The problem is that natural cleaners are still packaged
 in plastic, they are expensive and mainly made up of water, and they work no
-better than the DIY version. Bottom line: not a great value. 
+better than the DIY version. Bottom line: not a great value.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":4} -->
 
-#### **Why this cleaner works.**  
+#### **Why this cleaner works.**
 
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
 
-The main ingredient in this cleaner is simple white vinegar. Vinegar is an effective cleaner because of its antiseptic and antibacterial properties.  The acid in vinegar breaks down not only bacteria but also mold, grease, soap scum and hard water stains. Lemon is a natural bleaching agent and the oil in the citrus peels make things shine. Of course, vinegar and citrus are also non-toxic and cheap (most of the year). I don't like the smell of vinegar, but the citrus peels does a great job of masking it and making this cleaner smell fresh. You can also add essential oils to create some nice fragrance combos. 
+The main ingredient in this cleaner is simple white vinegar. Vinegar is an effective cleaner because of its antiseptic and antibacterial properties.  The acid in vinegar breaks down not only bacteria but also mold, grease, soap scum and hard water stains. Lemon is a natural bleaching agent and the oil in the citrus peels make things shine. Of course, vinegar and citrus are also non-toxic and cheap (most of the year). I don't like the smell of vinegar, but the citrus peels does a great job of masking it and making this cleaner smell fresh. You can also add essential oils to create some nice fragrance combos.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-One more great thing about this all purpose spray is that it's completely safe to let kids to "help" you clean. 
+One more great thing about this all purpose spray is that it's completely safe to let kids to "help" you clean.
 
 <!-- /wp:paragraph -->
 
@@ -123,20 +123,20 @@ One more great thing about this all purpose spray is that it's completely safe t
 
 <!-- wp:paragraph -->
 
-If you want to add scented oils, lavender, basil, tea tree and eucalyptus are my favorites. Add more or less depending on how strong you would like it to smell. 
+If you want to add scented oils, lavender, basil, tea tree and eucalyptus are my favorites. Add more or less depending on how strong you would like it to smell.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-_Note:_If you don't have access to a bulk store, buy the largest bottle of white vinegar available at the supermarket and recycle the bottle. For the spray bottle, refilling an old empty cleaner spray bottle works fine. 
+_Note:_If you don't have access to a bulk store, buy the largest bottle of white vinegar available at the supermarket and recycle the bottle. For the spray bottle, refilling an old empty cleaner spray bottle works fine.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
 This spray is great for any surface except marble and raw wood, which
-the acid in vinegar can damage over time. 
+the acid in vinegar can damage over time.
 
 <!-- /wp:paragraph -->
 
@@ -147,5 +147,5 @@ Enjoy the good smells and clean kitchen!
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":817} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
 <!-- /wp:image -->

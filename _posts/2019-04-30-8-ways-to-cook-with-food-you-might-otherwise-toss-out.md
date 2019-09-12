@@ -24,7 +24,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1564} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-8-ways-resized.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-8-ways-resized.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -89,7 +89,7 @@ impact on the planet and your wallet.
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":833} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Apples-and-carrots.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Apples-and-carrots.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -105,7 +105,7 @@ Did you know that a potato cooked with skin can have 175% more&nbsp;vitamin C th
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":820} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-image-9.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-image-9.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -121,7 +121,7 @@ _3._**_Use stale bread for crumbs and croutons._**
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":823} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-image-11.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-image-11.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -153,7 +153,7 @@ is what many chefs do, so do as the pros.
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":835} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Smoothie2_500x752.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Smoothie2_500x752.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -193,7 +193,7 @@ The leaves or green tops of root vegetables are nutritious and becoming a more p
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":830} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Food-waste_omelette.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-Food-waste_omelette.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

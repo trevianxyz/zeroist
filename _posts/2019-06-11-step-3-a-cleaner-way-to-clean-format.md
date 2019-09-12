@@ -22,7 +22,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1441} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-06-11-step-3-a-cleaner-way-to-clean-format-zerowaste_455.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-3-a-cleaner-way-to-clean-format-zerowaste_455.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

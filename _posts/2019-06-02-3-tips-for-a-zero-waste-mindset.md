@@ -24,7 +24,7 @@ Here are the guidelines I use to incorporating zero waste thinking into the way 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1633} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-06-02-3-tips-for-a-zero-waste-mindset-zero-waste-lifestyle-resize-1.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-06-02-3-tips-for-a-zero-waste-mindset-zero-waste-lifestyle-resize-1.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:list {"ordered":true} -->

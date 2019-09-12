@@ -21,7 +21,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1553} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

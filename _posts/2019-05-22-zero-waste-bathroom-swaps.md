@@ -17,7 +17,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1555} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -17,7 +17,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1561} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -128,7 +128,7 @@ If your supermarket has a fresh bakery section, toss rolls or pastries straight 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":841} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-image-14.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-image-14.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -144,7 +144,7 @@ And of course, don't forget your reusable shopping bag. In Amsterdam we have to 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":842} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-image-15.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-image-15.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

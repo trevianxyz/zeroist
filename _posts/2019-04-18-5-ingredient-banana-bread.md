@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: post
 title: "3 Reasons to Use up Overripe Bananas (and the Easiest Banana Bread Recipe, Too)"
 date: "2019-04-18"
 tags:
@@ -33,9 +33,6 @@ Here is an extremely simple and delicious recipe for banana bread, and the darke
 
 **1. Overripe bananas have more antioxidant. **
 
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1471} -->
 <img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg" >
 <!-- /wp:image -->
 

@@ -2,7 +2,7 @@
 layout: "post"
 title: "Simple, Effective Homemade Toothpaste"
 date: "2019-04-18"
-tags: 
+tags:
   - "All Geographies"
   - "Bath &amp; Beauty"
   - "Blog post"
@@ -17,14 +17,14 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":807} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-1.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-1.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
 
-When I became pregnant with my first child I began to research the ingredients in everything that I put on and in my body. Given the amount of questionable ingredients in most toothpastes, I decided it had to go. I prefer to use store-bought toothpastes that I can find in a metal tube or a glass jar. Today, there are lots of options.  But when I run out and need something quickly, this homemade toothpaste is effective, it's inexpensive, and it's ridiculous easy to make.  And it tastes like mint chip ice cream. What's not to love?    
+When I became pregnant with my first child I began to research the ingredients in everything that I put on and in my body. Given the amount of questionable ingredients in most toothpastes, I decided it had to go. I prefer to use store-bought toothpastes that I can find in a metal tube or a glass jar. Today, there are lots of options.  But when I run out and need something quickly, this homemade toothpaste is effective, it's inexpensive, and it's ridiculous easy to make.  And it tastes like mint chip ice cream. What's not to love?
 
- My dentist says my teeth look good and to keep up what I'm doing (this, plus flossing). However everyone's teeth are different so if you have questions or concerns always check with your dentist. 
+ My dentist says my teeth look good and to keep up what I'm doing (this, plus flossing). However everyone's teeth are different so if you have questions or concerns always check with your dentist.
 
 <!-- /wp:paragraph -->
 
@@ -51,13 +51,13 @@ When I became pregnant with my first child I began to research the ingredients i
 
 <!-- wp:paragraph -->
 
-**The second reason is that even when you buy "natural" toothpaste, many still come in a plastic tube. **In most cities, toothpaste tubes and their caps are not recyclable. Nor are they biodegradable; they take around 700 years to break down. This means every tube of toothpaste we've ever used, from our childhoods until now, is still perfectly intact, sitting somewhere in a landfill or on a beach or in the ocean. 
+**The second reason is that even when you buy "natural" toothpaste, many still come in a plastic tube. **In most cities, toothpaste tubes and their caps are not recyclable. Nor are they biodegradable; they take around 700 years to break down. This means every tube of toothpaste we've ever used, from our childhoods until now, is still perfectly intact, sitting somewhere in a landfill or on a beach or in the ocean.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a jar that can be reused over and over again - tube free and trash free. A jar is a much more pleasant experience anyway: I can always get the last bit out and my kids don't squirt it all over the sink.  
+When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a jar that can be reused over and over again - tube free and trash free. A jar is a much more pleasant experience anyway: I can always get the last bit out and my kids don't squirt it all over the sink.
 
 <!-- /wp:paragraph -->
 
@@ -74,7 +74,7 @@ When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":808} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-2.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-2.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -113,12 +113,12 @@ In a small bowl add the three ingredients together and mix until smooth:
 
 <!-- wp:paragraph -->
 
-It's that easy. 
+It's that easy.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":809} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-3.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-3.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -134,7 +134,7 @@ When I started making this for my kids I followed the above recipe and added 1 t
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":813} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-5.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-5.png" >
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4} -->
@@ -145,7 +145,7 @@ When I started making this for my kids I followed the above recipe and added 1 t
 
 <!-- wp:paragraph -->
 
-Store in a glass jar. Because coconut oil melts in heat, the toothpaste will be harder or softer depending on the climate. It doesn't foam like conventional toothpaste but the usage remains the same -just scrape a pea sized amount on your toothbrush and brush away. 
+Store in a glass jar. Because coconut oil melts in heat, the toothpaste will be harder or softer depending on the climate. It doesn't foam like conventional toothpaste but the usage remains the same -just scrape a pea sized amount on your toothbrush and brush away.
 
 <!-- /wp:paragraph -->
 
