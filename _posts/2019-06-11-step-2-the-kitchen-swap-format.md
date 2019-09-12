@@ -3,7 +3,7 @@ layout: "post"
 title: "Step 2: The Kitchen Swap"
 date: "2019-06-11"
 tags: 
-  - "All Geographies"
+
   - "kitchen"
   - "low waste"
   - "method"

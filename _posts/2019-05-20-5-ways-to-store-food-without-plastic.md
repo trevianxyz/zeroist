@@ -3,14 +3,7 @@ layout: "post"
 title: "5 Ways to Store Food Without Plastic"
 date: "2019-05-20"
 tags:
-  - "All Geographies"
-  - "Blog post"
-  - "kitchen"
-  - "Post Carousel"
-  - "swaps"
-  - "tips"
-  - "Tips &amp; Swaps"
-  - "zerowaste"
+  - "Kitchen"
 ---
 
 <!-- wp:heading {"level":4} -->

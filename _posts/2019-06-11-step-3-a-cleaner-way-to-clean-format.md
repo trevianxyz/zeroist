@@ -3,7 +3,7 @@ layout: "post"
 title: "Step 3: A Cleaner Way to Clean"
 date: "2019-06-11"
 tags: 
-  - "All Geographies"
+
   - "cleaning"
   - "DIY"
   - "low waste"

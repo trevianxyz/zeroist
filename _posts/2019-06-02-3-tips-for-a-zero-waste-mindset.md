@@ -3,9 +3,9 @@ layout: "post"
 title: "Zero Waste Tips for Buying New Things"
 date: "2019-06-02"
 tags:
-  - "All Geographies"
-  - "Blog post"
-  - "Post Carousel"
+
+
+
   - "Tips &amp; Swaps"
   - "Travel + Lifestyle"
   - "Zero waste"

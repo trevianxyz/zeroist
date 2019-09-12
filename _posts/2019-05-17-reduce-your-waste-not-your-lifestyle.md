@@ -2,9 +2,9 @@
 layout: "post"
 title: "Reduce your waste, not your lifestyle."
 date: "2019-05-17"
-tags: 
+tags:
   - "Homepage"
-  - "Post Slider"
+- "travel-lifestyle"
 ---
 
 <!-- wp:shortcode -->
@@ -12,6 +12,6 @@ tags:
 <!-- /wp:shortcode -->
 
 <!-- wp:preformatted -->
-<pre class="wp-block-preformatted">  
+<pre class="wp-block-preformatted">
 </pre>
 <!-- /wp:preformatted -->

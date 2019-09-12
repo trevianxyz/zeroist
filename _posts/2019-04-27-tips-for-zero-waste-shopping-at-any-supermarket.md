@@ -3,11 +3,8 @@ layout: "post"
 title: "7 Tips for Plastic-Free Shopping at any Supermarket"
 date: "2019-04-27"
 tags:
-  - "All Geographies"
-  - "Blog post"
   - "Food"
-  - "Post Carousel"
-  - "Travel + Lifestyle"
+- "travel-lifestyle"
 ---
 
 <!-- wp:heading {"level":4} -->

@@ -3,11 +3,11 @@ layout: "post"
 title: "Zero Waste Cleaning Swaps"
 date: "2019-05-29"
 tags: 
-  - "All Geographies"
-  - "Blog post"
+
+  
   - "Cleaning"
   - "DIY"
-  - "Post Carousel"
+
   - "swaps"
   - "Tips &amp; Swaps"
   - "Zero waste"

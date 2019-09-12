@@ -3,15 +3,12 @@ layout: "post"
 title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:
-  - "All Geographies"
+
   - "essentials"
   - "low waste"
   - "method"
   - "method2"
   - "on the go"
-  - "step1"
-  - "The Zeroist Method"
-  - "Zero waste"
 ---
 
 <!-- wp:heading {"level":4,"align":"center"} -->

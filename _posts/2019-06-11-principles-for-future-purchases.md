@@ -3,14 +3,15 @@ layout: "post"
 title: "Beyond the Method: Principles for Future Purchases"
 date: "2019-06-11"
 tags:
-  - "All Geographies"
-  - "lifestyle"
+
+- "travel-lifestyle"
   - "low waste"
   - "method"
   - "method2"
   - "step6"
   - "The Zeroist Method"
-  - "Zero waste"
+  - "Shopping"
+  - "Kitchen"
 ---
 
 <!-- wp:heading {"level":4} -->

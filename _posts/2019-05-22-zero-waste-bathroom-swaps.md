@@ -2,11 +2,11 @@
 layout: "post"
 title: "Easy Swaps to Reduce Waste in Your Bathroom"
 date: "2019-05-22"
-tags: 
-  - "All Geographies"
-  - "Bath &amp; Beauty"
-  - "Blog post"
-  - "Post Carousel"
+tags:
+
+  - "bathBeauty"
+
+
   - "Tips &amp; Swaps"
 ---
 
@@ -22,9 +22,9 @@ tags:
 
 <!-- wp:paragraph -->
 
-Small as it is, the bathroom can create a lot of trash!    
+Small as it is, the bathroom can create a lot of trash!
 
-For commonly used bathroom products - like soaps and shampoos and cotton balls - there are so many high-quality, zero-waste alternatives to choose from, as well as easy do-it-yourself recipes.  As a bonus, my hair and skin actually look and feel a lot better since I simplified my routine and started using more natural ingredients. 
+For commonly used bathroom products - like soaps and shampoos and cotton balls - there are so many high-quality, zero-waste alternatives to choose from, as well as easy do-it-yourself recipes.  As a bonus, my hair and skin actually look and feel a lot better since I simplified my routine and started using more natural ingredients.
 
 <!-- /wp:paragraph -->
 

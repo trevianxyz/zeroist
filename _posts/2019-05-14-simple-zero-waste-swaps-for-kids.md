@@ -3,10 +3,10 @@ layout: "post"
 title: "Simple Zero Waste Swaps for Kids"
 date: "2019-05-14"
 tags:
-  - "Blog post"
+
   - "Kids"
   - "kids"
-  - "Post Carousel"
+
   - "swaps"
   - "tips"
   - "Tips &amp; Swaps"

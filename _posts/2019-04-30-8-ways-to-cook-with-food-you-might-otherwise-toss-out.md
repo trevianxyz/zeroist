@@ -3,18 +3,8 @@ layout: "post"
 title: "8 Ways to Cook with Food You Might Otherwise Toss Out"
 date: "2019-04-30"
 tags:
-  - "All Geographies"
-  - "bath &amp; beauty"
-  - "Blog post"
-  - "bulk stores near me"
-  - "cleaning"
   - "compost"
-  - "farmer's market"
   - "Food"
-  - "food"
-  - "food shopping"
-  - "Post Carousel"
-  - "Tips &amp; Swaps"
 ---
 
 <!-- wp:heading {"level":4} -->

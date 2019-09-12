@@ -1,13 +1,10 @@
 ---
 layout: "post"
-title: "\n				Recycling 101: A Guide to What Can and Cannot be Recycled		"
+title: "Recycling 101: A Guide to What Can and Cannot be Recycled"
 date: "2019-04-27"
-tags: 
-  - "All Geographies"
-  - "Blog post"
-  - "Post Carousel"
+tags:
   - "Recycling"
-  - "Tips &amp; Swaps"
+  - "Kitchen"
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -17,12 +14,12 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1543} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg)</figure>
+<img class="blogpost-image rounded" src="/assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
 
-We all know that we&nbsp;_should_ recycle, but it seems like very few of us were ever taught the basic rules. Like what to do with questionable items like chip bags and waxed paper, that don't fit neatly into the main paper-plastic-aluminium-glass categories. The good news is recycling properly is easy, once you know how to do it. 
+We all know that we&nbsp;_should_ recycle, but it seems like very few of us were ever taught the basic rules. Like what to do with questionable items like chip bags and waxed paper, that don't fit neatly into the main paper-plastic-aluminium-glass categories. The good news is recycling properly is easy, once you know how to do it.
 
 <!-- /wp:paragraph -->
 
@@ -34,13 +31,13 @@ We all know that we&nbsp;_should_ recycle, but it seems like very few of us were
 
 <!-- wp:paragraph -->
 
-Recycling facilities can only permit a certain level of "contamination;" they need the materials received to be somewhat clean, with little trash or food mixed. If a load of recycling is too contaminated - it can make the entire load unusable. It just becomes too inefficient and time consuming for the facility to sort and clean the materials to the level needed for reprocessing. Recycling is still a business after all. 
+Recycling facilities can only permit a certain level of "contamination;" they need the materials received to be somewhat clean, with little trash or food mixed. If a load of recycling is too contaminated - it can make the entire load unusable. It just becomes too inefficient and time consuming for the facility to sort and clean the materials to the level needed for reprocessing. Recycling is still a business after all.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-In the U.S., the average recycling contamination rate is 25%, meaning 1 in 4 items thrown in a recycling bin isn't recyclable. Because of this China (for decades the largest buyer of U.S. recycling) has even stopped taking recycling from America - it was just too dirty and inefficient to sort out. 
+In the U.S., the average recycling contamination rate is 25%, meaning 1 in 4 items thrown in a recycling bin isn't recyclable. Because of this China (for decades the largest buyer of U.S. recycling) has even stopped taking recycling from America - it was just too dirty and inefficient to sort out.
 
 <!-- /wp:paragraph -->
 
@@ -67,19 +64,19 @@ Recycling doesn't have to be sparking clean.&nbsp;Many cities have different req
 
 <!-- wp:paragraph -->
 
-Waste reduction should always be the primary goal as recycling itself can be energy intensive.     
+Waste reduction should always be the primary goal as recycling itself can be energy intensive.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-**Still, not all recycling is created equally. ** 
+**Still, not all recycling is created equally. **
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-This is especially true for plastic, whose recycling rates are a joke (<10% of plastic ever made has been recycled!). But aluminium - like soda cans and cooking foil - is a totally different story. Aluminium be recycled indefinitely: &nbsp;it never loses quality no matter how many times it's melted down, and a can is melted down and back on the shelf within 60 days. It takes 95% more energy to make new aluminium than to recycle it, so the economic and environmental savings are enormous. Bottom line, recycling aluminium cans and foil makes a big difference. 
+This is especially true for plastic, whose recycling rates are a joke (<10% of plastic ever made has been recycled!). But aluminium - like soda cans and cooking foil - is a totally different story. Aluminium be recycled indefinitely: &nbsp;it never loses quality no matter how many times it's melted down, and a can is melted down and back on the shelf within 60 days. It takes 95% more energy to make new aluminium than to recycle it, so the economic and environmental savings are enormous. Bottom line, recycling aluminium cans and foil makes a big difference.
 
 <!-- /wp:paragraph -->
 
@@ -135,7 +132,7 @@ In most places, the following items can be recycled.
 
 <!-- wp:paragraph -->
 
-Many cities have separate collection centers for the following items, or they can be done at certain supermarkets. These items cannot go into regular recycling bins. 
+Many cities have separate collection centers for the following items, or they can be done at certain supermarkets. These items cannot go into regular recycling bins.
 
 <!-- /wp:paragraph -->
 
@@ -163,7 +160,7 @@ Read about how to recycle in Amsterdam&nbsp;here.
 
 <!-- wp:paragraph -->
 
-Here's a list of items that typically cannot be recycled. But before you throw these things in the trash, check with your city about their policy and also see if there are any speciality collection centers near you. 
+Here's a list of items that typically cannot be recycled. But before you throw these things in the trash, check with your city about their policy and also see if there are any speciality collection centers near you.
 
 <!-- /wp:paragraph -->
 

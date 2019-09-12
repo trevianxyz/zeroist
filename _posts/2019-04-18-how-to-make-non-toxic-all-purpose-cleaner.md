@@ -1,12 +1,12 @@
 ---
-layout: "post"
+layout: post
 title: "How to Make Non-Toxic All Purpose Cleaner"
 date: "2019-04-18"
 tags:
-  - "All Geographies"
-  - "Blog post"
+
+
   - "Cleaning"
-  - "Post Carousel"
+
   - "Tips &amp; Swaps"
 ---
 

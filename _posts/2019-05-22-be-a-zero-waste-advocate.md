@@ -4,13 +4,14 @@ title: "How to Advocate for a Low Waste World"
 date: "2019-05-22"
 tags:
   - "activism"
-  - "All Geographies"
-  - "Blog post"
+
+
   - "climate change"
-  - "kids"
-  - "Post Carousel"
+  - "Kids"
+
   - "Tips &amp; Swaps"
-  - "Travel + Lifestyle"
+- "travel-lifestyle"
+- "travel-lifestyle"
   - "Zero waste"
 ---
 

@@ -3,7 +3,7 @@ layout: "post"
 title: "Step 5: Start to Compost"
 date: "2019-06-11"
 tags:
-  - "All Geographies"
+
   - "food waste"
   - "method"
   - "method2"

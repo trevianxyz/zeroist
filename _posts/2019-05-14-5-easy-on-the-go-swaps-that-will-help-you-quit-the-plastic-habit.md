@@ -2,15 +2,9 @@
 layout: "post"
 title: "Easy Swaps to Reduce Waste When You're On The Go"
 date: "2019-05-14"
-tags: 
-  - "All Geographies"
-  - "Blog post"
+tags:
   - "On the go"
-  - "Post Carousel"
-  - "swaps"
-  - "tips"
-  - "Tips &amp; Swaps"
-  - "Travel + Lifestyle"
+- "travel-lifestyle"
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -58,7 +52,7 @@ When I don't have my zero waste tote with me, I tend to skip the impromptu shopp
 
 <!-- wp:paragraph -->
 
-Zero waste is just a series of small and simple changes that when done consistently, add up to a lifestyle. Bringing along some reusables and ditching the disposables is a great way to start! 
+Zero waste is just a series of small and simple changes that when done consistently, add up to a lifestyle. Bringing along some reusables and ditching the disposables is a great way to start!
 
 <!-- /wp:paragraph -->
 

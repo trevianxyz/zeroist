@@ -3,8 +3,8 @@ layout: "post"
 title: "Get Started: the Zeroist Method"
 date: "2019-04-18"
 tags:
-  - "Homepage Tiles"
   - "The Zeroist Method"
+  - "Getting Started"
 ---
 
 <!-- wp:paragraph -->
