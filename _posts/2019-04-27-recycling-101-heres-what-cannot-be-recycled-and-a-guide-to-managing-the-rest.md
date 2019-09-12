@@ -5,6 +5,7 @@ date: "2019-04-27"
 tags:
   - "Recycling"
   - "Kitchen"
+image: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

@@ -3,11 +3,9 @@ layout: post
 title: "How to Make Non-Toxic All Purpose Cleaner"
 date: "2019-04-18"
 tags:
-
-
   - "Cleaning"
-
-  - "Tips &amp; Swaps"
+  - "tipsSwaps"
+image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png
 ---
 
 <!-- wp:heading {"level":4} -->

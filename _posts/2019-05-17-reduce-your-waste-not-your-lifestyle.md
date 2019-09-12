@@ -4,7 +4,7 @@ title: "Reduce your waste, not your lifestyle."
 date: "2019-05-17"
 tags:
   - "Homepage"
-- "travel-lifestyle"
+  - "travel-lifestyle"
 ---
 
 <!-- wp:shortcode -->

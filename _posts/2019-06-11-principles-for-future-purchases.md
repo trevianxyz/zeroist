@@ -4,8 +4,8 @@ title: "Beyond the Method: Principles for Future Purchases"
 date: "2019-06-11"
 tags:
 
-- "travel-lifestyle"
-  - "low waste"
+  - "travel-lifestyle"
+
   - "method"
   - "method2"
   - "step6"

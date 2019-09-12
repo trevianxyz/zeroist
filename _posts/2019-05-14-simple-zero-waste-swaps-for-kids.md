@@ -9,7 +9,7 @@ tags:
 
   - "swaps"
   - "tips"
-  - "Tips &amp; Swaps"
+  - "tipsSwaps"
   - "Zero waste"
   - "zero waste lifestyle"
 ---

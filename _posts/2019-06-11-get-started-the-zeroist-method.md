@@ -3,7 +3,7 @@ layout: "post"
 title: "Get Started: the Zeroist Method	"
 date: "2019-06-11"
 tags:
-  - "getstarted"
+  - "Getting Started"
   - "method2"
 ---
 

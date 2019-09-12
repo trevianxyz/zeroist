@@ -6,7 +6,7 @@ tags:
   - "Amsterdam"
   - "City Guides"
   - "farmersmarket"
-  - "food"
+  - "Food"
 ---
 
 <!-- wp:heading {"level":4} -->

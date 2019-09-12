@@ -3,13 +3,9 @@ layout: "post"
 title: "Step 5: Start to Compost"
 date: "2019-06-11"
 tags:
-
-  - "food waste"
-  - "method"
-  - "method2"
-  - "step5"
-  - "The Zeroist Method"
-  - "Zero waste"
+  - "Food"
+  - "Kitchen"
+image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

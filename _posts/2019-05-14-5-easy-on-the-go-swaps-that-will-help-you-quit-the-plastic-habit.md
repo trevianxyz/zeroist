@@ -4,7 +4,8 @@ title: "Easy Swaps to Reduce Waste When You're On The Go"
 date: "2019-05-14"
 tags:
   - "On the go"
-- "travel-lifestyle"
+    - "travel-lifestyle"
+image: /assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

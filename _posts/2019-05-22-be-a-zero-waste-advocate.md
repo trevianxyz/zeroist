@@ -3,16 +3,16 @@ layout: "post"
 title: "How to Advocate for a Low Waste World"
 date: "2019-05-22"
 tags:
-  - "activism"
+  - "Activism"
 
 
   - "climate change"
   - "Kids"
 
-  - "Tips &amp; Swaps"
-- "travel-lifestyle"
-- "travel-lifestyle"
-  - "Zero waste"
+  - "tipsSwaps"
+  - "travel-lifestyle"
+
+image: /assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

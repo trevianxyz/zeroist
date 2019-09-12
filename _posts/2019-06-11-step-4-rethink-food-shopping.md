@@ -2,16 +2,10 @@
 layout: "post"
 title: "Step 4: Rethink Food Shopping"
 date: "2019-06-11"
-tags: 
-
-  - "food"
-  - "food shopping"
-  - "method"
-  - "method2"
-  - "step4"
-  - "The Zeroist Method"
-  - "Zero waste"
-  - "Zeroist method"
+tags:
+  - "Food"
+  - "Kitchen"
+image: /assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -128,7 +122,7 @@ But meal planning doesn't mean being rigid: it just means thinking about eating 
 
 <!-- wp:paragraph -->
 
-My approach: While there are many ways to meal plan, I always start with checking what I still have left in the fridge so I can incorporate it into an upcoming meal. Then I spend 15 minutes on Friday (the night before I do my shopping) to decide on dinner for the coming week and jot down the ingredients needed, plus the usual supply of weekly staples like bread, fruit, eggs, nut butters and snacks. It's that easy. 
+My approach: While there are many ways to meal plan, I always start with checking what I still have left in the fridge so I can incorporate it into an upcoming meal. Then I spend 15 minutes on Friday (the night before I do my shopping) to decide on dinner for the coming week and jot down the ingredients needed, plus the usual supply of weekly staples like bread, fruit, eggs, nut butters and snacks. It's that easy.
 
 <!-- /wp:paragraph -->
 
@@ -146,7 +140,7 @@ Sometimes on the nights before I go shopping we have an "eat out the fridge nigh
 
 <!-- wp:paragraph -->
 
-Package-free shopping options can include bulk stores, farmers' markets, health food stores and regular supermarkets. It can be a lot of fun to discover new stores in your area, so scope out your local options!  I usually do all my produce shopping once per week at a place where I can get it package free, and I get a big haul of dry goods from the bulk store once or twice a month. And when I pop into my local supermarket for a needed item, and do my best to avoid plastic packaging and opt for glass, metal, cardboard packaging or none at all.  
+Package-free shopping options can include bulk stores, farmers' markets, health food stores and regular supermarkets. It can be a lot of fun to discover new stores in your area, so scope out your local options!  I usually do all my produce shopping once per week at a place where I can get it package free, and I get a big haul of dry goods from the bulk store once or twice a month. And when I pop into my local supermarket for a needed item, and do my best to avoid plastic packaging and opt for glass, metal, cardboard packaging or none at all.
 
 <!-- /wp:paragraph -->
 

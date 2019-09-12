@@ -2,6 +2,9 @@
 layout: "post"
 title: "Where to Shop"
 date: "2019-06-12"
+tags:
+  - "Shopping"
+image: /assets/images/2019-06-12-where-to-shop-2-Copy-of-Amsterdam-2.png
 ---
 
 <!-- wp:image {"id":1810,"align":"center"} -->

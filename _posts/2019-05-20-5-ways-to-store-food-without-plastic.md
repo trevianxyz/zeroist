@@ -4,6 +4,7 @@ title: "5 Ways to Store Food Without Plastic"
 date: "2019-05-20"
 tags:
   - "Kitchen"
+image: /assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

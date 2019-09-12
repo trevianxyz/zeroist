@@ -7,7 +7,7 @@ tags:
   - "bathBeauty"
 
 
-  - "Tips &amp; Swaps"
+  - "tipsSwaps"
 ---
 
 <!-- wp:heading {"level":4} -->

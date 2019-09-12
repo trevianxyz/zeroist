@@ -4,7 +4,8 @@ title: "7 Tips for Plastic-Free Shopping at any Supermarket"
 date: "2019-04-27"
 tags:
   - "Food"
-- "travel-lifestyle"
+  - "travel-lifestyle"
+image: /assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

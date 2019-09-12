@@ -3,11 +3,7 @@ layout: "post"
 title: "Easy Swaps to Reduce Waste in Your Bathroom"
 date: "2019-05-22"
 tags:
-
-  - "bathBeauty"
-
-
-  - "Tips &amp; Swaps"
+  - "Bathroom"
 ---
 
 <!-- wp:heading {"level":4} -->

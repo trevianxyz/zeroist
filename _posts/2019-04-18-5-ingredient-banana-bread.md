@@ -8,8 +8,6 @@ tags:
 image: /assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg
 ---
 
-<!-- wp:heading {"level":4} -->
-
 #### _Don't let those brown, overripe bananas go to waste. They're healthier and great for baking. _
 
 It happens to the best of us. You buy
@@ -126,7 +124,7 @@ take you...
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1498} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -162,7 +160,7 @@ for added nutrition.&nbsp;
 <!-- /wp:list -->
 
 <!-- wp:image {"id":1499} -->
-<img class="blogpost-image rounded" src=/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

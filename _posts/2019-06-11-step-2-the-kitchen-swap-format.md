@@ -2,17 +2,17 @@
 layout: "post"
 title: "Step 2: The Kitchen Swap"
 date: "2019-06-11"
-tags: 
+tags:
 
-  - "kitchen"
-  - "low waste"
+  - "Kitchen"
+
   - "method"
   - "method2"
   - "step2"
   - "sustainable living"
   - "swaps"
   - "The Zeroist Method"
-  - "Zero waste"
+
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -102,7 +102,7 @@ There are also some kitchen items that are not overnight fixes - like swapping p
 
 <!-- wp:paragraph -->
 
-You can find some more of my favorite kitchen swaps [here](http://thezeroist.com/category/kitchen/). 
+You can find some more of my favorite kitchen swaps [here](http://thezeroist.com/category/kitchen/).
 
 <!-- /wp:paragraph -->
 

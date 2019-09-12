@@ -3,8 +3,8 @@ layout: "post"
 title: "8 Ways to Cook with Food You Might Otherwise Toss Out"
 date: "2019-04-30"
 tags:
-  - "compost"
   - "Food"
+image: /assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-8-ways-resized.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

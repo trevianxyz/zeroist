@@ -4,15 +4,15 @@ title: "Step 3: A Cleaner Way to Clean"
 date: "2019-06-11"
 tags: 
 
-  - "cleaning"
+  - "Cleaning"
   - "DIY"
-  - "low waste"
+  
   - "method"
   - "method2"
   - "step3"
   - "sustainable living"
   - "The Zeroist Method"
-  - "Zero waste"
+  
 ---
 
 <!-- wp:heading {"level":4} -->

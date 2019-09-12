@@ -3,12 +3,8 @@ layout: "post"
 title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:
-
-  - "essentials"
-  - "low waste"
-  - "method"
-  - "method2"
-  - "on the go"
+  - "On the go"
+image: /assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg
 ---
 
 <!-- wp:heading {"level":4,"align":"center"} -->

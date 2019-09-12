@@ -6,9 +6,9 @@ tags:
 
 
 
-  - "Tips &amp; Swaps"
-  - "Travel + Lifestyle"
-  - "Zero waste"
+  - "tipsSwaps"
+- "travel-lifestyle"
+
 ---
 
 <!-- wp:heading {"level":4} -->
