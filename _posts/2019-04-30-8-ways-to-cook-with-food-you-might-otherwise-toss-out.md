@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "8 Ways to Cook with Food You Might Otherwise Toss Out		"
+title: "8 Ways to Cook with Food You Might Otherwise Toss Out"
 date: "2019-04-30"
 tags:
   - "All Geographies"

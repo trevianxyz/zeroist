@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "7 Simple Ways To Reduce Kitchen Waste		"
+title: "7 Simple Ways To Reduce Kitchen Waste"
 date: "2019-05-22"
-tags: 
+tags:
   - "All Geographies"
   - "Blog post"
   - "Kitchen"
@@ -52,7 +52,7 @@ _What are some of your favorite kitchen swaps?_
 
 <!-- wp:paragraph -->
 
-_  
+_
 _
 
 <!-- /wp:paragraph -->

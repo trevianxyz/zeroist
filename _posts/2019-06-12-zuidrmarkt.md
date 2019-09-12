@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Zuidrmarkt		"
+title: "Zuidrmarkt"
 date: "2019-06-12"
 tags:
   - "Amsterdam"

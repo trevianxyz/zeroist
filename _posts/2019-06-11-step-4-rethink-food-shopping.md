@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Step 4: Rethink Food Shopping		"
+title: "Step 4: Rethink Food Shopping"
 date: "2019-06-11"
 tags: 
   - "All Geographies"

@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "How to Advocate for a Low Waste World		"
+title: "How to Advocate for a Low Waste World"
 date: "2019-05-22"
 tags:
   - "activism"

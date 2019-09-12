@@ -16,10 +16,4 @@ img:
 [Travel & Lifestyle](/travel-lifestyle) <br>
 [Kids](/kids) <br>
 
-
-<article>
-    {% include components/post-tags.html post=page %}
-    <h1 class="mt-0">{{ page.title }}</h1>
-    <h5 class="mb-4">{{ page.date | date: "%B %e, %Y" }}</h5>
-    {{ content }}
-</article>
+ 

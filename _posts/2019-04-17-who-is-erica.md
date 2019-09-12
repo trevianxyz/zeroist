@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "		"
+title: ""
 date: "2019-04-17"
 tags: 
   - "About Erica"

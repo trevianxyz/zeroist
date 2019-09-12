@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Step 1: Assemble your on the go essentials		"
+title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:
   - "All Geographies"

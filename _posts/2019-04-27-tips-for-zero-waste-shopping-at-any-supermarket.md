@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "7 Tips for Plastic-Free Shopping at any Supermarket		"
+title: "7 Tips for Plastic-Free Shopping at any Supermarket"
 date: "2019-04-27"
 tags:
   - "All Geographies"

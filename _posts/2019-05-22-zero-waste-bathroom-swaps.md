@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Easy Swaps to Reduce Waste in Your Bathroom		"
+title: "Easy Swaps to Reduce Waste in Your Bathroom"
 date: "2019-05-22"
 tags: 
   - "All Geographies"

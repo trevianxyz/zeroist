@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Where to Shop		"
+title: "Where to Shop"
 date: "2019-04-17"
 tags: 
   - "Homepage Tiles"

@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Step 3: A Cleaner Way to Clean		"
+title: "Step 3: A Cleaner Way to Clean"
 date: "2019-06-11"
 tags: 
   - "All Geographies"

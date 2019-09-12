@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Reduce your waste, not your lifestyle.		"
+title: "Reduce your waste, not your lifestyle."
 date: "2019-05-17"
 tags: 
   - "Homepage"

@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "5 Ways to Store Food Without Plastic		"
+title: "5 Ways to Store Food Without Plastic"
 date: "2019-05-20"
 tags:
   - "All Geographies"
