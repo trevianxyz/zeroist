@@ -5,7 +5,6 @@ date: "2019-05-20"
 tags:
   - "All Geographies"
   - "Blog post"
-  - "Kitchen"
   - "kitchen"
   - "Post Carousel"
   - "swaps"
