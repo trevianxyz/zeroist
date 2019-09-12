@@ -22,7 +22,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1528} -->
-<figure class="wp-block-image">![](/assets/images/2019-06-11-step-2-the-kitchen-swap-format-towels2.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-06-11-step-2-the-kitchen-swap-format-towels2.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -20,7 +20,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1489} -->
-<figure class="wp-block-image">![](/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -63,5 +63,5 @@ Zero waste is just a series of small and simple changes that when done consisten
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1470,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-swaps-for-website-V4.jpg)</figure></div>
+<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-swaps-for-website-V4.jpg" ></div>
 <!-- /wp:image -->

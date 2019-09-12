@@ -20,7 +20,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1535} -->
-<figure class="wp-block-image">![](/assets/images/2019-06-11-principles-for-future-purchases-jeans-lifestyle.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-06-11-principles-for-future-purchases-jeans-lifestyle.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -10,10 +10,8 @@ img:
 ### [On the go](/on-the-go/) <br>
 [Kitchen](/kitchen) <br>
 [Bathroom](/bathroom) <br>
-[Bath & Beauty](/bath-beauty/) <br>
+[Bath & Beauty](/bath-beauty) <br>
 [Cleaning](/cleaning) <br>
 [Food](/food) <br>
 [Travel & Lifestyle](/travel-lifestyle) <br>
 [Kids](/kids) <br>
-
- 

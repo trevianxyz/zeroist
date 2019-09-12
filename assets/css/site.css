@@ -332,6 +332,16 @@ h1.page-title-text {
   font-weight: 600 !important;
 }
 
+img.blogpost-image {
+  border-radius: 8px;
+}
+
+
+
+/* SMALL SCREEN BREAKPOINT BELOW*/
+
+
+
 @media (max-width: 767.98px) {
 
 .cards3, .popular {

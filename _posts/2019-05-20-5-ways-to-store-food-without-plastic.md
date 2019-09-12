@@ -20,7 +20,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1534} -->
-<figure class="wp-block-image">![](/assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

@@ -20,7 +20,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":735} -->
-<figure class="wp-block-image">![](/assets/images/2019-05-29-zero-waste-cleaning-swaps-zerowaste_347.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-05-29-zero-waste-cleaning-swaps-zerowaste_347.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -36,7 +36,7 @@ Although I'm usually not a fan of do-it-yourself projects, I make an exception f
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1674,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg)</figure></div>
+<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" ></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

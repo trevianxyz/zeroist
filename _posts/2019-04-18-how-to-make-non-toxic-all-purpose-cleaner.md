@@ -17,7 +17,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":816} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -147,5 +147,5 @@ Enjoy the good smells and clean kitchen!
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":817} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
 <!-- /wp:image -->

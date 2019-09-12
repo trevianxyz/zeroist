@@ -2,25 +2,15 @@
 layout: "post"
 title: "3 Reasons to Use up Overripe Bananas (and the Easiest Banana Bread Recipe, Too)"
 date: "2019-04-18"
-tags: 
-  - "All Geographies"
-  - "Blog post"
+tags:
   - "Food"
-  - "Post Carousel"
-  - "Tips &amp; Swaps"
+  - "Kitchen"
+image: /assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### _Don't let those brown, overripe bananas go to waste. They're healthier and great for baking. _
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1502} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg)</figure>
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 It happens to the best of us. You buy
 bananas, eat a few, then come back a few days later only to find the rest have become too ripe for your taste? Maybe even covered in brown spots or brown altogether?
@@ -46,7 +36,7 @@ Here is an extremely simple and delicious recipe for banana bread, and the darke
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1471} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg)</figure>
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -57,7 +47,7 @@ higher level of antioxidants than yellow or
 unripe ones - which is important since antioxidants
 help protect our bodies from a wide range of diseases and illnesses. Ripe bananas are also easier to digest than yellow ones so they are better for
 people with gas, irritable bowel or
-constipation issues. 
+constipation issues.
 
 <!-- /wp:paragraph -->
 
@@ -75,7 +65,7 @@ for baking because more of the
 banana's starch has
 transformed into simple sugar. The bananas
 have more natural sugar and more flavor, so you can cut back on the refined sugar
-in your baking and still get a sweet result. 
+in your baking and still get a sweet result.
 
 <!-- /wp:paragraph -->
 
@@ -87,7 +77,7 @@ in your baking and still get a sweet result.
 
 <!-- wp:paragraph -->
 
-Uneaten food adds up: in Europe an estimated 20% of the total food produced is wasted or thrown away; in the US it's even higher with an estimated 30% - 40% of food going uneaten.  Not only does it takes a lot of energy and resources to grow, pack and and ship food, but when it goes to landfill food does not decompose; instead, it creates methane gas which is a more powerful greenhouse gas than carbon dioxide. 
+Uneaten food adds up: in Europe an estimated 20% of the total food produced is wasted or thrown away; in the US it's even higher with an estimated 30% - 40% of food going uneaten.  Not only does it takes a lot of energy and resources to grow, pack and and ship food, but when it goes to landfill food does not decompose; instead, it creates methane gas which is a more powerful greenhouse gas than carbon dioxide.
 
 <!-- /wp:paragraph -->
 
@@ -99,7 +89,7 @@ Uneaten food adds up: in Europe an estimated 20% of the total food produced is w
 
 <!-- wp:paragraph -->
 
-So, you're convinced that overripe bananas are amazing but you're not ready to use them when they go brown. I get it. Just peel the bananas, place in a container and store in the freezer. Add additional bananas to the container as they ripen. Depending on the container size, I either break them in half or keep whole so that I can easily grab the amount I need for this recipe. Bananas will stay good for 2 to 3 months in the freezer. 
+So, you're convinced that overripe bananas are amazing but you're not ready to use them when they go brown. I get it. Just peel the bananas, place in a container and store in the freezer. Add additional bananas to the container as they ripen. Depending on the container size, I either break them in half or keep whole so that I can easily grab the amount I need for this recipe. Bananas will stay good for 2 to 3 months in the freezer.
 
 <!-- /wp:paragraph -->
 
@@ -139,7 +129,7 @@ take you...
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1498} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -175,7 +165,7 @@ for added nutrition.&nbsp;
 <!-- /wp:list -->
 
 <!-- wp:image {"id":1499} -->
-<figure class="wp-block-image">![](/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

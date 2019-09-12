@@ -12,7 +12,7 @@ tags:
 <!-- /wp:paragraph -->
 
 <!-- wp:media-text {"mediaId":1569,"mediaType":"image","mediaWidth":21} -->
-<div class="wp-block-media-text alignwide" style="grid-template-columns:21% auto"><figure class="wp-block-media-text__media">![](/assets/images/2019-04-18-the-zeroist-method-to-tackling-waste-zerowaste_569.jpg)</figure><div class="wp-block-media-text__content"><!-- wp:heading {"level":3} -->
+<div class="wp-block-media-text alignwide" style="grid-template-columns:21% auto"><figure class="wp-block-media-text__media">![](/assets/images/2019-04-18-the-zeroist-method-to-tackling-waste-zerowaste_569.jpg" ><div class="wp-block-media-text__content"><!-- wp:heading {"level":3} -->
 
 ### Tackling the "Getting Started" Hump
 

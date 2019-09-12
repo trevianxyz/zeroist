@@ -21,7 +21,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1445} -->
-<figure class="wp-block-image">![](/assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

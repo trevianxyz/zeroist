@@ -17,7 +17,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1555} -->
-<figure class="wp-block-image">![](/assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg)</figure>
+<img class="blogpost-image rounded" src=/assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -41,7 +41,7 @@ Here are some of my favorite bathroom swaps:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1682,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg)</figure></div>
+<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg" ></div>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
