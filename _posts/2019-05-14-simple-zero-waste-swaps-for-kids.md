@@ -21,7 +21,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1540} -->
-<figure class="wp-block-image">/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg)</figure>
+<figure class="wp-block-image">/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg</figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"textColor":"very-dark-gray"} -->
