@@ -290,7 +290,7 @@ p a:hover {background: #7efff5;}
 
 a.dropdown-item, a.dropdown-item:visited {
 font-family: 'Abel', sans-serif !important;
-font-size: 2rem !important;
+font-size: 1rem !important;
 text-decoration: none;
 color: #000 !important;
 }
