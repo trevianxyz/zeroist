@@ -3,11 +3,9 @@ layout: "post"
 title: "Simple, Effective Homemade Toothpaste"
 date: "2019-04-18"
 tags:
-
   - "bathBeauty"
-
-
   - "tipsSwaps"
+image: /assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-1.png
 ---
 
 <!-- wp:heading {"level":4} -->

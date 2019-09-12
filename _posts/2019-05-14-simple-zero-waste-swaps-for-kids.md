@@ -3,15 +3,10 @@ layout: "post"
 title: "Simple Zero Waste Swaps for Kids"
 date: "2019-05-14"
 tags:
-
   - "Kids"
-  - "kids"
-
-  - "swaps"
-  - "tips"
   - "tipsSwaps"
-  - "Zero waste"
-  - "zero waste lifestyle"
+  - "travel-lifestyle"
+image: /assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -21,7 +16,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1540} -->
-<figure class="wp-block-image">/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg</figure>
+<img class="blogpost-image rounded" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"textColor":"very-dark-gray"} -->

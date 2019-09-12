@@ -5,7 +5,7 @@ date: "2019-04-18"
 tags:
   - "Cleaning"
   - "tipsSwaps"
-image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png
+image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
@@ -15,7 +15,7 @@ image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":816} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-6.png" >
+<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
