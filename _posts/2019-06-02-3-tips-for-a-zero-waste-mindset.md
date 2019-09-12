@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Zero Waste Tips for Buying New Things		"
+title: "Zero Waste Tips for Buying New Things		"
 date: "2019-06-02"
 tags: 
   - "All Geographies"

@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				8 Ways to Cook with Food You Might Otherwise Toss Out		"
+title: "8 Ways to Cook with Food You Might Otherwise Toss Out		"
 date: "2019-04-30"
-tags: 
+tags:
   - "All Geographies"
   - "bath &amp; beauty"
   - "Blog post"
@@ -62,7 +62,7 @@ $2,200 of&nbsp;food&nbsp;each&nbsp;year. In some parts of Europe, the numbers
 aren't much better. One
 third of the food produced globallyis
 wasted every year, with fresh fruits and vegetables
-having the highest waste rates of any food. 
+having the highest waste rates of any food.
 
 <!-- /wp:paragraph -->
 
@@ -72,7 +72,7 @@ Meal planning, proper food storage
 and having an "eat out the fridge night" can help prevent food waste. But many
 times, we might not even realize that we are tossing out food that is perfectly
 edible. Utilizing all of the food we buy and throwing less away can have a great
-impact on the planet and your wallet. 
+impact on the planet and your wallet.
 
 <!-- /wp:paragraph -->
 
@@ -94,7 +94,7 @@ impact on the planet and your wallet.
 
 <!-- wp:paragraph -->
 
-Did you know that a potato cooked with skin can have 175% more&nbsp;vitamin C than a potato without it? The skins of other fruits and vegetables - apples, potatoes, carrots, beets to name a few- also pack the highest concentration of nutrients, so it's a shame to remove this part of the food and throw it away. Just wash and scrub food well to remove dirt, and you're good to go. 
+Did you know that a potato cooked with skin can have 175% more&nbsp;vitamin C than a potato without it? The skins of other fruits and vegetables - apples, potatoes, carrots, beets to name a few- also pack the highest concentration of nutrients, so it's a shame to remove this part of the food and throw it away. Just wash and scrub food well to remove dirt, and you're good to go.
 
 <!-- /wp:paragraph -->
 
@@ -126,7 +126,7 @@ _3._**_Use stale bread for crumbs and croutons._**
 
 <!-- wp:paragraph -->
 
-French toast, egg strata, homemade croutons and Tuscan tomato bread soup are all recipes which call for stale bread. Stale bread and the ends of sliced bread loaves are also great ground up as bread crumbs or chopped to use as croutons. If you're not ready to use up your stale bread just yet, store in the freezer until you're ready to cook. 
+French toast, egg strata, homemade croutons and Tuscan tomato bread soup are all recipes which call for stale bread. Stale bread and the ends of sliced bread loaves are also great ground up as bread crumbs or chopped to use as croutons. If you're not ready to use up your stale bread just yet, store in the freezer until you're ready to cook.
 
 <!-- /wp:paragraph -->
 
@@ -142,7 +142,7 @@ Celery, onion and carrots
 are the key ingredients in vegetable stock. So, when you're chopping vegetables
 and are left with scraps, save them to make a stock. It turns out really flavourful. You can keep
 adding them to a jar in the freezer them until you're ready to make soup. This
-is what many chefs do, so do as the pros. 
+is what many chefs do, so do as the pros.
 
 <!-- /wp:paragraph -->
 
@@ -170,19 +170,19 @@ _6._**_Use overripe bananas for baking _**
 
 <!-- wp:paragraph -->
 
- Ripe bananas have more nutrition and natural sugars than their yellow counterparts, making them superior for baking! My go-to for ripe bananas is banana bread, but you can also freeze and blend for vegan ice cream, and add to pancake batter. Check out my [super simple banana bread recipe](http://thezeroist.com/food-shopping/5-ingredient-banana-bread/) for using up ripe bananas. 
+ Ripe bananas have more nutrition and natural sugars than their yellow counterparts, making them superior for baking! My go-to for ripe bananas is banana bread, but you can also freeze and blend for vegan ice cream, and add to pancake batter. Check out my [super simple banana bread recipe](http://thezeroist.com/food-shopping/5-ingredient-banana-bread/) for using up ripe bananas.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-**7. Use the leaves**  
+**7. Use the leaves**
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-The leaves or green tops of root vegetables are nutritious and becoming a more popular ingredient in dishes. Beet leaves and cauliflower leaves are tasty sautéed with olive oil and salt. If you are using broccoli and cauliflower in any recipe, add in the leaves and stems (tough part of broccoli stems removed first) for more flavor. Bottom line, just treat the leaves like part of the vegetable and eat them up! 
+The leaves or green tops of root vegetables are nutritious and becoming a more popular ingredient in dishes. Beet leaves and cauliflower leaves are tasty sautéed with olive oil and salt. If you are using broccoli and cauliflower in any recipe, add in the leaves and stems (tough part of broccoli stems removed first) for more flavor. Bottom line, just treat the leaves like part of the vegetable and eat them up!
 
 <!-- /wp:paragraph -->
 
@@ -198,7 +198,7 @@ The leaves or green tops of root vegetables are nutritious and becoming a more p
 
 <!-- wp:paragraph -->
 
-Whenever I find myself having way too many bits of vegetables or herbs in the fridge - a half onion here, leftover parsley from a dinner recipe there - I make an omelette. Adding eggs is a great way to use up the odd vegetable leftover or vegetables that you want to use up before they go bad. An "eat out the fridge omelette" makes an appearance many Saturday mornings in our house. 
+Whenever I find myself having way too many bits of vegetables or herbs in the fridge - a half onion here, leftover parsley from a dinner recipe there - I make an omelette. Adding eggs is a great way to use up the odd vegetable leftover or vegetables that you want to use up before they go bad. An "eat out the fridge omelette" makes an appearance many Saturday mornings in our house.
 
 <!-- /wp:paragraph -->
 

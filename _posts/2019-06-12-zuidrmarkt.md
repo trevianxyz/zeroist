@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Zuidrmarkt		"
+title: "Zuidrmarkt		"
 date: "2019-06-12"
-tags: 
+tags:
   - "Amsterdam"
   - "City Guides"
   - "farmersmarket"
@@ -27,7 +27,7 @@ tags:
 
 <!-- wp:paragraph -->
 
-Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals' market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste.   
+Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals' market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste.
 
 <!-- /wp:paragraph -->
 

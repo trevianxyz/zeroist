@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Zero Waste Cleaning Swaps		"
+title: "Zero Waste Cleaning Swaps		"
 date: "2019-05-29"
 tags: 
   - "All Geographies"

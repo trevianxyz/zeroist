@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				7 Simple Ways To Reduce Kitchen Waste		"
+title: "7 Simple Ways To Reduce Kitchen Waste		"
 date: "2019-05-22"
 tags: 
   - "All Geographies"

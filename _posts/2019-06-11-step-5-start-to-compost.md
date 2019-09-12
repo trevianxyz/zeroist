@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Step 5: Start to Compost		"
+title: "Step 5: Start to Compost		"
 date: "2019-06-11"
-tags: 
+tags:
   - "All Geographies"
   - "food waste"
   - "method"
@@ -36,7 +36,7 @@ Are you ready to take things to the next level with composting?&nbsp;Keeping foo
 
 <!-- wp:paragraph -->
 
-I get that composting can either be super simple or more difficult, depending on where you live and whether or not you have outdoor space. Here's a quick overview on how to get started composting, no matter where you live, with the 3 most common ways to compost. 
+I get that composting can either be super simple or more difficult, depending on where you live and whether or not you have outdoor space. Here's a quick overview on how to get started composting, no matter where you live, with the 3 most common ways to compost.
 
 <!-- /wp:paragraph -->
 
@@ -93,7 +93,7 @@ With several different ways to compost, the first step is to know your options a
 
 <!-- wp:paragraph -->
 
-It's easiest if you collect your scraps in the kitchen as you go. You can keep scraps in a bowl or container in the freezer, or you can keep an airtight container under the sink. The freezer is my preferred option because then there is no chance of fruit flies getting in. Both ways are odor-free if you empty the scraps into your compost each week.   
+It's easiest if you collect your scraps in the kitchen as you go. You can keep scraps in a bowl or container in the freezer, or you can keep an airtight container under the sink. The freezer is my preferred option because then there is no chance of fruit flies getting in. Both ways are odor-free if you empty the scraps into your compost each week.
 
 Each compost system has slightly different restrictions on what can and can't be added, so confirm before collecting.
 

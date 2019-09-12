@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Where to Shop		"
+title: "Where to Shop		"
 date: "2019-06-12"
 ---
 

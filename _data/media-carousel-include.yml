@@ -9,13 +9,13 @@ blogs:
     action:
       url: "/cleaning-swaps"
       title: "Read More"
-  - title: "Zero Waste Tips for Buying New Things"
+  - title: "Tips for Buying New Things"
     image: "assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
       url: "/buy-something-new"
       title: "Read More"
-  - title: "Zero Waste Tips for Buying New Things"
-    image: "assets/img/tips-swaps/BuySomethingNew.jpg"
+  - title: "Simple Swaps for Kids"
+    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
     action:
-      url: "/buy-something-new"
+      url: "/simple-zero-waste-swaps-for-kids"
       title: "Read More"

@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				3 Reasons to Use up Overripe Bananas (and the Easiest Banana Bread Recipe, Too)		"
+title: "3 Reasons to Use up Overripe Bananas (and the Easiest Banana Bread Recipe, Too)		"
 date: "2019-04-18"
 tags: 
   - "All Geographies"

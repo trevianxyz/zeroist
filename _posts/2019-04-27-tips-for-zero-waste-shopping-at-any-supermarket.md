@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				7 Tips for Plastic-Free Shopping at any Supermarket		"
+title: "7 Tips for Plastic-Free Shopping at any Supermarket		"
 date: "2019-04-27"
-tags: 
+tags:
   - "All Geographies"
   - "Blog post"
   - "Food"
@@ -22,7 +22,7 @@ tags:
 
 <!-- wp:paragraph -->
 
-Many of us don't have easy access to a bulk grocery story or a farmers market. This makes zero waste shopping harder, but definitely not impossible. I only visit a bulk store once or twice a month because the closest one to me is not in my neighborhood. This means I am frequently navigating the regular supermarket near my house to do some zero waste and low waste shopping. 
+Many of us don't have easy access to a bulk grocery story or a farmers market. This makes zero waste shopping harder, but definitely not impossible. I only visit a bulk store once or twice a month because the closest one to me is not in my neighborhood. This means I am frequently navigating the regular supermarket near my house to do some zero waste and low waste shopping.
 
 <!-- /wp:paragraph -->
 
@@ -34,7 +34,7 @@ ZERO waste shopping is&nbsp;buying&nbsp;items from a store, usually a bulk store
 
 <!-- wp:paragraph -->
 
-Here are tips for reducing waste at any supermarket. 
+Here are tips for reducing waste at any supermarket.
 
 <!-- /wp:paragraph -->
 
@@ -46,7 +46,7 @@ Here are tips for reducing waste at any supermarket.
 
 <!-- wp:paragraph -->
 
-Some produce is pre-wrapped in plastic, so opt for the loose produce you can put straight into your cart or into your own produce bag. Food is grown in the dirt and not washed before it gets to a store -- buying it already wrapped in plastic doesn't make it any "cleaner." Just buy it loose and wash it when you get home.  For things that really do require a bag - green beans, for example - bring your own produce bag. Bring a pillow case for all it matters, you'll see that in most stores anything goes! 
+Some produce is pre-wrapped in plastic, so opt for the loose produce you can put straight into your cart or into your own produce bag. Food is grown in the dirt and not washed before it gets to a store -- buying it already wrapped in plastic doesn't make it any "cleaner." Just buy it loose and wash it when you get home.  For things that really do require a bag - green beans, for example - bring your own produce bag. Bring a pillow case for all it matters, you'll see that in most stores anything goes!
 
 <!-- /wp:paragraph -->
 
@@ -58,7 +58,7 @@ Some produce is pre-wrapped in plastic, so opt for the loose produce you can put
 
 <!-- wp:paragraph -->
 
-Always opt for non-plastic packaging: this includes glass, paper, cardboard and metal. Despite good intentions, only nine percent of plastic is actually recycled each year - we simply consume waaay more plastic than there is capacity to recycle.  So when eyeing those eggs in a plastic carton or cardboard, always grab the cardboard. 
+Always opt for non-plastic packaging: this includes glass, paper, cardboard and metal. Despite good intentions, only nine percent of plastic is actually recycled each year - we simply consume waaay more plastic than there is capacity to recycle.  So when eyeing those eggs in a plastic carton or cardboard, always grab the cardboard.
 
 <!-- /wp:paragraph -->
 
@@ -93,7 +93,7 @@ Here are some items that I can frequently find without plastic at my local super
 
 <!-- wp:paragraph -->
 
-When plastic is unavoidable, buy the biggest pack possible (assuming you can use up, freeze or store the extra food properly, so it won't go to waste). The one large container is better than numerous smaller ones because it uses less packaging. 
+When plastic is unavoidable, buy the biggest pack possible (assuming you can use up, freeze or store the extra food properly, so it won't go to waste). The one large container is better than numerous smaller ones because it uses less packaging.
 
 <!-- /wp:paragraph -->
 
@@ -105,7 +105,7 @@ When plastic is unavoidable, buy the biggest pack possible (assuming you can use
 
 <!-- wp:paragraph -->
 
-Does your supermarket have an amazing deli? Don't miss out! Just ask that things be put into your own reusable containers. Some stores have more familiarity with this than others. Just make sure your container is sparking clean and explain your motivation for skipping plastic, and most stores won't say no. 
+Does your supermarket have an amazing deli? Don't miss out! Just ask that things be put into your own reusable containers. Some stores have more familiarity with this than others. Just make sure your container is sparking clean and explain your motivation for skipping plastic, and most stores won't say no.
 
 <!-- /wp:paragraph -->
 
@@ -133,7 +133,7 @@ If your supermarket has a fresh bakery section, toss rolls or pastries straight 
 
 <!-- wp:paragraph -->
 
-And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping. 
+And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping.
 
 <!-- /wp:paragraph -->
 

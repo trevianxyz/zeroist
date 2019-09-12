@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				How to Advocate for a Low Waste World		"
+title: "How to Advocate for a Low Waste World		"
 date: "2019-05-22"
-tags: 
+tags:
   - "activism"
   - "All Geographies"
   - "Blog post"
@@ -38,7 +38,7 @@ As consumers, one of the most powerful tools we have to drive change is where we
 
 <!-- wp:paragraph -->
 
-The way we truly get to zero waste is when consuming zero-waste and package free is so easy that everyone can get involved - not just people who have access to bulk stores or have the time and money to search out zero waste alternatives. Here are 8 ways we can all help push for the systemic changes necessary for a more inclusive zero waste movement.  
+The way we truly get to zero waste is when consuming zero-waste and package free is so easy that everyone can get involved - not just people who have access to bulk stores or have the time and money to search out zero waste alternatives. Here are 8 ways we can all help push for the systemic changes necessary for a more inclusive zero waste movement.
 
 <!-- /wp:paragraph -->
 

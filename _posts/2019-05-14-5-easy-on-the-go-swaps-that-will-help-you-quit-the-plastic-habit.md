@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Easy Swaps to Reduce Waste When You're On The Go		"
+title: "Easy Swaps to Reduce Waste When You're On The Go		"
 date: "2019-05-14"
 tags: 
   - "All Geographies"

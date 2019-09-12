@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				5 Ways to Store Food Without Plastic		"
+title: "5 Ways to Store Food Without Plastic		"
 date: "2019-05-20"
-tags: 
+tags:
   - "All Geographies"
   - "Blog post"
   - "Kitchen"
@@ -56,13 +56,13 @@ About 8 years ago I stopped using all disposables in the kitchen - Ziploc plasti
 
 <!-- wp:paragraph -->
 
-Sometimes, a snack or meal on-the-go is a necessity, in which case a stainless steel box or a reusable silicone bag comes in handy. I also have some old Tupperwares which I continue to use for snacks and picnics just because I have them already. 
+Sometimes, a snack or meal on-the-go is a necessity, in which case a stainless steel box or a reusable silicone bag comes in handy. I also have some old Tupperwares which I continue to use for snacks and picnics just because I have them already.
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-I really recommend using up what you have before buying new, or givING things you no longer want to a friend who will buy it anyways. When you do buy new reusable items, go for non-plastic and quality items, as they will last for much longer than their plastic counterparts! 
+I really recommend using up what you have before buying new, or givING things you no longer want to a friend who will buy it anyways. When you do buy new reusable items, go for non-plastic and quality items, as they will last for much longer than their plastic counterparts!
 
 <!-- /wp:paragraph -->
 
@@ -74,7 +74,7 @@ I really recommend using up what you have before buying new, or givING things yo
 
 <!-- wp:paragraph -->
 
-**Freeze food in glass. **Freezing food in glass is absolutely possible and your jars will never break if you do it correctly: 
+**Freeze food in glass. **Freezing food in glass is absolutely possible and your jars will never break if you do it correctly:
 
 <!-- /wp:paragraph -->
 

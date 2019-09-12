@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Testing purpose		"
+title: "Testing purpose		"
 date: "2019-05-22"
 ---
 

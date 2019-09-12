@@ -1,8 +1,8 @@
 ---
 layout: "post"
-title: "\n				Simple Zero Waste Swaps for Kids		"
+title: "Simple Zero Waste Swaps for Kids"
 date: "2019-05-14"
-tags: 
+tags:
   - "Blog post"
   - "Kids"
   - "kids"
@@ -21,7 +21,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1540} -->
-<figure class="wp-block-image">![](/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg)</figure>
+<figure class="wp-block-image">/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg)</figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"textColor":"very-dark-gray"} -->
@@ -32,7 +32,7 @@ I have three small kids, so I'm the first to admit that kids make waste reductio
 
 <!-- wp:paragraph {"textColor":"very-dark-gray"} -->
 
-But, there are some zero waste swaps for kids that are really simple to do. Like switching from markers (unrecyclable, plus you leave the cap off and their toast) to colored pencils (no plastic, no caps to lose!) Many zero waste swaps for kids also encourage healthy eating and non-toxic alternatives, too. Win for our kids, win for their planet. 
+But, there are some zero waste swaps for kids that are really simple to do. Like switching from markers (unrecyclable, plus you leave the cap off and their toast) to colored pencils (no plastic, no caps to lose!) Many zero waste swaps for kids also encourage healthy eating and non-toxic alternatives, too. Win for our kids, win for their planet.
 
 <!-- /wp:paragraph -->
 

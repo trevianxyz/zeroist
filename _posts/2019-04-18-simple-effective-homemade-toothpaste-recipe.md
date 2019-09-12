@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "\n				Simple, Effective Homemade Toothpaste		"
+title: "Simple, Effective Homemade Toothpaste		"
 date: "2019-04-18"
 tags: 
   - "All Geographies"
