@@ -269,7 +269,7 @@ img.card-img-top:hover {
 
 img.post-page-img {
   width: 100%;
-  height: 400px; 
+  height: 400px;
 }
 
 .card-title {
@@ -279,6 +279,14 @@ img.post-page-img {
 
 .card {
   border: none !important;
+}
+
+button.btn {
+  font-family: Montserrat, sans-serif;
+    font-size: 0.688rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
 }
 
 a.nav-link.dropdown-toggle:visited {
