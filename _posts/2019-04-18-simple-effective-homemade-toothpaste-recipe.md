@@ -9,7 +9,7 @@ image: /assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-ima
 
 <!-- wp:heading {"level":4} -->
 
-#### _Skip the questionable ingredients and plastic tubes. _
+#### Skip the questionable ingredients and plastic tubes.
 
 <!-- /wp:heading -->
 
