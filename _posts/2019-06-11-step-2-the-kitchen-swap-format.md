@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: "step-post-page"
 title: "Step 2: The Kitchen Swap"
 date: "2019-06-11"
 tags:
@@ -91,5 +91,3 @@ There are also some kitchen items that are not overnight fixes - like swapping p
 <!-- wp:paragraph -->
 
 You can find some more of my favorite kitchen swaps [here](http://thezeroist.com/category/kitchen/).
-
-<!-- /wp:paragraph -->

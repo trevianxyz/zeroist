@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: "step-post-page"
 title: "Step 3: A Cleaner Way to Clean"
 date: "2019-06-11"
 tags:

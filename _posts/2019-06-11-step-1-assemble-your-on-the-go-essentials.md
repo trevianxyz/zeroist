@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: "step-post-page"
 title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:

@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: "step-post-page"
 title: "Step 5: Start to Compost"
 date: "2019-06-11"
 tags:
@@ -7,7 +7,7 @@ tags:
 image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
 permalink: /step-5-start-to-compost
 ---
- 
+
 
 #### **_Goal: Take food out of the waste stream_****_and put it back into the earth._**
 

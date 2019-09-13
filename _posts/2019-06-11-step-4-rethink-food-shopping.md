@@ -1,5 +1,5 @@
 ---
-layout: "post"
+layout: "step-post-page"
 title: "Step 4: Rethink Food Shopping"
 date: "2019-06-11"
 tags:

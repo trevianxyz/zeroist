@@ -41,18 +41,3 @@ And while I know everyone’s path is a little different, having a method that b
         {% endfor %}
   </article>
 </div>
-
-  <div class="header-text text-center">Steps</div>
-<div class="d-flex popular">
-   <div class="d-flex justify-content-center customer-logos slider">
-     {% for item in site.data.zerosteps.steps limit:4 %}
-    <div class="col-3">
-    <div class="slide">
-      <h6 class="font-weight-bold">Step {{ item.order }}</h6>
-      <h4 class="font-weight-bold">{{ item.title }}</h4>
-      <a href="{{ item.action.url }}"> <img src="{{ item.image }}" class="rounded"> </a>
-    </div>
-    </div>
-  {% endfor %}
-   </div>
-</div>
