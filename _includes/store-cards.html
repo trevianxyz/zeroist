@@ -1,0 +1,16 @@
+<div class="d-flex flex-row ">
+{% for store in data.locations limit:4 %}
+<div class="col-3">
+<div class="card">
+    <div class="popup__img" style="background-image: url('{{ site.baseurl | append: marker.img }}');"></div>
+    <h5 class="popup__subheading">{{ marker.type }}</h5>
+    <h3 class="popup__heading">{{ marker.name }}</h3>
+    <p class="popup__text">
+        {{ marker.desc | truncate: 100 }}
+        <br>
+        <a class="popup__button" href="{{ site.baseurl }}{{ marker.url }}">Read More</a>
+    </p>
+</div>`
+{% endfor %}
+</div>
+</div>

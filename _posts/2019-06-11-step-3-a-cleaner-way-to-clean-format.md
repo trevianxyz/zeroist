@@ -9,7 +9,7 @@ tags:
   - "steps"
   - "step3"
 permalink: /step-3-a-cleaner-way-to-clean-format
-image: /assets/img/method/Step1.jpg
+image: /assets/img/steps/step1.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

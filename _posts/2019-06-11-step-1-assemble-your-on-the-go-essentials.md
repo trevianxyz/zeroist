@@ -5,7 +5,7 @@ date: "2019-06-11"
 tags:
   - "steps"
   - "step1"
-image: /assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg
+image: /assets/img/steps/step1.jpg
 permalink: /step-1-assemble-your-on-the-go-essentials
 ---
 
