@@ -31,7 +31,7 @@ markers:
     type: "Food"
     index: 'eat'
     desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
-    url: "https://ekoplaza.nl/"
+    url: "/2019/06/12/ekoplaza"
   - lat: 52.3562017
     lng: 4.8977465
     img: '/assets/img/map-ams/ecologish.JPG'
@@ -39,7 +39,7 @@ markers:
     type: "Bath & Cleaning"
     index: 'bathCleaning'
     desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
-    url: "https://www.diysoap.nl/en/"
+    url: "/diysoap"
   - lat: 52.3837964
     lng: 4.8644848
     img: '/assets/img/map-ams/ecologish.JPG'
@@ -55,7 +55,7 @@ markers:
     type: "Kitchen & Gear"
     index: 'kitchenGear'
     desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
-    url: "https://www.dille-kamille.nl"
+    url: "/dille-kamille"
   - lat: 52.3793193
     lng: 4.8844743
     img: '/assets/img/map-ams/noordemarkt.jpg'

@@ -6,19 +6,14 @@ tags:
   - "Amsterdam"
   - "City Guides"
   - "farmersmarket"
+permalink: /zuidrmarkt
+image: /assets/images/2019-06-12-zuidrmarkt-zuider.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### _Every Saturday from 9.30am - 5pm._
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1777,"align":"center","width":680,"height":511} -->
-<img class="img-thumbnail" src="/assets/images/2019-06-12-zuidrmarkt-zuider.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:heading {"level":4} -->
+ 
 
 #### _Jacob Obrechtstraat 38 (Jacob Obrechtstraat / Johnannes Verhulstraat) 1071MR Amsterdam_
 
