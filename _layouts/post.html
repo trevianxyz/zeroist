@@ -7,9 +7,11 @@ layout: default
    <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
    <br>
 
+  {% if page.show-image-first %}
+  <img src="{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
+    {% else %}
   <img src="{{ page.image }}" class="post-page-img mx-auto mb-4" />
-
-
+  {% endif %}
 
   {% if post.subheading %}
    `<div class="subheading mb-3">
@@ -20,5 +22,3 @@ layout: default
   {% endif %}
 
     {{ content }}
-
-</div>

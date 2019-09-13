@@ -14,7 +14,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1460,"align":"center","width":686,"height":456} -->
-<div class="wp-block-image"><figure class="aligncenter is-resized">(/assets/images/2019-06-11-get-started-the-zeroist-method-Food-list.jpg" ></div>
+<img class="post-page-img mx-auto"><figure class="aligncenter is-resized">(/assets/images/2019-06-11-get-started-the-zeroist-method-Food-list.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

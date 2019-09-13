@@ -7,16 +7,16 @@ tags:
   - "tipsSwaps"
   - "travel-lifestyle"
 image: /assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg
+show-image-first: /assets/images/kids-1920x1280.jpg
 ---
 
-<!-- wp:heading {"level":4} -->
-
+ 
 #### _As cute as they are, kids can make a lot of trash! Some swaps are super simple to make. Figure out which work for your household and get after it.&nbsp;_
 
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1540} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg" >
+
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"textColor":"very-dark-gray"} -->
@@ -32,11 +32,11 @@ But, there are some zero waste swaps for kids that are really simple to do. Like
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1708,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:image {"id":1709,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -44,7 +44,7 @@ But, there are some zero waste swaps for kids that are really simple to do. Like
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1710,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

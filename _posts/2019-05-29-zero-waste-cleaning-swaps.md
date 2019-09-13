@@ -30,7 +30,7 @@ Although I'm usually not a fan of do-it-yourself projects, I make an exception f
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1674,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

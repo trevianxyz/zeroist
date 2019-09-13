@@ -27,7 +27,7 @@ Here's my list of zero waste kitchen swaps:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1383,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

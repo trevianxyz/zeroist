@@ -4,14 +4,8 @@ title: "How to Advocate for a Low Waste World"
 date: "2019-05-22"
 tags:
   - "Activism"
-
-
   - "climate change"
-  - "Kids"
-
-  - "tipsSwaps"
   - "travel-lifestyle"
-
 image: /assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg
 ---
 

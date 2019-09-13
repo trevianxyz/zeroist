@@ -3,8 +3,7 @@ layout: "post"
 title: "Easy Swaps to Reduce Waste When You're On The Go"
 date: "2019-05-14"
 tags:
-  - "On the go"
-    - "travel-lifestyle"
+  - "travel-lifestyle"
 image: /assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg
 ---
 
@@ -58,5 +57,5 @@ Zero waste is just a series of small and simple changes that when done consisten
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1470,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-swaps-for-website-V4.jpg" ></div>
+<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-swaps-for-website-V4.jpg" >
 <!-- /wp:image -->
