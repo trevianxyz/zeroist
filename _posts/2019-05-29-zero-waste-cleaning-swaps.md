@@ -5,6 +5,7 @@ date: "2019-05-29"
 tags:
   - "Cleaning"
   - "DIY"
+image: /assets/images/zerowaste_347.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

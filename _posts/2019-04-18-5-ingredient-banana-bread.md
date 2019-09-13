@@ -4,7 +4,6 @@ title: "3 Reasons to Use up Overripe Bananas (and the Easiest Banana Bread Recip
 date: "2019-04-18"
 tags:
   - "Food"
-  - "Kitchen"
 image: /assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg
 ---
 
