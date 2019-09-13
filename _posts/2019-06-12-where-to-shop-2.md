@@ -7,8 +7,7 @@ tags:
 image: /assets/images/2019-06-12-where-to-shop-2-Copy-of-Amsterdam-2.png
 ---
 
-<!-- wp:image {"id":1810,"align":"center"} -->
-<div class="wp-block-image"><figure class="aligncenter">![](/assets/images/2019-06-12-where-to-shop-2-Copy-of-Amsterdam-2.png" ></div>
+<img class="img-thumbnail" src="/assets/images/2019-06-12-where-to-shop-2-Copy-of-Amsterdam-2.png" >
 <!-- /wp:image -->
 
 <!-- wp:separator -->

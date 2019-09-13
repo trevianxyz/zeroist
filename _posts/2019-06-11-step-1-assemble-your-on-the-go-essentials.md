@@ -3,13 +3,13 @@ layout: "post"
 title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:
-  - "On the go"
+  - "steps"
 image: /assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg
 ---
 
 <!-- wp:heading {"level":4,"align":"center"} -->
 
-#### _Goal: Assemble your on the go kit to jumpstart the zero waste journey_&nbsp;
+#### Goal: Assemble your on the go kit to jumpstart the zero waste journey_&nbsp;
 
 <!-- /wp:heading -->
 

@@ -3,12 +3,13 @@ layout: "post"
 title: "Easy Swaps to Reduce Waste in Your Bathroom"
 date: "2019-05-22"
 tags:
-  - "Bathroom"
+  - "bathBeauty"
+image: /assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
-#### _Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you._
+#### Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you.
 
 <!-- /wp:heading -->
 

@@ -3,14 +3,13 @@ layout: "post"
 title: "Step 4: Rethink Food Shopping"
 date: "2019-06-11"
 tags:
-  - "Food"
-  - "Kitchen"
+  - "steps"
 image: /assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
-#### **_Goal: Establish&nbsp;_****_your_****_low-waste food shopping routine.&nbsp;_**
+#### **Goal: Establish&nbsp;_****_your_****_low-waste food shopping routine.&nbsp;**
 
 <!-- /wp:heading -->
 

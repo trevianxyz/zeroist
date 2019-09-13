@@ -2,22 +2,17 @@
 layout: "post"
 title: "Step 3: A Cleaner Way to Clean"
 date: "2019-06-11"
-tags: 
-
-  - "Cleaning"
+tags:
   - "DIY"
-  
-  - "method"
-  - "method2"
-  - "step3"
   - "sustainable living"
   - "The Zeroist Method"
-  
+  - "steps"
+
 ---
 
 <!-- wp:heading {"level":4} -->
 
-#### **_Goal: Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives._**
+#### **Goal: Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives.**
 
 <!-- /wp:heading -->
 
@@ -27,7 +22,7 @@ tags:
 
 <!-- wp:paragraph -->
 
-Bathroom and cleaning items are tackled together because they all tend to be slower-to-use items that take time to use up and replace. Seeing results here requires patience -these changes don't happen overnight. Over time, as you use up what you have, you will be able to replace items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste. 
+Bathroom and cleaning items are tackled together because they all tend to be slower-to-use items that take time to use up and replace. Seeing results here requires patience -these changes don't happen overnight. Over time, as you use up what you have, you will be able to replace items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste.
 
 <!-- /wp:paragraph -->
 
@@ -39,7 +34,7 @@ Bathroom and cleaning items are tackled together because they all tend to be slo
 
 <!-- wp:paragraph -->
 
-On a day when you have 30 minutes, make a list (yes, an actual list) of all the bathroom and cleaning products in your home. Thisis to build awareness of the things we use as part of our daily hygiene and cleaning routines. People usually have waaaay more than they thought they did. (How many lotions are we hoarding in the bathroom cupboard?! How many spray cleaners for the counter top?!) 
+On a day when you have 30 minutes, make a list (yes, an actual list) of all the bathroom and cleaning products in your home. Thisis to build awareness of the things we use as part of our daily hygiene and cleaning routines. People usually have waaaay more than they thought they did. (How many lotions are we hoarding in the bathroom cupboard?! How many spray cleaners for the counter top?!)
 
 <!-- /wp:paragraph -->
 
@@ -87,7 +82,7 @@ Researching where to buy new products usually includes a mix of looking online t
 
 <!-- wp:paragraph -->
 
-Expect to replace bathroom & cleaning items every 6 to 8 weeks. Because most zero waste products are very concentrated in a bar form - liquid soap is about 70% water- you'll find the they actually last longer than what you're used to. You may now be going to a few new stores to get these products, but you won't have to do it often. 
+Expect to replace bathroom & cleaning items every 6 to 8 weeks. Because most zero waste products are very concentrated in a bar form - liquid soap is about 70% water- you'll find the they actually last longer than what you're used to. You may now be going to a few new stores to get these products, but you won't have to do it often.
 
 <!-- /wp:paragraph -->
 
@@ -99,7 +94,7 @@ Expect to replace bathroom & cleaning items every 6 to 8 weeks. Because most zer
 
 <!-- wp:paragraph -->
 
-99% of the time I don't like DIY products because, really, who has the time? If I can buy something cheaply and responsibly, my preference is to do that. 
+99% of the time I don't like DIY products because, really, who has the time? If I can buy something cheaply and responsibly, my preference is to do that.
 
 <!-- /wp:paragraph -->
 
@@ -111,7 +106,7 @@ However, I've found that there are a few things that are so quick, simple and in
 
 <!-- wp:paragraph -->
 
-Find my full list of [zero waste cleaning swaps](http://thezeroist.com/cleaning/zero-waste-cleaning-swaps/) here. 
+Find my full list of [zero waste cleaning swaps](http://thezeroist.com/cleaning/zero-waste-cleaning-swaps/) here.
 
 <!-- /wp:paragraph -->
 

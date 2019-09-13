@@ -1,12 +1,7 @@
-<div class="d-flex flex-row">
-  <div class="w-25">
-    <img src="{{ site.baseurl }}{{ blogpost.image }}" class="img-thumbnail" alt="Image" />
-  </div>
-  <div>
-    <h2 class="float-left">
-      <a class="media-link" href="{{ site.baseurl}}{{ blogpost.url }}" target="_blank" title="{{ post.title }}">
-        {{ blogpost.title }}
-      </a>
-    </h2>
-  </div>
+<div class="d-flex flex-column">
+  <h2 class="mx-auto m-4 pb-4 blogroll-title-text">
+    <a class="media-link" href="{{ site.baseurl}}{{ blogpost.url }}" target="_blank" title="{{ blogpost.title }}">{{ blogpost.title }}
+    </a>
+  </h2>
+  <img src="{{ site.baseurl }}{{ blogpost.image }}" class="w-75 mx-auto" alt="Image" />
 </div>

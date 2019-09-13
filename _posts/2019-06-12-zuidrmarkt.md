@@ -16,7 +16,7 @@ tags:
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1777,"align":"center","width":680,"height":511} -->
-<div class="wp-block-image"><figure class="aligncenter is-resized">![](/assets/images/2019-06-12-zuidrmarkt-zuider.jpg" ></div>
+<img class="img-thumbnail" src="/assets/images/2019-06-12-zuidrmarkt-zuider.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4} -->

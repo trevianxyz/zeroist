@@ -3,21 +3,14 @@ layout: "post"
 title: "Step 2: The Kitchen Swap"
 date: "2019-06-11"
 tags:
-
-  - "Kitchen"
-
-  - "method"
-  - "method2"
   - "step2"
-  - "sustainable living"
-  - "swaps"
+  - "steps"
   - "The Zeroist Method"
-
 ---
 
 <!-- wp:heading {"level":4} -->
 
-#### **_Goal: Swap common&nbsp;_****_items to clean up your kitchen routine._**
+#### **Goal: Swap common&nbsp;_****_items to clean up your kitchen routine.**
 
 <!-- /wp:heading -->
 

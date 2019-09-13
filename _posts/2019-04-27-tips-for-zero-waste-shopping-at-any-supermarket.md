@@ -8,8 +8,6 @@ tags:
 image: /assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg
 ---
 
-<!-- wp:heading {"level":4} -->
-
 #### _Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me._
 
 <!-- /wp:heading -->

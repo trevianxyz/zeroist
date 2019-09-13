@@ -3,12 +3,9 @@ layout: "post"
 title: "Zero Waste Tips for Buying New Things"
 date: "2019-06-02"
 tags:
-
-
-
   - "tipsSwaps"
-- "travel-lifestyle"
-
+  - "travel-lifestyle"
+image: /assets/images/2019-06-02-3-tips-for-a-zero-waste-mindset-zero-waste-lifestyle-resize-1.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

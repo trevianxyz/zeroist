@@ -324,8 +324,14 @@ flex-direction: row;
 }
 
 
-h1.page-title-text {
-  font-size: 3rem !important;
+.page-title-text {
+  letter-spacing: -0.05em !important;
+  text-transform: none !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+}
+
+.blogroll-title-text {
   letter-spacing: -0.05em !important;
   text-transform: none !important;
   font-family: 'Montserrat', sans-serif !important;
@@ -336,6 +342,10 @@ img.blogpost-image {
   border-radius: 8px;
 }
 
+.blogroll-img {
+  width: 1160px;
+  height: 700px;
+}
 
 
 /* SMALL SCREEN BREAKPOINT BELOW*/

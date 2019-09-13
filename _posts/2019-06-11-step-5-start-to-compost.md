@@ -3,8 +3,7 @@ layout: "post"
 title: "Step 5: Start to Compost"
 date: "2019-06-11"
 tags:
-  - "Food"
-  - "Kitchen"
+  - "steps"
 image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
 ---
 
@@ -17,8 +16,6 @@ image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
 <!-- wp:image {"id":1524} -->
 <img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg" >
 <!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 If you've followed Steps 1 through 4, you've eliminated most single-use plastic and waste from your house.&nbsp;With fewer labels and single-use plastic packaging in your kitchen and bathroom, those rooms are looking pretty good, too!&nbsp;
 
