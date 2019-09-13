@@ -262,6 +262,9 @@ img.card-img-top:hover {
   transition: .5s ease;
 }
 
+img.post-page-img {
+  width: 400px;
+}
 
 .card-title {
   align-items: center;

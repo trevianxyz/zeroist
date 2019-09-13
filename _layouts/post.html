@@ -2,14 +2,14 @@
 layout: default
 ---
 
-<div class="d-flex flex-column">
-   {% if post.title %}
-   <h1 class="mx-auto m-4 pb-4 page-title-text">{{ post.title }}</h1>
-   {% endif %}
-   <!--
- {% if page.categories %}
- <h3><span class="badge badge-info">{{ page.categories }}</span></h3>
- {% endif %}-->
+<div class="d-flex flex-column w-75 mx-auto">
+
+   <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
+   <br>
+
+  <img src="{{ page.image }}" class="post-page-img mx-auto mb-4" />
+
+
 
   {% if post.subheading %}
    `<div class="subheading mb-3">
@@ -18,9 +18,7 @@ layout: default
    </strong>
    </div>
   {% endif %}
-`
- {% if post.image %}
-  <img src="{{ post.image }}" class="img-responsive mx-auto" />
-  {% endif %}
-  {{ content }}
+
+    {{ content }}
+
 </div>
