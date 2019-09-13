@@ -14,7 +14,7 @@ image: /assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-stora
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1534} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

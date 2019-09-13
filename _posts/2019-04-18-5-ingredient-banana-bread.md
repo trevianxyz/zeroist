@@ -30,7 +30,7 @@ Here is an extremely simple and delicious recipe for banana bread, and the darke
 
 **1. Overripe bananas have more antioxidant. **
 
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -123,7 +123,7 @@ take you...
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1498} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:list -->
@@ -159,7 +159,7 @@ for added nutrition.&nbsp;
 <!-- /wp:list -->
 
 <!-- wp:image {"id":1499} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

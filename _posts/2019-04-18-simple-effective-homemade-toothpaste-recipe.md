@@ -4,18 +4,12 @@ title: "Simple, Effective Homemade Toothpaste"
 date: "2019-04-18"
 tags:
   - "bathBeauty"
-image: /assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-1.png
+image: /assets/img/tips-swaps/toothpaste1.png
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### Skip the questionable ingredients and plastic tubes.
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":807} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-1.png" >
-<!-- /wp:image -->
 
 <!-- wp:paragraph -->
 
@@ -71,7 +65,7 @@ When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a 
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":808} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-2.png" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste2.png" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -115,8 +109,7 @@ It's that easy.
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":809} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-3.png" >
-<!-- /wp:image -->
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste3.png" ><!-- /wp:image -->
 
 <!-- wp:paragraph -->
 
@@ -131,7 +124,7 @@ When I started making this for my kids I followed the above recipe and added 1 t
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":813} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-simple-effective-homemade-toothpaste-recipe-image-5.png" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste4.png" >
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":4} -->

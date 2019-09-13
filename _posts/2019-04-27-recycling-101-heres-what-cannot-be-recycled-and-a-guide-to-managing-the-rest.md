@@ -14,7 +14,7 @@ image: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1543} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

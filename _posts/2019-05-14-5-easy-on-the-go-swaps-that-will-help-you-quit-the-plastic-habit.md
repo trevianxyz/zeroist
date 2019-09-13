@@ -14,7 +14,7 @@ image: /assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":1489} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

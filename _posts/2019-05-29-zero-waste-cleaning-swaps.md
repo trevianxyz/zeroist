@@ -15,7 +15,7 @@ image: /assets/images/zerowaste_347.jpg
 <!-- /wp:heading -->
 
 <!-- wp:image {"id":735} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-05-29-zero-waste-cleaning-swaps-zerowaste_347.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-05-29-zero-waste-cleaning-swaps-zerowaste_347.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

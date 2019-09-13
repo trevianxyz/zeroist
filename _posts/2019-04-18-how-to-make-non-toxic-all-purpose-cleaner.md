@@ -11,7 +11,7 @@ image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerow
 
 #### _This effective all-purpose cleaner takes 2 minutes to make with common ingredients. The best part it it's completely safe to let kids to "help" you clean. _
 
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" >
 
 I'm okay if my house gets messy, but I don't like it to get dirty. Which
 is why I'm glad I can make a simple and effective zero waste cleaner in no
@@ -138,5 +138,5 @@ Enjoy the good smells and clean kitchen!
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":817} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
 <!-- /wp:image -->
