@@ -64,7 +64,7 @@ marker.on('click', function() {
     <p class="popup__text">
         {{ marker.desc | truncate: 100 }}
         <br>
-        <a class="popup__button" href="{{ marker.url }}">Read More</a>
+        <a class="popup__button" href="{{ site.baseurl }}{{ marker.url }}">Read More</a>
     </p>
 </div>`);
 });
