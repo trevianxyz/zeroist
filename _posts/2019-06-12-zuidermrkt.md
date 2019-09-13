@@ -1,19 +1,19 @@
 ---
 layout: "post"
-title: "Zuidrmarkt"
+title: "Zuidermrkt"
 date: "2019-06-12"
 tags:
   - "Amsterdam"
   - "City Guides"
   - "farmersmarket"
-permalink: /zuidrmarkt
+permalink: /zuidermrkt
 image: /assets/images/2019-06-12-zuidrmarkt-zuider.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### _Every Saturday from 9.30am - 5pm._
- 
+
 
 #### _Jacob Obrechtstraat 38 (Jacob Obrechtstraat / Johnannes Verhulstraat) 1071MR Amsterdam_
 
