@@ -8,7 +8,7 @@ tags:
   - "steps"
   - "The Zeroist Method"
 permalink: /principles-for-future-purchases
-image: /assets/img/TheZeroistMethod/BeyondtheMethod.jpg
+image: /assets/img/method/BeyondtheMethod.jpg
 ---
 
 <!-- wp:heading {"level":4} -->

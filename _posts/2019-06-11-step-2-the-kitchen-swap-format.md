@@ -7,7 +7,7 @@ tags:
   - "steps"
   - "The Zeroist Method"
 permalink: /step-2-the-kitchen-swap-format
-image: /assets/img/TheZeroistMethod/Step2.jpg
+image: /assets/img/method/Step2.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
