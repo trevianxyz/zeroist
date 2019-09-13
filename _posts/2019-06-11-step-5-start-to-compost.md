@@ -5,17 +5,13 @@ date: "2019-06-11"
 tags:
   - "steps"
 image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
+permalink: /step-5-start-to-compost
 ---
-
-<!-- wp:heading {"level":4} -->
+ 
 
 #### **_Goal: Take food out of the waste stream_****_and put it back into the earth._**
 
-<!-- /wp:heading -->
 
-<!-- wp:image {"id":1524} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg" >
-<!-- /wp:image -->
 
 If you've followed Steps 1 through 4, you've eliminated most single-use plastic and waste from your house.&nbsp;With fewer labels and single-use plastic packaging in your kitchen and bathroom, those rooms are looking pretty good, too!&nbsp;
 
@@ -103,11 +99,3 @@ Each compost system has slightly different restrictions on what can and can't be
 If you are composting at homewith backyard or vermicompost, you will soon be producing a nutrient-rich soil. This is great for sprinkling on house plants or in the garden. You will never need to buy a bag of potting soil again. If you don't have a green thumb, see if a friend or neighbor would like it. This stuff is a gardner's gold - I guarantee it will go fast!
 
 <!-- /wp:paragraph -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method" tag="step6" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method2" tag="getstarted, step1, step2, step3, step4" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->

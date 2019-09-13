@@ -6,19 +6,14 @@ tags:
   - "step2"
   - "steps"
   - "The Zeroist Method"
+permalink: /step-2-the-kitchen-swap-format
+image: /assets/img/TheZeroistMethod/Step2.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### **Goal: Swap common&nbsp;_****_items to clean up your kitchen routine.**
 
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1528} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-2-the-kitchen-swap-format-towels2.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 It's time to ditch kitchen disposables and swap them for reusables that will save money and time, eliminate waste and look&nbsp;goodas well. About 8 years ago I stopped using paper towels, zip top plastic bags and plastic wrap. This has probably saved my family around $3500 /&nbsp;€3100 so far, plus lots of time&nbsp;shopping&nbsp;and unnecessary waste.&nbsp;
 
@@ -98,11 +93,3 @@ There are also some kitchen items that are not overnight fixes - like swapping p
 You can find some more of my favorite kitchen swaps [here](http://thezeroist.com/category/kitchen/).
 
 <!-- /wp:paragraph -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method" tag="step3, step4, step5, step6" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method2" tag="getstarted, step1" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->

@@ -7,20 +7,15 @@ tags:
   - "sustainable living"
   - "The Zeroist Method"
   - "steps"
-
+  - "step3"
+permalink: /step-3-a-cleaner-way-to-clean-format
+image: /assets/img/TheZeroistMethod/Step1.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### **Goal: Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives.**
 
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1441} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-3-a-cleaner-way-to-clean-format-zerowaste_455.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 Bathroom and cleaning items are tackled together because they all tend to be slower-to-use items that take time to use up and replace. Seeing results here requires patience -these changes don't happen overnight. Over time, as you use up what you have, you will be able to replace items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste.
 
@@ -107,13 +102,3 @@ However, I've found that there are a few things that are so quick, simple and in
 <!-- wp:paragraph -->
 
 Find my full list of [zero waste cleaning swaps](http://thezeroist.com/cleaning/zero-waste-cleaning-swaps/) here.
-
-<!-- /wp:paragraph -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method" tag="step4, step5, step6" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method2" tag="getstarted, step1, step2" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->

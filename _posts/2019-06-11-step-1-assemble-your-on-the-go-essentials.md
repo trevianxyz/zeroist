@@ -4,19 +4,16 @@ title: "Step 1: Assemble your on the go essentials"
 date: "2019-06-11"
 tags:
   - "steps"
+  - "step1"
 image: /assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg
+permalink: /step-1-assemble-your-on-the-go-essentials
 ---
 
 <!-- wp:heading {"level":4,"align":"center"} -->
 
 #### Goal: Assemble your on the go kit to jumpstart the zero waste journey_&nbsp;
 
-<!-- /wp:heading -->
 
-<!-- wp:image {"id":1718} -->
-<img class="img-thumbnail" src="/assets/images/2019-06-11-step-1-assemble-your-on-the-go-essentials-zerowaste_512.jpg"/>
-
- <!-- wp:paragraph -->
 
 This step is&nbsp;super easy and eliminates most of the daily disposable things we thoughtlessly use and&nbsp;throw away each day because we don't have&nbsp;another option at the time - like a lidded coffee cup, wrapped plastic spoons or a take-out box when you can't finish that big Thai curry. &nbsp;
 
@@ -38,9 +35,6 @@ When I don't have my&nbsp;essentialswith me, I tend to skip the impromptu&nbsp;f
 
 **What you'll need:**
 
-<!-- /wp:paragraph -->
-
-<!-- wp:list -->
 
 *   **Reusable water bottle**- never be thirsty again
 *   **Reusable utensil set with cloth napkin**- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;

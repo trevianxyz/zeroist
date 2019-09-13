@@ -3,28 +3,18 @@ layout: "post"
 title: "Beyond the Method: Principles for Future Purchases"
 date: "2019-06-11"
 tags:
-
   - "travel-lifestyle"
-
-  - "method"
-  - "method2"
   - "step6"
+  - "steps"
   - "The Zeroist Method"
-  - "Shopping"
-  - "Kitchen"
+permalink: /principles-for-future-purchases
+image: /assets/img/TheZeroistMethod/BeyondtheMethod.jpg
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### **_Goal: tackle remaining household waste and apply zero waste thinking to future purchases_**
 
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1535} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-06-11-principles-for-future-purchases-jeans-lifestyle.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 If you've followed&nbsp;this 5 step method so far, you've radically reduced your waste. You've likely eliminated most of the common items that utilize single-use packaging. Well done!
 
@@ -95,11 +85,3 @@ When you do need to buy new, opt for buying high quality items over cheaper alte
 If you want to&nbsp;continue on the zero waste&nbsp;journey&nbsp;even further,&nbsp;here are some ideas to become a [zero waste advocate](http://thezeroist.com/lifestyle/be-a-zero-waste-advocate/).&nbsp;
 
 <!-- /wp:paragraph -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method3" tag="" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method2" tag="getstarted, step1, step2, step3, step4, step5" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->

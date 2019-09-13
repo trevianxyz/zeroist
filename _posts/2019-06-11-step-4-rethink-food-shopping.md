@@ -4,20 +4,15 @@ title: "Step 4: Rethink Food Shopping"
 date: "2019-06-11"
 tags:
   - "steps"
+  - "step4"
 image: /assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg
+permalink: /step-4-rethink-food-shopping
 ---
 
 <!-- wp:heading {"level":4} -->
 
 #### **Goal: Establish&nbsp;_****_your_****_low-waste food shopping routine.&nbsp;**
 
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1445} -->
-<img class="blogpost-image rounded" src="/assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;**highest effort**but also the&nbsp;**highest reward**activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
 
@@ -166,11 +161,3 @@ Zero waste shopping will naturally push you away from packaged, processed food w
 Until there are systemic changes in the way brands package items, give yourself a break.&nbsp;Don't worry about being perfect, just get started.&nbsp;Every small change&nbsp;sends a signal to brands and&nbsp;adds up to a positive impact on the planet.
 
 <!-- /wp:paragraph -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method" tag="step5, step6" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method2" tag="getstarted, step1, step2, step3" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
