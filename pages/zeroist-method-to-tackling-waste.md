@@ -26,18 +26,14 @@ And while I know everyone’s path is a little different, having a method that b
 
 <article>
   {% for step in site.data.zerosteps.steps %}
-          <div class="d-flex flex-row justify-content-between">
-            <div class="w-25">
-              <img src="{{ site.baseurl }}{{ step.image }}" class="img-thumbnail" alt="Image" />
-            </div>
-          <div>
-          <h2 class="align-item-end">
-            <a class="media-link" href="{{ site.baseurl}}{{ step.action.url }}" target="_blank" title="{{ step.title }}">
-              Step {{ step.order }}: {{ step.title }}
-            </a>
-          </h2>
-            </div>
-          </div>
-        {% endfor %}
+    <div class="d-flex flex-row justify-content-start">
+      <img src="{{ site.baseurl }}{{ step.image }}" class="img-thumbnail w-25" alt="Image" />
+        <h2 class="text-left">
+        <a class="media-link" href="{{ site.baseurl}}{{ step.action.url }}" target="_blank" title="{{ step.title }}">
+        Step {{ step.order }}: {{ step.title }}
+        </a>
+    </h2>
+    </div>
+  {% endfor %}
   </article>
 </div>

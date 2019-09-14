@@ -37,7 +37,7 @@ steps:
   - order: '6'
     title: "Beyond the Method: Principles for Future Purchases"
     subheading:
-    image: "/assets/img/method/BeyondtheMethod.jpg"
+    image: "/assets/img/steps/beyond-method.jpg"
     action:
       url: "/principles-for-future-purchases"
       title: "Read More"
