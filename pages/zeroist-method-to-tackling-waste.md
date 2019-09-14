@@ -23,7 +23,6 @@ And while I know everyone’s path is a little different, having a method that b
 #### The Zeroist Method
 
 <div class="w-75 mx-auto">
-
 <article>
   {% for step in site.data.zerosteps.steps %}
     <div class="d-flex flex-row justify-content-start">
