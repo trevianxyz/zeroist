@@ -33,12 +33,3 @@ Here's my list of zero waste kitchen swaps:
 <!-- wp:paragraph -->
 
 _What are some of your favorite kitchen swaps?_
-
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-
-_
-_
-
-<!-- /wp:paragraph -->

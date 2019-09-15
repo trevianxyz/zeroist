@@ -9,18 +9,18 @@ layout: default
 
 <div class="w-75 mx-auto">
   {% if page.show-image-first %}
-  <img src="{{ site.baseurl }}/{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
+  <img src="{{ site.baseurl }}{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
     {% else %}
-  <img src="{{ site.baseurl }}/{{ page.image }}" class="post-page-img mx-auto mb-4" />
+  <img src="{{ site.baseurl }}{{ page.image }}" class="post-page-img mx-auto mb-4" />
   {% endif %}
   </div>
 
-  {% if post.subheading %}
+  {% if page.subheading %}
    `<div class="subheading mb-3">
      <strong>
-   {{ post.subheading }}
+   {{ page.subheading }}
    </strong>
    </div>
   {% endif %}
-
     {{ content }}
+</div>
