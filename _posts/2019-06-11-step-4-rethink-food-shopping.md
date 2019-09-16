@@ -7,11 +7,9 @@ tags:
   - "step4"
 image: /assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg
 permalink: /step-4-rethink-food-shopping
+headline: |
+"Goal: Establish your low-waste food shopping routine."
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### **Goal: Establish&nbsp;_****_your_****_low-waste food shopping routine.&nbsp;**
 
 
 It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;**highest effort**but also the&nbsp;**highest reward**activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.

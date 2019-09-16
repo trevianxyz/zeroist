@@ -6,23 +6,11 @@ tags:
   - "Food"
   - "travel-lifestyle"
 image: /assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg
+headline: |
+Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me.
 ---
 
-#### _Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me._
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1561} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
-
 Many of us don't have easy access to a bulk grocery story or a farmers market. This makes zero waste shopping harder, but definitely not impossible. I only visit a bulk store once or twice a month because the closest one to me is not in my neighborhood. This means I am frequently navigating the regular supermarket near my house to do some zero waste and low waste shopping.
-
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
 
 ZERO waste shopping is&nbsp;buying&nbsp;items from a store, usually a bulk store or farmer's market, where you can bring your own containers or buy certain items loose, without packaging. LOW waste shopping is&nbsp;buying&nbsp;items in paper, glass, metal or other non-plastic packaging.&nbsp;Low waste is sometime all that's possible, and it's a great stride.&nbsp;
 

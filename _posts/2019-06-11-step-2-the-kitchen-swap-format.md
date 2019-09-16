@@ -8,12 +8,9 @@ tags:
   - "The Zeroist Method"
 permalink: /step-2-the-kitchen-swap-format
 image: /assets/img/steps/step2.jpg
+headline: |
+'Swap common items to clean up your kitchen routine'
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### **Goal: Swap common&nbsp;_****_items to clean up your kitchen routine.**
-
 
 It's time to ditch kitchen disposables and swap them for reusables that will save money and time, eliminate waste and look&nbsp;goodas well. About 8 years ago I stopped using paper towels, zip top plastic bags and plastic wrap. This has probably saved my family around $3500 /&nbsp;€3100 so far, plus lots of time&nbsp;shopping&nbsp;and unnecessary waste.&nbsp;
 

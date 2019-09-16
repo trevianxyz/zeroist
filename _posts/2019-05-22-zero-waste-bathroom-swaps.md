@@ -5,19 +5,10 @@ date: "2019-05-22"
 tags:
   - "bathBeauty"
 image: /assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg
+headline: |
+Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you.
 ---
 
-<!-- wp:heading {"level":4} -->
-
-#### Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you.
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1555} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 Small as it is, the bathroom can create a lot of trash!
 

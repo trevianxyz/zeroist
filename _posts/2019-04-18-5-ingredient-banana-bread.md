@@ -5,9 +5,10 @@ date: "2019-04-18"
 tags:
   - "Food"
 image: /assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg
+headline: |
+  Don't let those brown, overripe bananas go to waste. They're healthier and great for baking.
 ---
 
-#### _Don't let those brown, overripe bananas go to waste. They're healthier and great for baking. _
 
 It happens to the best of us. You buy
 bananas, eat a few, then come back a few days later only to find the rest have become too ripe for your taste? Maybe even covered in brown spots or brown altogether?

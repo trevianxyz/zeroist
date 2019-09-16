@@ -5,19 +5,10 @@ date: "2019-04-30"
 tags:
   - "Food"
 image: /assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-8-ways-resized.jpg
+headline: |
+Do you toss out cauliflower leaves and stale bread? Cook with them instead!
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### **_Do you toss out cauliflower leaves and stale bread? Cook with them instead!_**
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1564} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-30-8-ways-to-cook-with-food-you-might-otherwise-toss-out-8-ways-resized.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
+ 
 
 Food waste is a huge issue globally, and many of us may not even realize that some of the food we are tossing out is perfectly edible - and great to cook with!
 

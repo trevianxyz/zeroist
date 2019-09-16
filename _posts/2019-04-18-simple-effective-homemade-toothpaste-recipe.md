@@ -5,17 +5,13 @@ date: "2019-04-18"
 tags:
   - "bathBeauty"
 image: /assets/img/tips-swaps/toothpaste1.png
+headline: |
+  Skip the questionable ingredients and plastic tubes.
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### Skip the questionable ingredients and plastic tubes.
-
-<!-- wp:paragraph -->
 
 When I became pregnant with my first child I began to research the ingredients in everything that I put on and in my body. Given the amount of questionable ingredients in most toothpastes, I decided it had to go. I prefer to use store-bought toothpastes that I can find in a metal tube or a glass jar. Today, there are lots of options.  But when I run out and need something quickly, this homemade toothpaste is effective, it's inexpensive, and it's ridiculous easy to make.  And it tastes like mint chip ice cream. What's not to love?
 
- My dentist says my teeth look good and to keep up what I'm doing (this, plus flossing). However everyone's teeth are different so if you have questions or concerns always check with your dentist.
+My dentist says my teeth look good and to keep up what I'm doing (this, plus flossing). However everyone's teeth are different so if you have questions or concerns always check with your dentist.
 
 <!-- /wp:paragraph -->
 

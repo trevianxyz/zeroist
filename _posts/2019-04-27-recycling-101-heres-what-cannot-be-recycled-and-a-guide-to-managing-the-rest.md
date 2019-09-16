@@ -5,19 +5,10 @@ date: "2019-04-27"
 tags:
   - "Recycling"
 image: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg
+headline: |
+  Don't ruin the party for everyone else. Find out what to do with questionable items like chip bags and_&nbsp;_waxed paper.
+show-image-first: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### _Don't ruin the party for everyone else. Find out what to do with questionable items like chip bags and_&nbsp;_waxed paper._
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1543} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:paragraph -->
 
 We all know that we&nbsp;_should_ recycle, but it seems like very few of us were ever taught the basic rules. Like what to do with questionable items like chip bags and waxed paper, that don't fit neatly into the main paper-plastic-aluminium-glass categories. The good news is recycling properly is easy, once you know how to do it.
 

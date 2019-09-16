@@ -9,11 +9,9 @@ tags:
   - "The Zeroist Method"
 permalink: /principles-for-future-purchases
 image: /assets/img/steps/beyond-method.jpg
+headline: |
+'Goal: tackle remaining household waste and apply zero waste thinking to future purchases'
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### **_Goal: tackle remaining household waste and apply zero waste thinking to future purchases_**
 
 
 If you've followed&nbsp;this 5 step method so far, you've radically reduced your waste. You've likely eliminated most of the common items that utilize single-use packaging. Well done!

@@ -7,12 +7,9 @@ tags:
   - "step1"
 image: /assets/img/steps/step1.jpg
 permalink: /step-1-assemble-your-on-the-go-essentials
+headline: |
+'Goal: Assemble your on the go kit to jumpstart the zero waste journey'
 ---
-
-<!-- wp:heading {"level":4,"align":"center"} -->
-
-#### Goal: Assemble your on the go kit to jumpstart the zero waste journey_&nbsp;
-
 
 
 This step is&nbsp;super easy and eliminates most of the daily disposable things we thoughtlessly use and&nbsp;throw away each day because we don't have&nbsp;another option at the time - like a lidded coffee cup, wrapped plastic spoons or a take-out box when you can't finish that big Thai curry. &nbsp;

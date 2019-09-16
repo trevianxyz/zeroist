@@ -5,9 +5,9 @@ date: "2019-05-22"
 tags:
   - "Kitchen"
 image: /assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-Food-store-resized-1.jpg
+headline: |
+Changes that will make saying good-bye to disposable  paper, packaging and plastics a no-brainer
 ---
-
-#### _Changes that will make saying good-bye to disposable  paper, packaging and plastics a no-brainer_
 
 <a>One big perk of ditching disposable items in the kitchen is that I don't&nbsp;</a>have to run to the store to replace&nbsp;as many&nbsp;items,&nbsp;sinceI'mnot buying them in the first place.&nbsp;Time saver, money saver. Plus, they keep plastic away from my food.&nbsp;
 
