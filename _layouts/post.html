@@ -4,7 +4,7 @@ layout: default
 
 <div class="d-flex flex-column w-75 mx-auto">
 
-   <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
+  <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
    <br>
 
 <div class="w-75 mx-auto">
@@ -13,14 +13,14 @@ layout: default
     {% else %}
   <img src="{{ site.baseurl }}{{ page.image }}" class="post-page-img mx-auto mb-4" />
   {% endif %}
-  </div>
+</div>
 
-  {% if page.subheading %}
+  <!-- {% if page.subheading %}
    `<div class="subheading mb-3">
      <strong>
    {{ page.subheading }}
    </strong>
    </div>
-  {% endif %}
+  {% endif %} -->
     {{ content }}
 </div>
