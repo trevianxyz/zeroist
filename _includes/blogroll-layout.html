@@ -1,14 +1,12 @@
 <div class="d-flex flex-column">
-  <h2 class="mx-auto m-4 pb-4 blogroll-title-text">
+  <h2 class="mx-auto blogroll-title-text">
     <a class="media-link" href="{{ site.baseurl}}{{ blogpost.url }}" target="_blank" title="{{ blogpost.title }}">{{ blogpost.title }}
     </a>
   </h2>
-  <img src="{{ site.baseurl }}{{ blogpost.image }}" class="blogroll-img w-75 mx-auto mb-4" alt="Image" />
-
+  <img src="{{ site.baseurl }}{{ blogpost.image }}" class="blogroll-img mx-auto" alt="Image" />
   {% if blogpost.headline %}
-  <h4 class="mx-auto"><em>{{ blogpost.headline }}</em></h4>
+  <div class="mx-auto blogpost-headline" ><em>{{ blogpost.headline }}</em></div>
   {% endif %}
-
   <a class="media-link mx-auto" href="{{ site.baseurl}}{{ blogpost.url }}" target="_blank" title="{{ blogpost.title }}">
     <button type="button" class="mt-5 btn btn-dark">Read More</button>
   </a>

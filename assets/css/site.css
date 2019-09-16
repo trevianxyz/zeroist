@@ -379,12 +379,13 @@ flex-direction: row;
 }
 
 img.blogpost-image {
-  border-radius: 8px;
+  border-radius: 4px;
 }
 
 img.blogroll-img {
-  border-radius: 8px !important;
-  height: 475px;
+  border-radius: 4px;
+  height: 575px;
+  margin-bottom: 30px;
 }
 
 
@@ -427,6 +428,11 @@ div.steps-img-div {
 img.method-main {
   margin-bottom: 30px;
   padding-bottom: 30px;
+}
+
+div.blogpost-headline {
+  font-size: 24px;
+  font-weight: bolder;
 }
 
 @media (max-width: 767.98px) {
@@ -488,5 +494,25 @@ img.method-image {
   margin-bottom: 5px;
   padding-bottom: 5px;
 }
+
+img.blogroll-img {
+  border-radius: 4px;
+  height: 200px;
+  margin-bottom: 10px;
+}
+
+
+.blogroll-title-text {
+  font-size: 2rem;
+  letter-spacing: -0.05em !important;
+  text-transform: none !important;
+  font-family: 'Montserrat', sans-serif !important;
+  font-weight: 600 !important;
+}
+
+div.blogpost-headline {
+  font-size: 16px;
+}
+
 
 }
