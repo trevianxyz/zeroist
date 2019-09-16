@@ -4,12 +4,13 @@ title: "How to Make Non-Toxic All Purpose Cleaner"
 date: "2019-04-18"
 tags:
   - "tipsSwaps"
+  - "Cleaning"
 image: /assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg
+headline: |
+  "This effective all-purpose cleaner takes 2 minutes to make with common ingredients. The best part it it's completely safe to let kids to "help" you clean."
 ---
 
-<!-- wp:heading {"level":4} -->
 
-#### _This effective all-purpose cleaner takes 2 minutes to make with common ingredients. The best part it it's completely safe to let kids to "help" you clean. _
 
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" >
 

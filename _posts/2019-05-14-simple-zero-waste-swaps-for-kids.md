@@ -7,18 +7,10 @@ tags:
   - "tipsSwaps"
 image: /assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg
 show-image-first: /assets/images/kids-1920x1280.jpg
+headline: |
+  "As cute as they are, kids can make a lot of trash! Some swaps are super simple to make. Figure out which work for your household and get after it."
 ---
 
-
-#### _As cute as they are, kids can make a lot of trash! Some swaps are super simple to make. Figure out which work for your household and get after it.&nbsp;_
-
-<!-- /wp:heading -->
-
-<!-- wp:image {"id":1540} -->
-
-<!-- /wp:image -->
-
-<!-- wp:paragraph {"textColor":"very-dark-gray"} -->
 
 I have three small kids, so I'm the first to admit that kids make waste reduction harder. Lots of kid stuff is made of brightly-colored plastic that cannot be recycled&nbsp;and convenience often comes wrapped in plastic.
 

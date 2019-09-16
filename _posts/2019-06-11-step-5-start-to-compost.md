@@ -67,11 +67,11 @@ With several different ways to compost, the first step is to know your options a
 
 *   **Vermicomposting**- organized and collected by you and turned into compost with the help of a small, secure worm system in your kitchen (or outdoors, if the temp stays above 60 °F/15 °C)
 
-        *   **_How it works: _**Worms are buried under soil and your drop your food scraps straight into the top of the container. Worms speed the compost process so your food scraps break down quickly, odorlesslyand turn into nutrient rich soil.
+        *   **_How it works:_**Worms are buried under soil and your drop your food scraps straight into the top of the container. Worms speed the compost process so your food scraps break down quickly, odorlesslyand turn into nutrient rich soil.
 
         *   **_Best for:_** The apartment dweller or someone with no outdoor space, and no access to commercial compost. Vermicomposting sounds scarier than it is, although it's probably not for the faint of heart because, well, it involves worms.
 
-        *   **_What you'll need: _**A worm composting system, which typically starts around $120/€100 and can be purchased at most garden stores or online.
+        *   **_What you'll need:_**A worm composting system, which typically starts around $120/€100 and can be purchased at most garden stores or online.
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->

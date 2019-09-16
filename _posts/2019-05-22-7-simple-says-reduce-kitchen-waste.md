@@ -4,7 +4,6 @@ title: "7 Simple Ways To Reduce Kitchen Waste"
 date: "2019-05-22"
 tags:
   - "Kitchen"
-  - "tipsSwaps"
 image: /assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-Food-store-resized-1.jpg
 ---
 

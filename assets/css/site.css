@@ -25,7 +25,7 @@ h3 {
 
 hr {
   color: grey !important;
-  border: 1px; 
+  border: 1px;
 }
 
 .header-text {
@@ -284,7 +284,8 @@ img.card-img-top:hover {
 }
 
 img.post-page-img {
-  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
 }
 
 .card-title {

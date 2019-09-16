@@ -5,30 +5,17 @@ date: "2019-06-02"
 tags:
   - "tipsSwaps"
   - "travel-lifestyle"
-image: /assets/images/2019-06-02-3-tips-for-a-zero-waste-mindset-zero-waste-lifestyle-resize-1.jpg
+image: /assets/img/tips-swaps/BuySomethingNew.jpg
+headline: |
+  Beyond buying your household basics, apply zero waste thinking to the way you approach all new purchases.
 ---
 
-<!-- wp:heading {"level":4} -->
-
-#### **_Beyond buying your household basics, apply zero waste thinking to the way you approach all new purchases._**
-
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
 
 Here are the guidelines I use to incorporating zero waste thinking into the way I shop. As a result I buy less which means I save time and spend less money, and I have higher-quality items which I really enjoy owning.
 
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":1633} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-06-02-3-tips-for-a-zero-waste-mindset-zero-waste-lifestyle-resize-1.jpg" >
-<!-- /wp:image -->
-
-<!-- wp:list {"ordered":true} -->
-
-1.  **_ Buy less._**
+1.  **_Buy less._**
  If there's one thing we learned from Marie Kondo is that we all have too much stuff. There is an environmental and human impact to everything we purchase, and consuming less stuff is one of the easiest things any of us can do to preserve our beautiful planet. Second-hand and consignment stores are also great ways to buy "new" without making a big impact.2.
-3.  **_Eliminate what you don't need from your routine. _**
+3.  **_Eliminate what you don't need from your routine._**
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
@@ -45,9 +32,7 @@ Before looking to any "zero waste replacements" to items you have, have a think 
 
 <!-- wp:paragraph -->
 
-The
-natural extension of living zero waste has been to reduce the amount of plastic
-I buy altogether. I've realized that basically anything you purchase now that's
+The natural extension of living zero waste has been to reduce the amount of plastic I buy altogether. I've realized that basically anything you purchase now that's
 made of plastic can be purchased without it. It may be more expensive upfront
 but items made with natural materials are almost always better quality and will
 last longer than the plastic counterpart. Plus, they can be composted or
@@ -63,7 +48,7 @@ My mother-in-law has stainless steel cups that were hers as a kid and now my kid
 
 <!-- wp:paragraph -->
 
-**_4. Buy to last. _**
+**_4. Buy to last._**
 
 <!-- /wp:paragraph -->
 

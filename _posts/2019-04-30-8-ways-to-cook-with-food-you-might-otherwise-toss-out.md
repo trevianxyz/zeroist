@@ -74,7 +74,7 @@ impact on the planet and your wallet.
 
 <!-- wp:paragraph -->
 
-**_1. Eat the skins. _**
+**_1. Eat the skins._**
 
 <!-- /wp:paragraph -->
 
@@ -154,7 +154,7 @@ is what many chefs do, so do as the pros.
 
 <!-- wp:paragraph -->
 
-_6._**_Use overripe bananas for baking _**
+_6._**_Use overripe bananas for baking_**
 
 <!-- /wp:paragraph -->
 

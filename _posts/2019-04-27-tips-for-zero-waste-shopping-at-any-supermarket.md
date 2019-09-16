@@ -83,7 +83,7 @@ Here are some items that I can frequently find without plastic at my local super
 
 <!-- wp:paragraph -->
 
-**3.&nbsp;Buy bigger portions.&nbsp;**
+**3. Buy bigger portions.&nbsp;**
 
 <!-- /wp:paragraph -->
 
@@ -95,7 +95,7 @@ When plastic is unavoidable, buy the biggest pack possible (assuming you can use
 
 <!-- wp:paragraph -->
 
-**4.**&nbsp;**Bring own container for deli items.**
+**4. Bring own container for deli items.**
 
 <!-- /wp:paragraph -->
 
