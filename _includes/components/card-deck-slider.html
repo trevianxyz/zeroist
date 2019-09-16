@@ -1,9 +1,8 @@
 <div class="text-center"><h5>Popular on The Zeroist</h5>
 </div>
-<div class="d-flex flex-row">
- <div class="d-flex justify-content-around customer-logos slider">
+<div class="d-flex page-layout">
    {% for item in site.data.media-carousel-include.blogs limit:4 %}
-  <div class="w-25">
+  <div class="steps-img-div">
   <div class="slide">
     <h4 class="font-weight-bold"> {{ item.title }}</h4>
     <a href="{{ item.action.url }}"> <img src="{{ item.image }}" class="rounded"> </a>
@@ -11,4 +10,3 @@
   </div>
 {% endfor %}
  </div>
-</div>
