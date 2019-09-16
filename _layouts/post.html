@@ -8,7 +8,7 @@ layout: default
    <br>
 
   {% if page.headline %}
-  <h4>{{ page.headline }}</h4>
+  <h4><em>{{ page.headline }}</em></h4>
   {% endif %}
 
 <div class="w-75 mx-auto">
@@ -18,6 +18,6 @@ layout: default
   <img src="{{ site.baseurl }}{{ page.image }}" class="post-page-img mx-auto mb-4" />
   {% endif %}
 </div>
- 
+
     {{ content }}
 </div>

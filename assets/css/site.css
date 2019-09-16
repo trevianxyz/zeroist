@@ -309,11 +309,20 @@ a.nav-link.dropdown-toggle:visited {
   color: #000;
 }
 
-a {
+a, a.media-link, a.media-link:visited {
   color: #000 !important;
 }
 
-p a:hover {background: #7efff5;}
+p a {
+  color: #000;
+  text-decoration: underline;
+  text-decoration-color: #000;
+}
+
+p a:hover, a.media-link:hover, {
+  text-decoration: underline;
+  text-decoration-color: red;
+}
 
 .nav-link.dropdown-toggle {
   color: #000 !important;
@@ -351,11 +360,9 @@ div.header-title {
   padding-bottom: 10px;
 }
 
-
 .cards3, .popular {
 flex-direction: row;
 }
-
 
 .page-title-text {
   letter-spacing: -0.05em !important;
@@ -375,10 +382,7 @@ img.blogpost-image {
   border-radius: 8px;
 }
 
-.blogroll-img {
-  width: 1160px;
-  height: 700px;
-}
+
 
 
 /* SMALL SCREEN BREAKPOINT BELOW*/
