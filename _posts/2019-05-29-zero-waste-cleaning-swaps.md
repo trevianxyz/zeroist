@@ -7,9 +7,9 @@ tags:
   - "DIY"
 image: /assets/images/zerowaste_347.jpg
 headline: |
-Take the plastic, toxic chemicals and unnecessary packaging out of your cleaning routine.
+  Take the plastic, toxic chemicals and unnecessary packaging out of your cleaning routine.
 ---
- 
+
 
 Swapping out cleaning items won't happen overnight, because it takes  time to use up and replace what you already have.  But once you start replacing plastic and disposable items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste.
 

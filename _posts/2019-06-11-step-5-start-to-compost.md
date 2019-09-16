@@ -7,7 +7,7 @@ tags:
 image: /assets/images/2019-06-11-step-5-start-to-compost-zerowaste_488.jpg
 permalink: /step-5-start-to-compost
 headline: |
-"Goal: Take food out of the waste stream_****_and put it back into the earth."
+  Goal - Take food out of the waste stream_****_and put it back into the earth.
 ---
 
 

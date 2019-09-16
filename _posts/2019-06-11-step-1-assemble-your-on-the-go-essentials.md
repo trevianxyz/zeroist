@@ -8,7 +8,7 @@ tags:
 image: /assets/img/steps/step1.jpg
 permalink: /step-1-assemble-your-on-the-go-essentials
 headline: |
-'Goal: Assemble your on the go kit to jumpstart the zero waste journey'
+  Goal - Assemble your on the go kit to jumpstart the zero waste journey
 ---
 
 

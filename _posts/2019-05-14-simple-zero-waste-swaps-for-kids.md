@@ -8,7 +8,7 @@ tags:
 image: /assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg
 show-image-first: /assets/images/kids-1920x1280.jpg
 headline: |
-  "As cute as they are, kids can make a lot of trash! Some swaps are super simple to make. Figure out which work for your household and get after it."
+  As cute as they are, kids can make a lot of trash! Some swaps are super simple to make. Figure out which work for your household and get after it.
 ---
 
 

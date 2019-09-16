@@ -7,7 +7,7 @@ tags:
   - "travel-lifestyle"
 image: /assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg
 headline: |
-Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me.
+  Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me.
 ---
 
 Many of us don't have easy access to a bulk grocery story or a farmers market. This makes zero waste shopping harder, but definitely not impossible. I only visit a bulk store once or twice a month because the closest one to me is not in my neighborhood. This means I am frequently navigating the regular supermarket near my house to do some zero waste and low waste shopping.

@@ -6,10 +6,10 @@ tags:
   - "Getting Started"
   - "method2"
 headline: |
-Tackling the "Getting Started" Hump
+  Tackling the "Getting Started" Hump
 image: /assets/images/2019-06-11-get-started-the-zeroist-method-Food-list.jpg
 ---
- 
+
 
 Zero waste is a series of small and simple changes that when done consistently, add up to a lifestyle. But, with so much single-use plastic in our faces at all times, doing things consistently can sometimes be a challenge.
 

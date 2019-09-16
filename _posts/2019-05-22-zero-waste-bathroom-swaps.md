@@ -6,7 +6,7 @@ tags:
   - "bathBeauty"
 image: /assets/images/2019-05-22-zero-waste-bathroom-swaps-bathroom-swaps.jpg
 headline: |
-Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you.
+  Remove unnecessary plastic and toxins from your bathroom routine with these simple swaps. Your hair and skin will thank you.
 ---
 
 

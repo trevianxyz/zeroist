@@ -10,7 +10,7 @@ tags:
 permalink: /principles-for-future-purchases
 image: /assets/img/steps/beyond-method.jpg
 headline: |
-'Goal: tackle remaining household waste and apply zero waste thinking to future purchases'
+  Goal - tackle remaining household waste and apply zero waste thinking to future purchases'
 ---
 
 

@@ -435,6 +435,10 @@ div.blogpost-headline {
   font-weight: bolder;
 }
 
+div.store-cards-layout {
+  flex-direction: row;
+}
+
 @media (max-width: 767.98px) {
 
 

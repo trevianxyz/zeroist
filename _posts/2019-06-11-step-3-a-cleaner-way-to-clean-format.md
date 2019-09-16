@@ -11,7 +11,7 @@ tags:
 permalink: /step-3-a-cleaner-way-to-clean-format
 image: /assets/img/steps/step1.jpg
 headline: |
-"Goal: Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives"
+  Goal - Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives
 ---
 
 <!-- wp:heading {"level":4} -->

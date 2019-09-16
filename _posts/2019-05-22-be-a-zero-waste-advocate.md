@@ -8,9 +8,9 @@ tags:
   - "travel-lifestyle"
 image: /assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg
 headline: |
-Every purchase is a vote, but zero waste is not all about shopping.
+  Every purchase is a vote, but zero waste is not all about shopping.
 ---
- 
+
 
 As consumers, one of the most powerful tools we have to drive change is where we choose to spend our money. Every plastic Coke bottle or plastic bag of lettuce demonstrates demand for these items, which in turn tells companies to produce more. Every purchase is a vote and through our choices&nbsp;we can demonstrate a strong demand for change. Companies pour millions into consumer insights; trust me-they are listening.
 

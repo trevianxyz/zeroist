@@ -6,7 +6,7 @@ tags:
   - "travel-lifestyle"
 image: /assets/images/2019-05-14-5-easy-on-the-go-swaps-that-will-help-you-quit-the-plastic-habit-zerowaste_513.jpg
 headline: |
-Bye-bye plastic forks and plastic-lidded coffee. Get prepared with a few essentials and avoid plastic when you're on the go
+  Bye-bye plastic forks and plastic-lidded coffee. Get prepared with a few essentials and avoid plastic when you're on the go
 ---
 
 I love eating lunch out, whether it's at my favorite take out sushi spot or some street food at the farmers market. To avoid the plastic forks, containers and cups that sometimes come along with eating on the go, I always bring along a few reusables items. I can stay spontaneous and avoidthe&nbsp;disposables we sometimes usebecause&nbsp;of no otheroptionsat the time.
