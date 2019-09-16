@@ -382,6 +382,10 @@ img.blogpost-image {
   border-radius: 8px;
 }
 
+img.blogroll-img {
+  border-radius: 8px !important;
+  height: 475px; 
+}
 
 
 
