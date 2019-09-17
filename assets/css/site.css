@@ -422,6 +422,11 @@ div.steps-img-div {
   margin: 20px;
 }
 
+.slicky-slider {
+   display: flex;
+   flex-direction: row;
+}
+
 
 /* SMALL SCREEN BREAKPOINT BELOW*/
 
@@ -518,5 +523,10 @@ div.blogpost-headline {
   font-size: 16px;
 }
 
+
+.slicky-slider {
+   display: flex;
+   flex-direction: column;
+}
 
 }
