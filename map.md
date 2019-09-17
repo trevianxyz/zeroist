@@ -6,8 +6,8 @@ permalink: /map
 
   <div class="d-flex flex-column mb-5">
     <div class="card-group mt-5 mb-5 pb-5 flex-wrap">
-      {% for store in site.data.locations.markers limit:3 %}
-      <div class="card m-1 p-1" style="background-color: #fff;">
+      {% for store in site.data.locations.markers %}
+      <div class="card m-1 p-1 w-25" style="background-color: #fff;">
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body mt-5 mb-5 pb-5">
           <h5 class="card-title">{{ store.name }}</h5>
@@ -28,7 +28,7 @@ permalink: /map
   </p>
   <div class="collapse mb-5" id="collapseExample">
     <div class="card-group mt-5 mb-5 pb-5">
-      {% for store in site.data.locations.markers reversed limit:4  %}
+      {% for store in site.data.locations.markers reversed  %}
       <div class="card m-1 p-1" style="background-color: #fff;">
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body mb-5 pb-5">
