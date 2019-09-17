@@ -26,7 +26,7 @@ index:
 markers:
   - lat: 52.3496307
     lng: 4.7470402
-    img: '/assets/img/map-ams/ekoplaza-copy.jpeg'
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
     name: "Ekoplaza"
     type: "Food"
     index: 'eat'
