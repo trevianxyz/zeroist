@@ -2,6 +2,7 @@
 layout: "post"
 title: "Zero Waste Tips for Buying New Things"
 date: "2019-06-02"
+permalink: /tips-for-a-zero-waste-mindset
 tags:
   - "tipsSwaps"
   - "travel-lifestyle"

@@ -14,7 +14,7 @@ layout: home
 {% include components/jumbotron-hero.html %}
 
 <div class="d-flex flex-column justify-content-center">
-<div class="header-title mx-auto" style="font-size: 2rem; font-family: Volkhov 700;">Meet Erica</div>
+<h3 class="mx-auto">Meet Erica</h3>
 <a class="mx-auto" href="{{ site.baseurl | append: '/meet-erica' }}">
 <img src="{{ site.baseurl | append: '/assets/img/homepage_bio.png' }}" class="beeka-pic rounded-circle mx-auto" width="250" height="250" focusable="false"></a>
 <p class="mx-auto pt-3">Founder of the Zeroist.</p>

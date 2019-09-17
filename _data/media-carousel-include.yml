@@ -12,7 +12,22 @@ blogs:
   - title: "Tips for Buying New Things"
     image: "assets/img/tips-swaps/BuySomethingNew.jpg"
     action:
-      url: "/buy-something-new"
+      url: /tips-for-a-zero-waste-mindset
+      title: "Read More"
+  - title: "Simple Swaps for Kids"
+    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+    action:
+      url: "/kids"
+      title: "Read More"
+  - title: "Simple Swaps for Kids"
+    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+    action:
+      url: "/kids"
+      title: "Read More"
+  - title: "Simple Swaps for Kids"
+    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+    action:
+      url: "/kids"
       title: "Read More"
   - title: "Simple Swaps for Kids"
     image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
