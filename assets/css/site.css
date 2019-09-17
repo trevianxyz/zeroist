@@ -54,19 +54,6 @@ hr {
   background-color: #000 !important;
 }*/
 
-a.topbar-link {
-  color: #000 !important;
-  text-decoration: none !important;
-}
-
-a.topbar-link:visited {
-  color: #000 !important;
-}
-
-a.nav-link.dropdown-toggle {
-  color: #000 !important;
-}
-
 .sidebar {
   z-index: 1;
   margin-left: 10px;
@@ -305,16 +292,29 @@ button.btn {
     text-transform: uppercase;
 }
 
+a.topbar-link {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+
+a.topbar-link:visited {
+  color: #000 !important;
+}
+
+a.nav-link.dropdown-toggle {
+  color: #000 !important;
+}
+
 a.nav-link.dropdown-toggle:visited {
   color: #000;
 }
 
-a.media-link, a.media-link:visited {
+a.nav-link:visited {
   color: #000 !important;
 }
 
-a:visited {
-  color: #fff;
+a.media-link, a.media-link:visited {
+  color: #000 !important;
 }
 
 p a {
