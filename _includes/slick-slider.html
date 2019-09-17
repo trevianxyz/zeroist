@@ -1,0 +1,8 @@
+<div class="d-flex flex-row slicky-slider" data-slick='{"slidesToShow": 4, "slidesToScroll": 4}'>
+  {% for item in site.data.media-carousel-include.blogs %}
+  <div class="steps-img-div p-4">
+    <a href="{{ site.baseurl }}{{ item.action.url }}"> <img src="{{ site.baseurl }}/{{ item.image }}" class="rounded"> </a>
+    <h3 class="text-center">{{ item.title }}</h3>
+  </div>
+  {% endfor %}
+</div>

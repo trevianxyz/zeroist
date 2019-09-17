@@ -3,11 +3,14 @@ layout: home
 ---
 
 
+
 <div class="d-flex flex-column">
 {% include components/carousel.html %}
 {% include components/3-cards.html %}
+{% include slick-slider.html %}
 </div>
-{% include components/card-deck-slider.html %}
+
+<!--{% include components/card-deck-slider.html %} -->
 {% include components/jumbotron-hero.html %}
 
 <div class="d-flex flex-column justify-content-center">

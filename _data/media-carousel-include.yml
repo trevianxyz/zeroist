@@ -2,12 +2,12 @@ blogs:
   - title: "7 Ways To Reduce Kitchen Waste"
     image: "assets/img/bathroom-swaps.jpg"
     action:
-      url: "/easy-swaps-bathroom"
+      url: /simple-says-reduce-kitchen-waste
       title: Read More
   - title: "Zero Waste Cleaning Swaps"
     image: "assets/img/tips-swaps/AllPurposeCleaner1.png"
     action:
-      url: "/cleaning-swaps"
+      url: "/cleaning"
       title: "Read More"
   - title: "Tips for Buying New Things"
     image: "assets/img/tips-swaps/BuySomethingNew.jpg"
@@ -17,5 +17,5 @@ blogs:
   - title: "Simple Swaps for Kids"
     image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
     action:
-      url: "/simple-zero-waste-swaps-for-kids"
+      url: "/kids"
       title: "Read More"
