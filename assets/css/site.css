@@ -314,7 +314,7 @@ a.media-link, a.media-link:visited {
 }
 
 a:visited {
-  color: #fff; 
+  color: #fff;
 }
 
 p a {
@@ -451,6 +451,10 @@ div.blogpost-headline {
 
 div.store-cards-layout {
   flex-direction: row;
+}
+
+div.store-collapse-button {
+  margin-top: 6rem;
 }
 
 @media (max-width: 767.98px) {
