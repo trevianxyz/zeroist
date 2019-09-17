@@ -26,7 +26,7 @@ index:
 markers:
   - lat: 52.3496307
     lng: 4.7470402
-    img: '/assets/img/map-ams/EkoPlaza.jpg'
+    img: '/assets/img/map-ams/ekoplaza-copy.jpeg'
     name: "Ekoplaza"
     type: "Food"
     index: 'eat'
@@ -51,7 +51,7 @@ markers:
     public-url: "https://www.eco-logisch.nl/"
   - lat: 52.3785465
     lng: 4.8927628
-    img: '/assets/img/map-ams/DilleKamille.JPG'
+    img: '/assets/img/map-ams/dillekamille.jpg'
     name: "Dille & Kamille"
     type: "Kitchen & Gear"
     index: 'kitchenGear'
@@ -75,7 +75,7 @@ markers:
     url: /zuidermrkt
   - lat: 52.365311
     lng: 4.8756699
-    img: '/assets/img/map-ams/zuidermarkt.jpg'
+    img: '/assets/img/map-ams/littleplant.jpg'
     name: "Little Plant Pantry"
     type: "Food"
     index: 'eat'
@@ -129,7 +129,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3524094
     lng: 4.8898065
-    img: '/assets/img/map-ams/studioJUX.jpg'
+    img: '/assets/img/map-ams/studiojux.jpg'
     name: "studio JUX"
     type: "Lifestyle"
     index: 'lifestyle'

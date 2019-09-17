@@ -309,8 +309,12 @@ a.nav-link.dropdown-toggle:visited {
   color: #000;
 }
 
-a, a.media-link, a.media-link:visited {
+a.media-link, a.media-link:visited {
   color: #000 !important;
+}
+
+a:visited {
+  color: #fff; 
 }
 
 p a {
@@ -398,6 +402,11 @@ div.method-img-div {
 
 div.steps-img-div {
   width: 50%;
+}
+
+
+div.map-img-div {
+  width: 25%;
 }
 
 .page-text {
