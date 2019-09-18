@@ -9,6 +9,7 @@ tags:
 image: /assets/images/2019-05-22-be-a-zero-waste-advocate-Climate-change-1.jpg
 headline: |
   Every purchase is a vote, but zero waste is not all about shopping.
+permalink: /be-a-zero-waste-advocate
 ---
 
 

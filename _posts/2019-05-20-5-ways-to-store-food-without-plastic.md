@@ -7,6 +7,7 @@ tags:
 image: /assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg
 headline: |
   Life without Ziplocs is easy, I promise.
+permalink: /5-ways-to-store-food-without-plastic
 ---
 
 About 8 years ago I stopped using all disposables in the kitchen - Ziploc plastic bags and plastic wrap included, and I've never looked back. Here are a few reasons I love plastic-free food storage:

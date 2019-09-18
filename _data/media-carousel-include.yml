@@ -14,23 +14,23 @@ blogs:
     action:
       url: /tips-for-a-zero-waste-mindset
       title: "Read More"
-  - title: "Simple Swaps for Kids"
-    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+  - title: "How to Advocate for a Low Waste World"
+    image: "assets/img/advocate.jpg"
     action:
-      url: "/kids"
+      url: "/be-a-zero-waste-advocate"
       title: "Read More"
   - title: "Simple Swaps for Kids"
     image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
     action:
       url: "/kids"
       title: "Read More"
-  - title: "Simple Swaps for Kids"
-    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+  - title: "5 Ways to Store Food Without Plastic"
+    image: "assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg"
     action:
-      url: "/kids"
+      url: "/5-ways-to-store-food-without-plastic"
       title: "Read More"
-  - title: "Simple Swaps for Kids"
-    image: "assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-Kid-swaps_monkey.jpg"
+  - title: "Easy Swaps When You’re On The Go"
+    image: "assets/img/steps/step1.jpg"
     action:
-      url: "/kids"
+      url: "/easy-steps-on-the-go"
       title: "Read More"
