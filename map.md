@@ -6,7 +6,7 @@ permalink: /map
 
   <div class="d-flex flex-column mb-5">
     <div class="card-group mt-5 mb-5 pb-5 flex-wrap">
-      {% for store in site.data.locations.markers %}
+      {% for store in site.data.locations.markers limit:4 %}
       <div class="card m-1 p-1 w-25" style="background-color: #fff;">
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body mt-5 mb-5 pb-5">
