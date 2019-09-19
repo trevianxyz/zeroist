@@ -4,7 +4,7 @@ title: "Simple, Effective Homemade Toothpaste"
 date: "2019-04-18"
 tags:
   - "bathBeauty"
-image: /assets/img/tips-swaps/toothpaste1.png
+image: /assets/img/tips-swaps/Toothpaste2.png
 headline: |
   Skip the questionable ingredients and plastic tubes.
 ---
