@@ -23,11 +23,11 @@ But, there are some zero waste swaps for kids that are really simple to do. Like
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1708,"align":"center"} -->
-<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" >
+<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:image {"id":1709,"align":"center"} -->
-<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" >
+<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -35,7 +35,7 @@ But, there are some zero waste swaps for kids that are really simple to do. Like
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1710,"align":"center"} -->
-<img class="post-page-img mx-auto" src="/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
+<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

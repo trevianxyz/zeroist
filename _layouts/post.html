@@ -2,16 +2,17 @@
 layout: default
 ---
 
-<div class="d-flex flex-column w-75 mx-auto">
+<div class="d-flex flex-column w-75 justify-content-center mx-auto">
 
   <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
    <br>
 
   {% if page.headline %}
   <h4><em>{{ page.headline }}</em></h4>
+  <div class="text-secondary">By Erica</div>
   {% endif %}
 
-<div class="w-75 mx-auto">
+<div class="mx-auto">
   {% if page.show-image-first %}
   <img src="{{ site.baseurl }}{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
     {% else %}
@@ -19,5 +20,8 @@ layout: default
   {% endif %}
 </div>
 
+<div class="align-items-center">
     {{ content }}
+</div>
+
 </div>

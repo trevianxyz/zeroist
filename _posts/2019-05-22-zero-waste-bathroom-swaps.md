@@ -29,7 +29,7 @@ Here are some of my favorite bathroom swaps:
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1682,"align":"center"} -->
-<img class="post-page-img mx-auto" src="/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg" >
+<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg" >
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->

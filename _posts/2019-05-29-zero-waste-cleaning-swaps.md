@@ -22,7 +22,8 @@ Although I'm usually not a fan of do-it-yourself projects, I make an exception f
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":1674,"align":"center"} -->
-<img class="post-page-img mx-auto" src="/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" >
+
+<img src="{{ site.baseurl }}/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" class="post-page-img mx-auto mb-4" />
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
