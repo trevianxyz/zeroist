@@ -309,6 +309,10 @@ a.nav-link.dropdown-toggle:visited {
   color: #000;
 }
 
+a.nav-link {
+  color: #000 !important;
+}
+
 a.nav-link:visited {
   color: #000 !important;
 }
