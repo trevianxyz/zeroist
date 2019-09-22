@@ -8,15 +8,14 @@ layout: default
   <h3><span class="badge badge-info">{{ page.categories }}</span></h3>
   {% endif %}-->
 
-  {% if page.subheading %}
-  <div class="subheading mb-3">
-    <strong>
-  {{ page.subheading }}
-  </strong>
-  </div>
-  {% endif %}
+{% if page.subheading %}
+<div class="subheading mb-3">
+  <strong> {{ page.subheading }} </strong>
+</div>
+{% endif %}
 
-  {% if page.image %}
-  <img src="{{ page.image }}" class="img-responsive mx-auto" />
-  {% endif %}
-  {{ content }}
+{% if page.image %}
+<img src="{{ page.image }}" class="img-responsive mx-auto" />
+{% endif %}
+
+{{ content }}
