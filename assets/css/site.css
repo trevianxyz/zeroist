@@ -383,7 +383,7 @@ flex-direction: row;
 
 .blogroll-contents {
   margin-left: auto;
-  margin-right: auto;  
+  margin-right: auto;
 }
 
 .blogroll-title-text {
@@ -449,12 +449,6 @@ div.map-img-div {
 .para {
   margin: 20px;
 }
-
-.slicky-slider {
-   display: flex;
-   flex-direction: row;
-}
-
 
 /* SMALL SCREEN BREAKPOINT BELOW*/
 
@@ -557,12 +551,6 @@ img.blogroll-img {
 
 div.blogpost-headline {
   font-size: 16px;
-}
-
-
-.slicky-slider {
-   display: flex;
-   flex-direction: column;
 }
 
 }
