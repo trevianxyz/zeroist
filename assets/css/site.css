@@ -384,18 +384,14 @@ flex-direction: row;
   text-transform: none !important;
   font-family: 'Montserrat', sans-serif !important;
   font-weight: 600 !important;
-  margin-left: 300px;
-  margin-right: 300px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: auto;
+  margin-right: auto;
   font-size: 2rem;
 }
 
 .blogroll-meta {
-  margin-left: 300px;
-  margin-right: 300px;
-  padding-left: 100px;
-  padding-right: 100px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 img.blogpost-image {
