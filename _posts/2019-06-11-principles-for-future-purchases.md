@@ -83,3 +83,4 @@ When you do need to buy new, opt for buying high quality items over cheaper alte
 If you want to&nbsp;continue on the zero waste&nbsp;journey&nbsp;even further,&nbsp;here are some ideas to become a [zero waste advocate](http://thezeroist.com/lifestyle/be-a-zero-waste-advocate/).&nbsp;
 
 <!-- /wp:paragraph -->
+{% include next-steps-slick-slider.html %}

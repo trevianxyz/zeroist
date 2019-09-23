@@ -13,12 +13,7 @@ image: /assets/img/steps/step1.jpg
 headline: |
   Goal - Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives
 ---
-
-<!-- wp:heading {"level":4} -->
-
-#### ****
-
-
+ 
 Bathroom and cleaning items are tackled together because they all tend to be slower-to-use items that take time to use up and replace. Seeing results here requires patience -these changes don't happen overnight. Over time, as you use up what you have, you will be able to replace items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste.
 
 <!-- /wp:paragraph -->
@@ -104,3 +99,5 @@ However, I've found that there are a few things that are so quick, simple and in
 <!-- wp:paragraph -->
 
 Find my full list of [zero waste cleaning swaps](http://thezeroist.com/cleaning/zero-waste-cleaning-swaps/) here.
+
+{% include next-steps-slick-slider.html %}

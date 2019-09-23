@@ -11,10 +11,6 @@ headline: |
 ---
 
 
-#### **__**
-
-
-
 If you've followed Steps 1 through 4, you've eliminated most single-use plastic and waste from your house.&nbsp;With fewer labels and single-use plastic packaging in your kitchen and bathroom, those rooms are looking pretty good, too!&nbsp;
 
 <!-- /wp:paragraph -->
@@ -101,3 +97,4 @@ Each compost system has slightly different restrictions on what can and can't be
 If you are composting at homewith backyard or vermicompost, you will soon be producing a nutrient-rich soil. This is great for sprinkling on house plants or in the garden. You will never need to buy a bag of potting soil again. If you don't have a green thumb, see if a friend or neighbor would like it. This stuff is a gardner's gold - I guarantee it will go fast!
 
 <!-- /wp:paragraph -->
+{% include next-steps-slick-slider.html %}

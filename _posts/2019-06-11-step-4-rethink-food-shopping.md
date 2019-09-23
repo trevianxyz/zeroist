@@ -12,7 +12,7 @@ headline: |
 ---
 
 
-It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;**highest effort**but also the&nbsp;**highest reward**activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
+It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;**highest effort**but also the&nbsp;highest reward**activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
 
 <!-- /wp:paragraph -->
 
@@ -158,4 +158,4 @@ Zero waste shopping will naturally push you away from packaged, processed food w
 
 Until there are systemic changes in the way brands package items, give yourself a break.&nbsp;Don't worry about being perfect, just get started.&nbsp;Every small change&nbsp;sends a signal to brands and&nbsp;adds up to a positive impact on the planet.
 
-<!-- /wp:paragraph -->
+{% include next-steps-slick-slider.html %}

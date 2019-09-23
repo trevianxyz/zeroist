@@ -2,42 +2,42 @@ steps:
   - order: '1'
     title: Assemble your on the go essentials
     subheading:
-    image: "/assets/img/steps/step1.jpg"
+    image: "assets/img/steps/step1.jpg"
     action:
       url: '/step-1-assemble-your-on-the-go-essentials'
       title: Read More
   - order: '2'
     title: "The Kitchen Swap"
     subheading:
-    image: "/assets/img/steps/step2.jpg"
+    image: "assets/img/steps/step2.jpg"
     action:
       url: "/step-2-the-kitchen-swap-format"
       title: "Read More"
   - order: '3'
     title: "A Cleaner Way to Clean"
     subheading:
-    image: "/assets/img/steps/step3.jpg"
+    image: "assets/img/steps/step3.jpg"
     action:
       url: "/step-3-a-cleaner-way-to-clean-format"
       title: "Read More"
   - order: '4'
     title: "Rethink Food Shopping"
     subheading:
-    image: "/assets/img/steps/step4.jpg"
+    image: "assets/img/steps/step4.jpg"
     action:
       url: "/step-4-rethink-food-shopping"
       title: "Read More"
   - order: '5'
     title: "Start to Compost"
     subheading:
-    image: "/assets/img/steps/step5.jpg"
+    image: "assets/img/steps/step5.jpg"
     action:
       url: "/step-5-start-to-compost"
       title: "Read More"
   - order: '6'
     title: "Beyond the Method: Principles for Future Purchases"
     subheading:
-    image: "/assets/img/steps/beyond-method.jpg"
+    image: "assets/img/steps/beyond-method.jpg"
     action:
       url: "/principles-for-future-purchases"
       title: "Read More"
