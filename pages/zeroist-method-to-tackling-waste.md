@@ -20,16 +20,13 @@ And while I know everyone’s path is a little different, having a method that b
   </p>
 </div>
 </div>
-
-
 <hr>
-
 <div class="w-75 mx-auto">
 <h5> THE ZEROIST METHOD </h5>
   {% for step in site.data.zerosteps.steps %}
   <div class="d-flex page-layout">
   <div class="ml-auto steps-img-div">
-      <img src="{{ site.baseurl }}{{ step.image }}" class="img-thumbnail" alt="Image" />
+      <img src="{{ site.baseurl }}/{{ step.image }}" class="img-thumbnail" alt="Image" />
   </div>
   <div class="mr-auto page-text">
         <h2 class="para-header">
