@@ -1,16 +1,14 @@
 ---
-title: Food Tips & Swaps
+title: Kitchen & Food Tips & Swaps
 layout: page
-permalink: /food
+permalink: /kitchen-and-food
 img:
 ---
-
-
 
 <div class="w-100 mx-auto">
 {% assign sorted = site.posts | reverse %}
   {% for blogpost in sorted %}
-    {% if blogpost.tags contains 'Food' %}
+    {% if blogpost.tags contains 'Kitchen & Food' %}
          {% include blogroll-layout.html %}
     {% endif %}
   {% endfor %}

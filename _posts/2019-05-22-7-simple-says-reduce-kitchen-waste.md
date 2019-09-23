@@ -4,7 +4,7 @@ title: "7 Simple Ways To Reduce Kitchen Waste"
 date: "2019-05-22"
 permalink: /simple-says-reduce-kitchen-waste
 tags:
-  - "Kitchen"
+  - "Kitchen & Food"
 image: /assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-Food-store-resized-1.jpg
 headline: |
   Changes that will make saying good-bye to disposable  paper, packaging and plastics a no-brainer
