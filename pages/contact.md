@@ -5,13 +5,19 @@ permalink: /contact
 img:
 ---
 
-<div class="d-flex flex-sm-column flex-md-row justify-content-md-start align-items-sm-center">
+<div class="row">
+<div class="col-sm-12 col-md-4">
+<img src="{{ site.baseurl | append: '/assets/img/erica-contact.jpg' }}" class="mx-auto" width="100%" >
+</div>
 
-<img src="{{ site.baseurl | append: '/assets/img/erica-contact.jpg' }}" class="mx-auto" width="50%" >
 <br>
-<p class="p-5">
+
+<div class="col-sm-12 col-md-8">
+<p class="p-3">
 Have questions, comments, tips, collaborations, or just want to nerd out on Zeroist ideas? I’d love to connect!
 Reach out by filling out the form below or DM me on <a href="https://www.instagram.com/thezeroist/">Instagram</a>!
 </p>
+
+</div>
 
 </div>
