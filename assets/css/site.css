@@ -472,7 +472,22 @@ div.store-collapse-button {
 
 .slick-next, .slick-prev {
   background-color: #000;
-  font-size: 30px;
+  display: block;
+  height: 10px;
+  width: 10px;
+  z-index: 9999;
+}
+
+.slick-prev {
+  position: absolute;
+  left: -25px;
+  top: 60px;
+}
+
+.slick-next {
+  position: absolute;
+  right: -25px;
+  bottom: 125px;
 }
 
 @media (max-width: 767.98px) {
