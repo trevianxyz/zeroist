@@ -4,6 +4,19 @@ layout: page
 permalink: /map
 ---
 
+<div class="slicky-slider">
+{% for store in site.data.locations.markers %}
+  <div class="col">
+    <a href="{{ site.baseurl }}{{ store.url }}"> <img src="{{ site.baseurl }}{{ store.img }}" class="rounded"> </a>
+    <h5 class="card-title">{{ store.name }}</h5>
+    <p class="card-text">{{ store.type }}</p>
+    <p class="card-text">{{ store.desc | truncate: 100 }}.</p>
+    <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark">Read More</a>
+  </div>
+  {% endfor %}
+</div>
+
+<!--
   <div class="d-flex flex-column mb-5">
     <div class="card-group mt-5 mb-5 pb-5 flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
@@ -19,6 +32,7 @@ permalink: /map
       {% endfor %}
     </div>
   </div>
+
 
 <div class="d-flex flex-column align-items-center pt-5 mt-5 store-collapse-button">
   <p>
@@ -42,10 +56,10 @@ permalink: /map
       </div>
     </div>
   </div>
-
+-->
 
 <br>
 <br>
-  <div class="d-flex flex-column m-5 p-5">
+  <div class="d-flex flex-column">
 {% include embeds/leafletmap.html data=site.data.locations %}
   </div>
