@@ -7,8 +7,10 @@ permalink: /map
 <div class="slicky-slider">
 {% for store in site.data.locations.markers %}
   <div class="col">
-    <a href="{{ site.baseurl }}{{ store.url }}"> <img src="{{ site.baseurl }}{{ store.img }}" class="rounded"> </a>
+    <a href="{{ site.baseurl }}{{ store.url }}">
+    <img src="/{{ store.img }}" class="rounded">
     <h5 class="card-title">{{ store.name }}</h5>
+    </a>
     <p class="card-text">{{ store.type }}</p>
     <p class="card-text">{{ store.desc | truncate: 100 }}.</p>
     <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark">Read More</a>
