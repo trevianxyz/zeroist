@@ -90,7 +90,8 @@ hr {
 
 .carousel-inner img {
   width: 100%;
-  max-width: 1085px;
+  max-width: 1160px;
+  height: 600px; 
 }
 
 
