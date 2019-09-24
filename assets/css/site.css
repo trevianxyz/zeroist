@@ -515,6 +515,10 @@ div.store-collapse-button {
   margin-right: auto;
 }
 
+.jumbotron {
+  padding-bottom: 15px !important;
+  margin-bottom: 15px !important; 
+}
 
 @media (max-width: 767.98px) {
 
