@@ -1,5 +1,5 @@
 ---
-title: Bath & Beauty Tips & Swaps
+title: Bath & Beauty 
 layout: page
 permalink: /bath-beauty
 img:

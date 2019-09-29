@@ -1,5 +1,5 @@
 ---
-title: Travel & Lifestyle Tips & Swaps
+title: Travel & Lifestyle
 layout: page
 permalink: /travel-lifestyle
 img:

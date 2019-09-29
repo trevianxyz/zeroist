@@ -1,5 +1,5 @@
 ---
-title: Tips & Swaps for Kids
+title: Kids
 layout: page
 permalink: /kids
 img:

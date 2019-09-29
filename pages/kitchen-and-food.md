@@ -1,5 +1,5 @@
 ---
-title: Kitchen & Food Tips & Swaps
+title: Kitchen & Food
 layout: page
 permalink: /kitchen-and-food
 img:

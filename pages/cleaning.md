@@ -1,5 +1,5 @@
 ---
-title: Cleaning Tips & Swaps
+title: Cleaning 
 layout: page
 permalink: /cleaning
 img:
