@@ -465,7 +465,6 @@ img.method-main {
 
 div.blogpost-headline {
   font-size: 24px;
-  font-weight: bolder;
 }
 
 div.store-cards-layout {
@@ -517,7 +516,7 @@ div.store-collapse-button {
 
 .jumbotron {
   padding-bottom: 15px !important;
-  margin-bottom: 15px !important; 
+  margin-bottom: 15px !important;
 }
 
 @media (max-width: 767.98px) {

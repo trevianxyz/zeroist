@@ -4,13 +4,14 @@ layout: default
 
 <div class="d-flex flex-column w-75 justify-content-center mx-auto">
 
-  <h1 class="mx-auto m-4 page-title-text">{{ page.title }}</h1>
+  <h1 class="mx-auto m-4 page-title-text text-center">{{ page.title }}</h1>
    <br>
 
   {% if page.headline %}
-  <h4><em>{{ page.headline }}</em></h4>
-  <div class="text-secondary">By Erica</div>
+  <div class="mx-auto blogpost-headline pl-5 pr-5 text-center text-secondary">{{ page.headline }}</div>
   {% endif %}
+  <br>
+  <div class="text-secondary mx-auto text-center" style="text-transform: uppercase;">By Erica</div>
 
 <div class="mx-auto">
   {% if page.show-image-first %}

@@ -135,3 +135,11 @@ markers:
     index: 'lifestyle'
     desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
     url: "/jux-co"
+  - lat:
+    lng:
+    img: assets/img/map-ams/oodlesandpinches.jpeg
+    name: "Oodles and Pinches"
+    type: "Online Only"
+    index: "Online Only"
+    desc: "Getting started on de-wasting your bathroom?  Then head straight to OodlesandPinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
+    url: "/oodles-pinches"
