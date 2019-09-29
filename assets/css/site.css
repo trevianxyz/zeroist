@@ -387,6 +387,8 @@ flex-direction: row;
   font-weight: 600 !important;
 }
 
+/* START blogroll-layout styling. include: blogroll-layout.html to display posts on topic/tips/swaps pages*/
+
 .blogroll-contents {
   margin-left: auto;
   margin-right: auto;
@@ -417,6 +419,9 @@ img.blogroll-img {
   margin-bottom: 30px;
 }
 
+/* end blogroll-layout styling. include: blogroll-layout.html to display posts on topic/tips/swaps pages*/
+
+/* START ZEROIST METHOD, CALLED STEPS. include: steps-post-page.html */
 
 div.method-img-div {
   display: flex;
@@ -429,10 +434,15 @@ div.steps-img-div {
   width: 50%;
 }
 
+/* END ZEROIST METHOD, CALLED STEPS. */
+
+/* END MAP SHOPPING GUIDE STYLING ON MAP.MD*/
 
 div.map-img-div {
   width: 25%;
 }
+
+/* END MAP SHOPPING GUIDE STYLING ON MAP.MD*/
 
 .page-text {
   flex-direction: column;
@@ -456,7 +466,6 @@ div.map-img-div {
   margin: 20px;
 }
 
-/* SMALL SCREEN BREAKPOINT BELOW*/
 
 img.method-main {
   margin-bottom: 30px;
@@ -479,6 +488,8 @@ div.store-collapse-button {
   font-size: 32px;
   font-weight: bolder;
 }
+
+/* START SLICK SLIDER INCLUDE*/
 
 .slick-slider-img {
   height: auto;
@@ -508,11 +519,21 @@ div.store-collapse-button {
   bottom: 125px;
 }
 
+/* END SLICK SLIDER INCLUDE*/
+
+/* START- MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
 
 #mc_embed_signup {
   margin-left: auto;
   margin-right: auto;
 }
+
+.form-row {
+  line-height: 1.75;
+}
+
+/* END - MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
+
 
 .jumbotron {
   padding-bottom: 15px !important;
