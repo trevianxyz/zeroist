@@ -4,7 +4,7 @@ title: "5 Ways to Store Food Without Plastic"
 date: "2019-05-20"
 tags:
   - "Kitchen & Food"
-image: /assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg
+image: /assets/images/5-waysfood-storage-resized.jpg
 headline: |
   Life without Ziplocs is easy, I promise.
 permalink: /5-ways-to-store-food-without-plastic

@@ -15,7 +15,8 @@ img:
 <div class="col-sm-12 col-md-8">
 <p class="p-3">
 Have questions, comments, tips, collaborations, or just want to nerd out on Zeroist ideas? I’d love to connect!
-Reach out by filling out the form below or DM me on <a href="https://www.instagram.com/thezeroist/">Instagram</a>!
+
+Sign up for my newsletter below or DM me on <a href="https://www.instagram.com/thezeroist/">Instagram</a>!
 </p>
 
 </div>
