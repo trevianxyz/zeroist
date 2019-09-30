@@ -288,7 +288,7 @@ img.post-page-img {
 img.stepsroll-image {
   min-width: 385px;
   min-height: 288px;
-  padding: 1rem; 
+  padding: 1rem;
 }
 
 .card-title {
@@ -306,6 +306,7 @@ button.btn {
     font-weight: 700;
     letter-spacing: 0.09em;
     text-transform: uppercase;
+    float: left;
 }
 
 a.topbar-link {
@@ -534,6 +535,30 @@ div.store-collapse-button {
 #mc_embed_signup {
   margin-left: auto;
   margin-right: auto;
+}
+
+#mc_embed_signup input {
+  height: 2.6rem !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#mc_embed_signup label {
+  margin-top: 0px !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mc-field-group {
+  padding-right: 0px;
+}
+
+.header-text-mailchimp {
+    font-family: 'Lato', sans-serif;
+    font-size: 2.25rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0px;
 }
 
 .form-row {
