@@ -127,7 +127,7 @@ take you...
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9232-1160x867.jpg" >
 
 
-<!-- wp:list -->
+
 
 *   4 ripe bananas&nbsp;
 *   1 stick butter
@@ -139,7 +139,7 @@ whole-wheat or white flour
 cup chopped walnuts and/or chopped chocolate (I chop up a bar instead if
 chocolate chips because it's available plastic free). You can also add a few tablespoons or flax or hemp seeds
 for added nutrition.&nbsp;
-<!-- /wp:list -->
+
 
 
 
@@ -147,7 +147,7 @@ for added nutrition.&nbsp;
 
 
 
-<!-- wp:list -->
+
 
 *   Preheat oven to 350F/180C
 *   Grease 2 small loaf pans or a muffin tin
@@ -157,7 +157,7 @@ for added nutrition.&nbsp;
 *   Fold in any optional ingredients
 *   Pour into the loaf pans or tin and bake for about 15 minutes or until a knife comes out clean
 *
-<!-- /wp:list -->
+
 
 <!-- wp:image {"id":1499} -->
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9233-1160x867.jpg" >

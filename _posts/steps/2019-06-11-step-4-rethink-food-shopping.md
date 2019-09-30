@@ -5,7 +5,7 @@ date: "2019-06-11"
 tags:
   - "steps"
   - "step4"
-image: /assets/images/2019-06-11-step-4-rethink-food-shopping-zerowaste_173.jpg
+image: assets/img/steps/step4.jpg
 permalink: /step-4-rethink-food-shopping
 headline: |
   Goal - Establish your low-waste food shopping routine.

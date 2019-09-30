@@ -52,7 +52,7 @@ Here are some items that I can frequently find without plastic at my local super
 
 
 
-<!-- wp:list -->
+
 
 *   A variety of loose produce: apples, pears, citrus fruits, bananas, kiwis, various potatoes, tomatoes, avocados, zucchinis, ginger, garlic, carrots and green beans to name a few (bring some produce bag!)&nbsp;
 *   Deli items (bring your own container!)
@@ -67,7 +67,7 @@ Here are some items that I can frequently find without plastic at my local super
 *   Boursin cheese in a cardboard box and metal wrapper
 *   Bread rolls, loaves and pastries (bring your own bag!)
 *   Flour, sugar, and other baking supplies in paper
-<!-- /wp:list -->
+
 
 
 

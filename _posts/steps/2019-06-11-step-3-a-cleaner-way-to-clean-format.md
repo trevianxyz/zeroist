@@ -9,11 +9,11 @@ tags:
   - "steps"
   - "step3"
 permalink: /step-3-a-cleaner-way-to-clean-format
-image: /assets/img/steps/step1.jpg
+image: /assets/img/steps/step3.jpg
 headline: |
   Goal - Replace bath and cleaning items with high-quality, non-toxic zero waste alternatives
 ---
- 
+
 Bathroom and cleaning items are tackled together because they all tend to be slower-to-use items that take time to use up and replace. Seeing results here requires patience -these changes don't happen overnight. Over time, as you use up what you have, you will be able to replace items with sustainable, toxin-free alternatives, and your house will really start to feel zero waste.
 
 

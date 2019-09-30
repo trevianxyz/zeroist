@@ -74,13 +74,13 @@ One more great thing about this all purpose spray is that it's completely safe t
 
 
 
-<!-- wp:list -->
+
 
 *   Water
 *   White vinegar
 *   Citrus peels
 *   Spray bottle
-<!-- /wp:list -->
+
 
 
 
@@ -96,7 +96,7 @@ One more great thing about this all purpose spray is that it's completely safe t
 4.  Dilute with a little water
 5.  Shake and spray!
 6.
-<!-- /wp:list -->
+
 
 <!-- wp:gallery {"ids":[872,870,874,871],"columns":4} -->
 

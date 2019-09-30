@@ -17,7 +17,7 @@ Here are the guidelines I use to incorporating zero waste thinking into the way 
 1.  **_Buy less._**
  If there's one thing we learned from Marie Kondo is that we all have too much stuff. There is an environmental and human impact to everything we purchase, and consuming less stuff is one of the easiest things any of us can do to preserve our beautiful planet. Second-hand and consignment stores are also great ways to buy "new" without making a big impact.2.
 3.  **_Eliminate what you don't need from your routine._**
-<!-- /wp:list -->
+
 
 
 

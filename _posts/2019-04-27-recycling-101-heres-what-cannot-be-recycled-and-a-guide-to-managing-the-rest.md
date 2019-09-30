@@ -44,14 +44,14 @@ Recycling doesn't have to be sparking clean.&nbsp;Many cities have different req
 
 
 
-<!-- wp:list -->
+
 
 *   Give recycling a good rinse. It doesn't need to be sparking clean - there can still be a little peanut butter and tomato sauce residue in those jars. (I usually fill jars half way with hot water, put on the lid and give it a few vigorous shakes, then dump out the water and toss in the recycling bin.)
 *   Separate materials from each other as much as possible - for example, if you want to recycle a cardboard box but it has plastic packing tape on it, remove the packing tape first.
 *   Remove caps and lids from containers and bottles. If they're plastic, throw them out, as these durable plastics are not recyclable. If they're metal, recycle them.
 *   The plastic rings on bottles is okay if you can't easily remove.
 *   Labels on cans and jars can stay on if you can't easily remove.
-<!-- /wp:list -->
+
 
 
 
@@ -83,7 +83,7 @@ In most places, the following items can be recycled.
 
 
 
-<!-- wp:list -->
+
 
 *   &nbsp;**Paper **
 
@@ -119,7 +119,7 @@ In most places, the following items can be recycled.
 *   **Mixed material**
 
         *   Milk or juice cartons (if marked for recycling)
-<!-- /wp:list -->
+
 
 
 
@@ -127,7 +127,7 @@ Many cities have separate collection centers for the following items, or they ca
 
 
 
-<!-- wp:list -->
+
 
 *   Single-use plastic shopping bags
 *   Batteries
@@ -135,7 +135,7 @@ Many cities have separate collection centers for the following items, or they ca
 *   Household electronics including computers
 *   Hazardous waste
 *   Styrofoam
-<!-- /wp:list -->
+
 
 
 
@@ -155,7 +155,7 @@ Here's a list of items that typically cannot be recycled. But before you throw t
 
 
 
-<!-- wp:list -->
+
 
 *   **Non-recyclable  paper products &nbsp;**
 
@@ -194,7 +194,7 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Chip bags
     *   Juice boxes (unless marked)
     *   Diapers
-<!-- /wp:list -->
+
 
 
 

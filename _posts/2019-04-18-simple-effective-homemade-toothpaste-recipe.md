@@ -27,14 +27,14 @@ My dentist says my teeth look good and to keep up what I'm doing (this, plus flo
 
 
 
-<!-- wp:list -->
+
 
 *   **Titanium Dioxide,** potentially cancer causing, added to make toothpaste appear white, not to actually do anything for teeth.
 *   **Triclosan, **a pesticide and hormone disruptor, added for its antimicrobial properties but can actually promote drug-resistant infections.
 *   **Sodium Lauryl Sulfate (SLS),** a detergent also used in shampoos, cleaners and soaps, used to make toothpaste foam up.  It does nothing for teeth and research suggests it's an irritant on gums.
 
 *   **Food coloring**, linked to ADHD in children, added to make toothpaste blue or green. It does nothing for teeth.
-<!-- /wp:list -->
+
 
 
 
@@ -70,14 +70,14 @@ Ingredients**:**
 
 
 
-<!-- wp:list -->
+
 
 *   **Coconut oil,** has antibacterial properties, initial research suggests it helps to reduce the bacteria that cause
 cavities. &nbsp;
 *   **Baking soda,** effective&nbsp;for&nbsp;whitening teeth and removing stains, maintaining a neutral
 pH in the mouth, mildly abrasive to help polish teeth.
 *   **Essential peppermint oil, **for flavor.
-<!-- /wp:list -->
+
 
 
 
@@ -91,12 +91,12 @@ In a small bowl add the three ingredients together and mix until smooth:
 
 
 
-<!-- wp:list -->
+
 
 *   2 Tablespoons coconut oil
 *   1 Tablespoon baking soda
 *   20 drops peppermint oil, depending on preferred flavor. (You can also use cinnamon, tea tree or fennel oil, or the flavor of your choice. Use a few additional drops oil for a stronger flavor.)
-<!-- /wp:list -->
+
 
 
 

@@ -14,14 +14,14 @@ About 8 years ago I stopped using all disposables in the kitchen - Ziploc plasti
 
 
 
-<!-- wp:list -->
+
 
 *   **It's easy!** Storing food without plastic is simple and straightforward. Most of the time all you need is a jar.&nbsp;
 *   **Produce lasts longer. **Contrary to popular belief, produce needs to breath. When fruits and veggies are stored in a plastic bag, they spoil faster.
 *   **It saves money and time. **Never againdo I need to run to the store to replace items because I'm not buying them in the first place.
 *   **It keeps toxins away from food.**Some plastics leeches chemicals into food,&nbsp;depending on how you use them. Why take the risk?
 *   **It doesn't make trash.**Most plastic used for food storage cannot be recycled because it's contaminated by food particles and too flimsy to be processed. Also, because most plastic isn't recycled anyway, so all of this single-use plastic most likely ends up in the trash.&nbsp;
-<!-- /wp:list -->
+
 
 
 
@@ -50,12 +50,12 @@ I really recommend using up what you have before buying new, or givING things yo
 
 
 
-<!-- wp:list -->
+
 
 *   Make sure food is completely cool or room temp before freezing;
 *   Only fill jars 2/3 to 3/4 to top, especially if freezing liquids; and
 *   Keep jars with liquid upright until frozen. Berries, veggies and other non-liquids can be filled closer to the top. It's all about making sure the food has room to expand in the container when thawing.
-<!-- /wp:list -->
+
 
 
 

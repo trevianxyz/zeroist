@@ -43,7 +43,7 @@ you can repurpose  to make it super easy. Copy, paste, send.
 6.  **Drive change within your company.&nbsp;**If you work in a company, speak with the office manager or others about how the company can reduce paper and kitchen disposables. Sometimes its as easy as changing printer settings and asking employees to bring in their own mugs and cutlery.
 7.  **Organize an event in your community.**Raise awareness of plastic pollution by organizing an event in your town. Maybe it's a trash clean-up or the purchase of a community compost bin.
 8.  **Teach kids.**They are the future, and if we don't have honest conversations with them show them an alternate way, to live nothing will change.&nbsp;
-<!-- /wp:list -->
+
 
 
 

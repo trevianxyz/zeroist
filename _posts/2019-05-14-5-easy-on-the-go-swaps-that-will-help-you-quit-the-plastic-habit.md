@@ -32,7 +32,7 @@ I just keep a "zero waste tote" by the door and grab it on my way out.&nbsp;Just
 3.  **A container**- for eating from when the only other option is plastic, or for taking home leftovers.&nbsp;Stainless steel containers,&nbsp;plastic Tupperware&nbsp;or even a mason jar work.&nbsp;
 4.  **Shopping tote bag**- so you can avoid taking the plastic shopping bag&nbsp;
 5.  **Reusable&nbsp;****coffee cup**- if you're a coffee on-the-go type of person
-<!-- /wp:list -->
+
 
 
 
