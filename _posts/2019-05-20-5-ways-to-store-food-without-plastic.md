@@ -12,7 +12,7 @@ permalink: /5-ways-to-store-food-without-plastic
 
 About 8 years ago I stopped using all disposables in the kitchen - Ziploc plastic bags and plastic wrap included, and I've never looked back. Here are a few reasons I love plastic-free food storage:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -23,11 +23,11 @@ About 8 years ago I stopped using all disposables in the kitchen - Ziploc plasti
 *   **It doesn't make trash.**Most plastic used for food storage cannot be recycled because it's contaminated by food particles and too flimsy to be processed. Also, because most plastic isn't recycled anyway, so all of this single-use plastic most likely ends up in the trash.&nbsp;
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":4} -->
+
 
 #### &nbsp;Here are 5 of my favorite methods to store food plastic-free:
 
-<!-- /wp:heading -->
+
 
 <!-- wp:list {"ordered":true} -->
 
@@ -42,13 +42,13 @@ I really recommend using up what you have before buying new, or givING things yo
 
 #### What about freezing food?
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 **Freeze food in glass.** Freezing food in glass is absolutely possible and your jars will never break if you do it correctly:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -57,11 +57,9 @@ I really recommend using up what you have before buying new, or givING things yo
 *   Keep jars with liquid upright until frozen. Berries, veggies and other non-liquids can be filled closer to the top. It's all about making sure the food has room to expand in the container when thawing.
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Silicone bags also work great for freezing.
 
 
 If you want to go even further, you can find my full list of zero waste kitchen swaps [here](http://thezeroist.com/kitchen/easy-zero-waste-kitchen-swaps/).&nbsp;
-
-<!-- /wp:paragraph -->

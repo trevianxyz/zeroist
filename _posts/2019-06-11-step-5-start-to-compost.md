@@ -13,31 +13,31 @@ headline: |
 
 If you've followed Steps 1 through 4, you've eliminated most single-use plastic and waste from your house.&nbsp;With fewer labels and single-use plastic packaging in your kitchen and bathroom, those rooms are looking pretty good, too!&nbsp;
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 Are you ready to take things to the next level with composting?&nbsp;Keeping food out of the waste stream is one of the most important thing any of us can do for the planet.&nbsp;&nbsp;Once food is&nbsp;entombed intoa landfill it does not decompose and it begins to emit high levels of methane, a powerful greenhouse gas that contributes to climate change. So, while composting takes some effort to get started, its positive impact on the planet is huge. Plus, my kids think it's tremendously fun to collect our scraps and dump them into the bin... It's the little things. &nbsp;
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 I get that composting can either be super simple or more difficult, depending on where you live and whether or not you have outdoor space. Here's a quick overview on how to get started composting, no matter where you live, with the 3 most common ways to compost.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 **_1. Decide on your compost system, and buy your supplies._**
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 With several different ways to compost, the first step is to know your options and determine the best composting approach for you and your lifestyle.&nbsp;Commercial composting, backyard composting and vermicomposting are three of the most common approaches.&nbsp;
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -72,29 +72,29 @@ With several different ways to compost, the first step is to know your options a
         *   **_What you'll need:_**A worm composting system, which typically starts around $120/€100 and can be purchased at most garden stores or online.
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 **_2. Collect your scraps.&nbsp;_**
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 It's easiest if you collect your scraps in the kitchen as you go. You can keep scraps in a bowl or container in the freezer, or you can keep an airtight container under the sink. The freezer is my preferred option because then there is no chance of fruit flies getting in. Both ways are odor-free if you empty the scraps into your compost each week.
 
 Each compost system has slightly different restrictions on what can and can't be added, so confirm before collecting.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 **_3. Use that dirt.&nbsp;_**
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 If you are composting at homewith backyard or vermicompost, you will soon be producing a nutrient-rich soil. This is great for sprinkling on house plants or in the garden. You will never need to buy a bag of potting soil again. If you don't have a green thumb, see if a friend or neighbor would like it. This stuff is a gardner's gold - I guarantee it will go fast!
 
-<!-- /wp:paragraph -->
+
 {% include next-steps-slick-slider.html %}

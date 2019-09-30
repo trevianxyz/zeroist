@@ -13,19 +13,19 @@ When I became pregnant with my first child I began to research the ingredients i
 
 My dentist says my teeth look good and to keep up what I'm doing (this, plus flossing). However everyone's teeth are different so if you have questions or concerns always check with your dentist.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **There are two main reasons to avoid conventional toothpaste.**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 **The first is that many big toothpaste brands contain a series of questionable ingredients.**  Even if you don't ingest toothpaste, toxins can be absorbed by the lining of your mouth. These ingredients can include:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -36,39 +36,39 @@ My dentist says my teeth look good and to keep up what I'm doing (this, plus flo
 *   **Food coloring**, linked to ADHD in children, added to make toothpaste blue or green. It does nothing for teeth.
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 **The second reason is that even when you buy "natural" toothpaste, many still come in a plastic tube. **In most cities, toothpaste tubes and their caps are not recyclable. Nor are they biodegradable; they take around 700 years to break down. This means every tube of toothpaste we've ever used, from our childhoods until now, is still perfectly intact, sitting somewhere in a landfill or on a beach or in the ocean.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a jar that can be reused over and over again - tube free and trash free. A jar is a much more pleasant experience anyway: I can always get the last bit out and my kids don't squirt it all over the sink.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **The recipe.**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 **Making your own toothpaste is easy. **
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:image {"id":808} -->
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste2.png" >
-<!-- /wp:image -->
 
-<!-- wp:paragraph -->
+
+
 
 Ingredients**:**
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -79,17 +79,17 @@ pH in the mouth, mildly abrasive to help polish teeth.
 *   **Essential peppermint oil, **for flavor.
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Method:
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 In a small bowl add the three ingredients together and mix until smooth:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -98,43 +98,43 @@ In a small bowl add the three ingredients together and mix until smooth:
 *   20 drops peppermint oil, depending on preferred flavor. (You can also use cinnamon, tea tree or fennel oil, or the flavor of your choice. Use a few additional drops oil for a stronger flavor.)
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 It's that easy.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:image {"id":809} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste3.png" ><!-- /wp:image -->
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste3.png" >
 
-<!-- wp:paragraph -->
+
 
 Kids variation:
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 When I started making this for my kids I followed the above recipe and added 1 teaspoon of xylitol. Xylitol is a natural sweetener that is antibacterial and shown to decrease the incidence of cavities. It makes the toothpaste sweeter and masks the salty tang of baking soda.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:image {"id":813} -->
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste4.png" >
-<!-- /wp:image -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **Usage & Storage**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 Store in a glass jar. Because coconut oil melts in heat, the toothpaste will be harder or softer depending on the climate. It doesn't foam like conventional toothpaste but the usage remains the same -just scrape a pea sized amount on your toothbrush and brush away.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
 
-<!-- /wp:paragraph -->
+
+
+

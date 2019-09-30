@@ -15,19 +15,19 @@ permalink: /be-a-zero-waste-advocate
 
 As consumers, one of the most powerful tools we have to drive change is where we choose to spend our money. Every plastic Coke bottle or plastic bag of lettuce demonstrates demand for these items, which in turn tells companies to produce more. Every purchase is a vote and through our choices&nbsp;we can demonstrate a strong demand for change. Companies pour millions into consumer insights; trust me-they are listening.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 **But zero waste can be about more than where we spend our money.&nbsp;**&nbsp;It should also be about advocating for a more sustainable future: not only leading by example but speaking up for better choices from companies and government.&nbsp;
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 The way we truly get to zero waste is when consuming zero-waste and package free is so easy that everyone can get involved - not just people who have access to bulk stores or have the time and money to search out zero waste alternatives. Here are 8 ways we can all help push for the systemic changes necessary for a more inclusive zero waste movement.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list {"ordered":true} -->
 
@@ -45,14 +45,14 @@ you can repurpose  to make it super easy. Copy, paste, send.
 8.  **Teach kids.**They are the future, and if we don't have honest conversations with them show them an alternate way, to live nothing will change.&nbsp;
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Only when we speak out, act and provide the demand for zero waste will governments and brands do better, and only then will zero waste at scale become possible.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 The possibilities for a zero waste future&nbsp;are endless! Beyond the basics, what are your ideas to be a zero waste advocate?&nbsp;
 
-<!-- /wp:paragraph -->
+

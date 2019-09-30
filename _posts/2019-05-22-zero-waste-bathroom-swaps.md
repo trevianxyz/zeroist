@@ -14,26 +14,26 @@ Small as it is, the bathroom can create a lot of trash!
 
 For commonly used bathroom products - like soaps and shampoos and cotton balls - there are so many high-quality, zero-waste alternatives to choose from, as well as easy do-it-yourself recipes.  As a bonus, my hair and skin actually look and feel a lot better since I simplified my routine and started using more natural ingredients.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 Tackle bathroom swaps first by using up what products you currently have while looking for their zero waste replacements.  As you replace items with more sustainable alternatives, your routine will really start to feel cleaner and waste free!
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 Here are some of my favorite bathroom swaps:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:image {"id":1682,"align":"center"} -->
 <img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg" >
-<!-- /wp:image -->
 
-<!-- wp:paragraph -->
+
+
 
 _What are some of your favorite bathroom swaps?_
 
-<!-- /wp:paragraph -->
+

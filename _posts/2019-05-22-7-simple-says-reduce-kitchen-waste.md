@@ -12,24 +12,24 @@ headline: |
 
 <a>One big perk of ditching disposable items in the kitchen is that I don't&nbsp;</a>have to run to the store to replace&nbsp;as many&nbsp;items,&nbsp;sinceI'mnot buying them in the first place.&nbsp;Time saver, money saver. Plus, they keep plastic away from my food.&nbsp;
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 All of these simple kitchen swaps can go into the compost when you're finished, keeping a lot of trash out of landfills.&nbsp;&nbsp;Just remember to always use up what you have before swapping for new items - or donate it, sell it, or give to a friend who would buy it anyways.&nbsp;
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 Here's my list of zero waste kitchen swaps:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:image {"id":1383,"align":"center"} -->
 <img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" >
-<!-- /wp:image -->
 
-<!-- wp:paragraph -->
+
+
 
 _What are some of your favorite kitchen swaps?_

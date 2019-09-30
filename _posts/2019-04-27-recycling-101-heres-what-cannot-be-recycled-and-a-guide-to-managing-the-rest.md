@@ -12,37 +12,37 @@ show-image-first: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-r
 
 We all know that we&nbsp;_should_ recycle, but it seems like very few of us were ever taught the basic rules. Like what to do with questionable items like chip bags and waxed paper, that don't fit neatly into the main paper-plastic-aluminium-glass categories. The good news is recycling properly is easy, once you know how to do it.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 **And it is important to do it properly. Because recycling poorly is kind of like ruining the party for everyone else. **
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 Recycling facilities can only permit a certain level of "contamination;" they need the materials received to be somewhat clean, with little trash or food mixed. If a load of recycling is too contaminated - it can make the entire load unusable. It just becomes too inefficient and time consuming for the facility to sort and clean the materials to the level needed for reprocessing. Recycling is still a business after all.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 In the U.S., the average recycling contamination rate is 25%, meaning 1 in 4 items thrown in a recycling bin isn't recyclable. Because of this China (for decades the largest buyer of U.S. recycling) has even stopped taking recycling from America - it was just too dirty and inefficient to sort out.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **How clean does recycling need to be?**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 Recycling doesn't have to be sparking clean.&nbsp;Many cities have different requirements based on the recycling provider, so always check&nbsp;with your&nbsp;city&nbsp;to be sure. But as a general rule:
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -53,35 +53,35 @@ Recycling doesn't have to be sparking clean.&nbsp;Many cities have different req
 *   Labels on cans and jars can stay on if you can't easily remove.
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Waste reduction should always be the primary goal as recycling itself can be energy intensive.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 **Still, not all recycling is created equally. **
 
-<!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
+
+
 
 This is especially true for plastic, whose recycling rates are a joke (<10% of plastic ever made has been recycled!). But aluminium - like soda cans and cooking foil - is a totally different story. Aluminium be recycled indefinitely: &nbsp;it never loses quality no matter how many times it's melted down, and a can is melted down and back on the shelf within 60 days. It takes 95% more energy to make new aluminium than to recycle it, so the economic and environmental savings are enormous. Bottom line, recycling aluminium cans and foil makes a big difference.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **Items you can****&nbsp;****recycle****.**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 In most places, the following items can be recycled.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -121,11 +121,11 @@ In most places, the following items can be recycled.
         *   Milk or juice cartons (if marked for recycling)
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Many cities have separate collection centers for the following items, or they can be done at certain supermarkets. These items cannot go into regular recycling bins.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -137,23 +137,23 @@ Many cities have separate collection centers for the following items, or they ca
 *   Styrofoam
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 Read about how to recycle in Amsterdam&nbsp;here.
 
-<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
+
+
 
 #### **Items you can't recycle.**
 
-<!-- /wp:heading -->
 
-<!-- wp:paragraph -->
+
+
 
 Here's a list of items that typically cannot be recycled. But before you throw these things in the trash, check with your city about their policy and also see if there are any speciality collection centers near you.
 
-<!-- /wp:paragraph -->
+
 
 <!-- wp:list -->
 
@@ -196,8 +196,8 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Diapers
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
+
 
 I update this list periodically. If I missed anything important that you'd like to see added let me know in the comments.
 
-<!-- /wp:paragraph -->
+
