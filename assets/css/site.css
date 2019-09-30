@@ -279,8 +279,16 @@ img.card-img-top:hover {
 }
 
 img.post-page-img {
+  min-width: 385px;
+  min-height: 288px
   max-width: 100%;
   object-fit: cover;
+}
+
+img.stepsroll-image {
+  min-width: 385px;
+  min-height: 288px;
+  padding: 1rem; 
 }
 
 .card-title {
