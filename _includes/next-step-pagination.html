@@ -4,11 +4,13 @@
    <div class="d-flex justify-content-center customer-logos slider">
      {% for item in site.data.zerosteps.steps limit:2 %}
     <div class="col-4">
+  <a href="{{ item.action.url }}">
     <div class="slide">
       <h6 class="font-weight-bold">Step {{ item.order }}</h6>
       <h4 class="font-weight-bold">{{ item.title }}</h4>
-      <a href="{{ item.action.url }}"> <img src="{{ item.image }}" class="rounded"> </a>
+      <img src="{{ item.image }}" class="rounded">
     </div>
+  </a>
     </div>
   {% endfor %}
    </div>
