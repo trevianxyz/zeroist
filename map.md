@@ -4,15 +4,16 @@ layout: page
 permalink: /map
 ---
 
+{% assign data = site.data.locations.markers | uniq %}
 <div class="slicky-slider">
-{% for store in site.data.locations.markers %}
+  {% for store in data %}
   <div class="col">
     <a href="{{ site.baseurl }}{{ store.url }}"> <img src="{{ site.baseurl }}{{ store.img }}" class="rounded">
     <h5 class="card-title">{{ store.name }}</h5>
     </a>
     <p class="card-text">{{ store.type }}</p>
-    <p class="card-text">{{ store.desc | truncate: 100 }}.</p>
-    <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark">Read More</a>
+    <p class="card-text">{{ store.desc | truncate: 100 }}</p>
+    <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark" style="color: #fff;">Read More</a>
   </div>
   {% endfor %}
 </div>
