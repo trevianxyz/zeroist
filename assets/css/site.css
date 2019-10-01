@@ -528,6 +528,11 @@ div.store-collapse-button {
   bottom: 125px;
 }
 
+div.col.slick-slide a {
+  color: #000;
+}
+
+
 /* END SLICK SLIDER INCLUDE*/
 
 /* START- MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
