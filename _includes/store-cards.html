@@ -2,11 +2,11 @@
   <div class="steps-img-div">
 {% for store in data.locations limit:4 %}
 <div class="card">
-    <div class="popup__img" style="background-image: url('{{ site.baseurl | append: marker.img }}');"></div>
-    <h5 class="popup__subheading">{{ marker.type }}</h5>
-    <h3 class="popup__heading">{{ marker.name }}</h3>
+    <div class="popup__img" style="background-image: url('{{ site.baseurl | append: marker.img | uniq }}');"></div>
+    <h5 class="popup__subheading">{{ marker.type | uniq  }}</h5>
+    <h3 class="popup__heading">{{ marker.name | uniq }}</h3>
     <p class="popup__text">
-        {{ marker.desc | truncate: 100 }}
+        {{ marker.desc | truncate: 100 | uniq }}
         <br>
         <a class="popup__button" href="{{ site.baseurl }}{{ marker.url }}">Read More</a>
     </p>
