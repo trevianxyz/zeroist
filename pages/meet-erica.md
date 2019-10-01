@@ -32,6 +32,4 @@ permalink: /meet-erica
 </div>
 Zero waste is not about being perfect; it’s about making small and simple changes that when done consistently, add up. I’ve found once my family got into a new routine, zero waste has become a creative and a fun way to show my kids how small actions can make a big difference.
 
-To quote my daughter, “plastic is strong,” but together, **we got this**.
-
-<br>
+To quote my daughter, “plastic is strong,” but together, we got this.

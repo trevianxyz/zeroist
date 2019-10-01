@@ -7,7 +7,7 @@ img:
 
 <div class="row">
 <div class="col-sm-12 col-md-4">
-<img src="{{ site.baseurl | append: '/assets/img/erica-contact.jpg' }}" class="mx-auto" width="100%" >
+<img src="{{ site.baseurl | append: '/assets/img/contact-page.jpeg' }}" class="mx-auto" width="100%" >
 </div>
 
 <br>
