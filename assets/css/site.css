@@ -528,10 +528,13 @@ div.store-collapse-button {
   bottom: 125px;
 }
 
-div.col.slick-slide a {
+div.col.slick-slide a, div.col.slick-slide a:visited {
   color: #000;
 }
 
+.mobile-social-icons a, .mobile-social-icons a:visited {
+  color: #000;
+}
 
 /* END SLICK SLIDER INCLUDE*/
 
