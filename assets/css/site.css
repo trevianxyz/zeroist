@@ -575,6 +575,9 @@ div.col.slick-slide a, div.col.slick-slide a:visited {
 
 /* END - MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
 
+.collapse {
+  margin-top: 50px;
+}
 
 .jumbotron {
   padding-bottom: 15px !important;
