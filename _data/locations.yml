@@ -4,24 +4,24 @@ lng: 4.8844743
 index:
   kitchenGear:
     name: 'Kitchen & Gear'
-    icon: 'utensils'
-    color: 'black'
-  eat:
-    name: 'Eats'
-    icon: 'carrot'
-    color: 'green'
+    icon: 'map-marker'
+    color: '#22a6b3'
+  food:
+    name: 'Food'
+    icon: 'map-marker'
+    color: '#6ab04c'
   bathCleaning:
     name: 'Bath & Cleaning'
-    icon: 'bath'
-    color: 'red'
+    icon: 'map-marker'
+    color: '#be2edd'
   lifestyle:
     name: 'Lifestyle'
-    icon: 'wine-glass-alt'
-    color: 'blue'
-  other:
-    name: 'All'
-    icon: 'circle'
-    color: 'lightgray'
+    icon: 'map-marker'
+    color: '#30336b'
+  online:
+    name: 'Online'
+    icon: 'map-marker'
+    color: '#eb4d4b'
 
 markers:
   - lat: 52.3496307
@@ -29,7 +29,7 @@ markers:
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'
     name: "Ekoplaza"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
     url: "/ekoplaza"
   - lat: 52.3562017
@@ -62,7 +62,7 @@ markers:
     img: '/assets/img/map-ams/noordemarkt.jpg'
     name: "Noordermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "The most well-known of all Amsterdam farmers markets, this bustling market serves up organic products and produce from a variety of vendors selling fresh fruit and veg, dairy products, meats and seafood, baked goods, textiles and vintage bric-a-brac and so much more. The highlight here is the huge variety of specialty mushrooms from portabella to morels, and bakery stalls piled high. Beyond the many locals doing their weekly shop this market does attract quite a few tourists – so get there early and when you’ve finished grab a slice of appeltaart at Winkel 43 and watch the crowds go by."
     url: "/noordermarkt"
   - lat: 52.3552735
@@ -70,7 +70,7 @@ markers:
     img: '/assets/img/map-ams/zuidermarkt.jpg'
     name: "ZuiderMRKT"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals’ market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste. Zero waste tips: Refill your olive oil bottle at Methoni, bring your own bags to fill up on nuts and dried fruits at The Nuthouse, and return your used glass jars of soups and sauces from Elleke’s Keuken or vegan deli items from zUURBEK."
     url: /zuidermrkt
   - lat: 52.365311
@@ -78,7 +78,7 @@ markers:
     img: '/assets/img/map-ams/littleplant.jpg'
     name: "Little Plant Pantry"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "A fantastic addition to the Amsterdam zero-waste scene, Little Plant Pantry is a plant-based zero-waste wholefoods store on the charming and family-friendly Bosboom Toussaintstraat. With a focus on ethical consumerism and sustainability, owners Maria and Winter offer healthy, natural plant-based products and try to minimize waste by completely avoiding plastic, selling in bulk and finding compostable alternatives to traditional packaging. Sit down for a delicious coffee (with fresh homemade almond milk) and Winter will happily tell you all about it! Find here a wide range of cupboard staples including grains and legumes, loose leaf teas, dried fruits and seeds as well as oils, vinegars, and even Canadian maple syrup. They also sell a great range of zero-waste containers like mason jars and cotton bags, and their own-label brand of beauty and hygiene products – Winter Romanov. This is the place to go to get started on your zero-waste journey… and we’re sure you’ll be a regular in no time."
     url: "/little-plant-pantry"
     public-url: "http://littleplantpantry.com/"
@@ -87,7 +87,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
@@ -96,7 +96,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
@@ -105,7 +105,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
@@ -114,7 +114,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
@@ -123,7 +123,7 @@ markers:
     img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
-    index: 'eat'
+    index: 'food'
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
@@ -137,7 +137,7 @@ markers:
     url: "/jux-co"
   - lat:
     lng:
-    img: assets/img/map-ams/oodlesandpinches.jpeg
+    img: assets/img/map-ams/oodlesandpinches.jpg
     name: "Oodles and Pinches"
     type: "Online"
     index: "Online"
@@ -172,7 +172,7 @@ markers:
     public-url: "https://mooi2hk.nl/"
   - lat: 52.37899
     lng: 4.88555
-    img: assets/img/map-ams/deliciousfoods.jpeg
+    img: assets/img/map-ams/deliciousfoods.jpg
     name: "Delicious Food"
     type: "Food"
     index: "eat"
@@ -181,7 +181,7 @@ markers:
     public-url: "https://www.deliciousfood.nl/"
   - lat: 52.3459483
     lng: 4.8885161
-    img: assets/img/map-ams/plasticfreeamsterdam.jpeg
+    img: assets/img/map-ams/plasticfreeamsterdam.jpg
     name: "Plastic Free Amsterdam"
     type: "Online"
     index: "Online"
