@@ -456,8 +456,6 @@ div.map-img-div {
 .page-text {
   flex-direction: column;
   width: 75%;
-  padding: 20px;
-  margin: 20px;
   vertical-align: text-top;
 }
 

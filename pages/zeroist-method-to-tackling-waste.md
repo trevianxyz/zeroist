@@ -7,7 +7,7 @@ permalink: /zeroist-method-to-tackling-waste
 
 <div class="d-flex page-layout">
 <div class="d-flex method-img-div d-none d-lg-block">
-  <img src="{{ site.baseurl }}/assets/img/page-imgs/get-started.jpg" class="method-main d-none d-md-block" />
+  <img src="{{ site.baseurl }}/assets/img/methodpic.jpeg" class="method-main" />
 </div>
   <div class="d-flex page-text">
   <h3 class="para">Tackling the “Getting Started” Hump</h3>
