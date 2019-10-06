@@ -37,16 +37,17 @@ permalink: /map
   </div>
 
 
-<div class="d-flex flex-column align-items-bottom store-collapse-button">
+<div class="container" id="all-stores">
   <button class="btn btn-primary" type="button" data-toggle="collapse" data-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
       View More Stores
   </button>
 
   <div class="collapse" id="collapseExample">
-      <div class="card-group flex-wrap">
+      <div class="d-flex flex-row-reverse flex-wrap">
     {% assign store_data = site.data.locations.markers | uniq %}
         {% for place in store_data %}
-      <div class="card m-1 p-1 w-25" style="background-color: #fff;">
+    <div class="w-25">
+      <div class="card m-1 p-1" style="background-color: #fff;">
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ place.img }}" alt="Card image cap" />
         <div class="card-body mb-5">
           <h5 class="card-title">{{ place.name }}</h5>
@@ -55,6 +56,7 @@ permalink: /map
           <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark mb-5" style="color: #fff;" target="_blank;">Read More</a>
         </div>
       </div>
+    </div>
   {% endfor %}
       </div>
     </div>
@@ -63,6 +65,8 @@ permalink: /map
 
 <br>
 <br>
+<div class="container">
   <div class="d-flex flex-column mt-5">
 {% include embeds/leafletmap.html data=site.data.locations %}
   </div>
+</div>
