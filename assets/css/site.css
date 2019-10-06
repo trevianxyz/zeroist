@@ -584,8 +584,16 @@ div.col.slick-slide a, div.col.slick-slide a:visited {
   margin-bottom: 15px !important;
 }
 
-#all-stores {
+.all-stores {
+  position: absolute;
+}
 
+.stores-btn {
+
+}
+
+.map-section {
+  margin-top: 300px;
 }
 
 @media (max-width: 767.98px) {
