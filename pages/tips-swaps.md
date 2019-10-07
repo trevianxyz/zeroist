@@ -6,7 +6,7 @@ img:
 ---
 
 <div class="w-100 mx-auto">
-{% assign sorted = site.posts | reverse %}
+{% assign sorted = site.posts %}
   {% for blogpost in sorted %}
        {% include blogroll-layout.html %}
   {% endfor %}

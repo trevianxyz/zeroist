@@ -39,7 +39,7 @@ permalink: /map
 
 <div id="all-stores">
 <p>
-<button class="btn btn-primary" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">Toggle both elements</button>
+<button class="btn btn-primary" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">View More</button>
 </p>
 <div class="row">
 {% assign store_data = site.data.locations.markers | uniq %}
