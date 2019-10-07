@@ -38,6 +38,7 @@ permalink: /map
 
 
 <div id="all-stores">
+<div class="d-flex flex-column">
 <p>
 <button class="btn btn-primary" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">View More</button>
 </p>
@@ -50,8 +51,8 @@ permalink: /map
               <h5 class="card-title">{{ place.name }}</h5>
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ place.img }}" alt="Card image cap" />
         <p class="card-text">{{ place.type }}</p>
-        <p class="card-text mb-5">{{ place.desc | truncate: 70 }}.</p>
-        <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark mb-5" style="color: #fff;" target="_blank;">Read More</a>
+        <p class="card-text">{{ place.desc | truncate: 70 }}.</p>
+        <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark" style="color: #fff;" target="_blank;">Read More</a>
       </div>
     </div>
   </div>
@@ -61,8 +62,10 @@ permalink: /map
 
 <br>
 <br>
-<div class="map-section">
-  <div class="d-flex flex-column">
-{% include embeds/leafletmap.html data=site.data.locations %}
+  <div class="map-section">
+    <div class="d-flex flex-column">
+  {% include embeds/leafletmap.html data=site.data.locations %}
+    </div>
   </div>
+
 </div>

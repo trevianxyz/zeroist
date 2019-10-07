@@ -1,9 +1,10 @@
 # Navbar logo/brand (if no logo is specified, the plaintext
 # name is used instead - only one is needed)
+# Default NAV is the nav.html include
 name: "Template Blog"
 logo:
-  url: "/assets/img/astana-flight.jpg"
-  alt: "Astana flight airplane logo"
+  url:
+  alt:
 
 # Nav background, ex: dark, light, primary, secondary, ...
 bg-style: "light"
