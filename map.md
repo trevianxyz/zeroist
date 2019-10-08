@@ -24,7 +24,7 @@ permalink: /map
     <div class="card-group flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
       <div class="card m-1 p-1 w-25" style="background-color: #fff;">
-        <img class="img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
+        <img class="card-img-top img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body">
           <h5 class="card-title">{{ store.name }}</h5>
           <p class="card-text">{{ store.type }}</p>
@@ -37,11 +37,19 @@ permalink: /map
   </div>
 
 
+<div class="d-flex flex-row justify-content-center">
+  <div class="flex-item">
+    <button class="btn btn-primary align-self-center" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">View More</button>
+  </div>
+</div>
+
+
+
+
+
 <div id="all-stores">
 <div class="d-flex flex-column">
-<p>
-<button class="btn btn-primary" type="button" data-toggle="collapse" data-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">View More</button>
-</p>
+
 <div class="row">
 {% assign store_data = site.data.locations.markers | uniq %}
     {% for place in store_data %}

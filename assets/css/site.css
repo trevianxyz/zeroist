@@ -76,13 +76,13 @@ hr {
   padding-right: 5px;
 }
 
-.card-body {
+/*.card-body {
   top: 200px;
   z-index: 999;
   right: 25px;
   left: 25px;
   position: absolute;
-}
+}*/
 
 .card-title {
   font-family: "Source Sans Pro", sans-serif;
