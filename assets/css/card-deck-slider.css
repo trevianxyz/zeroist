@@ -8,9 +8,6 @@ h2{
     margin: 0px 20px;
 }
 
-.slick-slide img {
-    width: 40%;
-}
 
 .slick-slider
 {
@@ -121,4 +118,38 @@ h2{
 
 .slide {
   padding: 5px;
+}
+
+.slick-slider-img {
+  max-width: 100%;
+}
+
+.slick-next, .slick-prev {
+  background-color: #000;
+  display: block;
+  z-index: 9999;
+}
+
+.slick-prev {
+  position: absolute;
+  left: -25px;
+  top: 50%;
+}
+
+.slick-next {
+  position: absolute;
+  right: -25px;
+  top: 50%;
+}
+
+div.col.slick-slide a, div.col.slick-slide a:visited {
+  color: #000;
+}
+
+.mobile-social-icons a, .mobile-social-icons a:visited {
+  color: #000;
+}
+
+.slick-arrow > i {
+  color: #FFFFFF;
 }

@@ -11,7 +11,6 @@
     <link rel="stylesheet" href="{{ site.baseurl | append: '/assets/css/libs/leaflet.css' }}" />
     <link rel="stylesheet" href="{{ site.baseurl | append: '/assets/css/map.css' }}" />
     <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
-    <!--<link rel="stylesheet" href="assets/kzassets/bootstrap.min.css">-->
     {% include styles.html %}
     {% include meta.html %}
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" id="bootstrap-css">
@@ -94,9 +93,9 @@
       slidesToShow: 4,
       slidesToScroll: 2,
       arrows: true,
-      autoplay: true,
-      prevArrow:"<button type='button' class='slick-prev pull-left'><i class='fa fa-angle-left' aria-hidden='true'></i></button>",
-      nextArrow:"<button type='button' class='slick-next pull-right'><i class='fa fa-angle-right' aria-hidden='true'></i></button>",
+      autoplay: false,
+      prevArrow:"<button type='button' class='slick-prev float-left'><i class='fa fa-angle-left' aria-hidden='true'></i></button>",
+      nextArrow:"<button type='button' class='slick-next float-right'><i class='fa fa-angle-right' aria-hidden='true'></i></button>",
       responsive: [
         {
           breakpoint: 1024,
