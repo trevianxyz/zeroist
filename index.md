@@ -10,7 +10,6 @@ layout: home
 {% include slick-slider.html %}
 </div>
 
-<!--{% include components/card-deck-slider.html %} -->
 {% include components/jumbotron-hero.html %}
 
 <div class="d-flex flex-column justify-content-center">

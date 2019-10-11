@@ -84,10 +84,6 @@ hr {
   position: absolute;
 }*/
 
-.card-title {
-  font-family: "Source Sans Pro", sans-serif;
-}
-
 .carousel-inner img {
   width: 100%;
   max-width: 1160px;
@@ -269,7 +265,8 @@ a.social-link:visited {
   font-size: 1.5em;
 }
 
-.card-img-top {
+img.card-img-top {
+  height: 500px;
   padding: 20px;
 }
 
@@ -292,6 +289,7 @@ img.stepsroll-image {
 }
 
 .card-title {
+  font-family: "Source Sans Pro", sans-serif;
   align-items: center;
   z-index: 9999;
 }
@@ -580,7 +578,6 @@ flex-direction: column;
 .card-img-top {
 height: 60% !important;
 }
-
 
 .card-title {
   align-items: flex-start;
