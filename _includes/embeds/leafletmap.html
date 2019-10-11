@@ -1,6 +1,7 @@
 {% assign data = include.data %}
 
 <div class="row px-3">
+
     <div class="col col-12 col-lg-11 index__container">
         {% for index in data.index %}
         <div id="{{ index[0] }}" class="d-inline-block index__marker">
@@ -9,10 +10,12 @@
         </div>
         {% endfor %}
     </div>
+
     <div id="leafletmap-close" class="col col-12 col-lg-1 text-right" style="display: none;">
         <i class="fa fa-close">&#xf00d;</i>
     </div>
 </div>
+
 <div id="leafletmap-section" class="row" style="height: 500px;">
     <div id="leafletmap-container" class="col col-12">
         <div id="leafletmap"></div>
@@ -22,6 +25,7 @@
 
 <script type="text/javascript" src="{{ site.baseurl | append: '/assets/js/libs/leaflet.js' }}"></script>
 <script type="text/javascript" src="{{ site.baseurl | append: '/assets/js/libs/leaflet.awesome-markers.js' }}"></script>
+<script type="text/javascript" src="{{ site.baseurl | append: '/assets/js/libs/color-conversion.js' }}"></script>
 <script>
 var _lmap = L.map("leafletmap").setView([{{ data.lat }}, {{ data.lng }}], 13);
 var _lcontainer = document.getElementById("leafletmap-container");
@@ -46,14 +50,19 @@ L.tileLayer('https://api.tiles.mapbox.com/v4/{id}/{z}/{x}/{y}.png?access_token={
 var icons = {};
 {% for index in data.index %}
 icons['{{ index[0] }}'] = L.AwesomeMarkers.icon({
-    prefix: 'fa',
-    icon: '{{ index[1].icon }}',
-    markerColor: '{{ index[1].color }}'
+    //prefix: 'fa',
+    //icon: '{{ index[1].icon }}',
+    markerColor: '{{ index[1].color }}',
+    //iconColor: '{{ index[1].color }}'
 });
 {% endfor %}
 
+console.log(icons);
+
 var marker;
 {% for marker in data.markers %}
+console.log('{{ marker.index }}')
+console.log(icons['{{ marker.index }}'].options.markerColor)
 marker = L.marker([{{ marker.lat }}, {{ marker.lng }}], {icon: icons['{{ marker.index }}']}).addTo(_lmap);
 marker.on('click', function() {
     popup(true, `

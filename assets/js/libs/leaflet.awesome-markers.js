@@ -51,7 +51,18 @@
                     (-options.bgPos.x) + 'px ' + (-options.bgPos.y) + 'px';
             }
 
-            this._setIconStyles(div, 'icon-' + options.markerColor);
+            let colors = ['red', 'darkred', 'orange', 'green', 'darkgreen', 'blue', 'purple', 'darkpurple', 'cadetblue'];
+
+            if (colors.includes(options.markerColor.toLowerCase())) {
+              this._setIconStyles(div, 'icon-' + options.markerColor);
+            } else {
+              this._setIconStyles(div, 'icon-red');
+              let filter = createFilter('hsl(7, 68%, 50%)',options.markerColor)
+              div.style.filter = filter;
+              div.style.webkitFilter = filter;
+              div.style.color = options.markerColor;
+            }
+
             return div;
         },
 
@@ -114,12 +125,9 @@
             return div;
       }
     });
-        
+
     L.AwesomeMarkers.icon = function (options) {
         return new L.AwesomeMarkers.Icon(options);
     };
 
 }(this, document));
-
-
-
