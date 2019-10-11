@@ -84,10 +84,6 @@ hr {
   position: absolute;
 }*/
 
-.card-title {
-  font-family: "Source Sans Pro", sans-serif;
-}
-
 .carousel-inner img {
   width: 100%;
   max-width: 1160px;
@@ -269,7 +265,8 @@ a.social-link:visited {
   font-size: 1.5em;
 }
 
-.card-img-top {
+img.card-img-top {
+  height: 500px; 
   padding: 20px;
 }
 
@@ -292,6 +289,7 @@ img.stepsroll-image {
 }
 
 .card-title {
+  font-family: "Source Sans Pro", sans-serif;
   align-items: center;
   z-index: 9999;
 }
@@ -500,10 +498,11 @@ div.store-collapse-button {
 
 .slick-slider-img {
   height: auto;
-  min-width: 400px;
-  max-width: 400px;
-  padding-left: 20px;
-  padding-right: 20px;
+  max-width: 300px;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
 }
 
 .slick-next, .slick-prev {
@@ -614,7 +613,6 @@ flex-direction: column;
 .card-img-top {
 height: 60% !important;
 }
-
 
 .card-title {
   align-items: flex-start;
