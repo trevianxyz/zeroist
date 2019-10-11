@@ -50,10 +50,7 @@ L.tileLayer('https://api.tiles.mapbox.com/v4/{id}/{z}/{x}/{y}.png?access_token={
 var icons = {};
 {% for index in data.index %}
 icons['{{ index[0] }}'] = L.AwesomeMarkers.icon({
-    //prefix: 'fa',
-    //icon: '{{ index[1].icon }}',
-    markerColor: '{{ index[1].color }}',
-    //iconColor: '{{ index[1].color }}'
+    markerColor: '{{ index[1].color }}'
 });
 {% endfor %}
 

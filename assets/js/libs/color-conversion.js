@@ -145,7 +145,24 @@ function hsvToRgb(h, s, v) {
  * @return String               the CSS filter to convert from fromColor to toColor
  */
 function createFilter(fromColor, toColor) {
-  
+  fromType = colorTypeOf(fromColor)
+  toType = colorTypeOf(toColor)
+  fromArr = toHsv(parseColor(fromColor, fromType), fromType);
+  toArr = toHsv(parseColor(toColor, toType), toType);
+
+  hueShift = (toArr[0] - fromArr[0]) * 360;
+  satShift = 100 + ((toArr[1] - fromArr[1]) * 100);
+  valShift = 100 + ((toArr[2] - fromArr[2]) * 100);
+
+  return "hue-rotate(" + hueShift + "deg) saturate(" + satShift + "%) brightness(" + valShift + "%)";
+}
+
+function toHsv(color, type) {
+  if (type === "hex" || type === "rgb") {
+    return rgbToHsv(color[0], color[1], color[2]);
+  } else if (type === "hsl" || type === "hsv") {
+    return color;
+  }
 }
 
 function parseColor(color, type) {
