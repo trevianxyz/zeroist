@@ -138,7 +138,7 @@ markers:
     url: "/jux-co"
   - lat:
     lng:
-    img: assets/img/map-ams/oodlesandpinches.jpg
+    img: assets/img/map-ams/oodlespinches.jpg
     name: "Oodles and Pinches"
     type: "Online"
     index: "Online"
@@ -155,7 +155,7 @@ markers:
     public-url: "https://www.meesterslijpers.nl/"
   - lat: 52.3686034
     lng: 4.9242214
-    img: assets/img/map-ams/instock.jpeg
+    img: assets/img/map-ams/instock.jpg
     name: "Instock"
     type: "Food"
     index: "eat"

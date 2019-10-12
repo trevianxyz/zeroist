@@ -265,11 +265,6 @@ a.social-link:visited {
   font-size: 1.5em;
 }
 
-img.card-img-top {
-  height: 500px;
-  padding: 20px;
-}
-
 img.card-img-top:hover {
   opacity: .6;
   transition: .5s ease;
@@ -544,14 +539,6 @@ div.store-collapse-button {
 .jumbotron {
   padding-bottom: 15px !important;
   margin-bottom: 15px !important;
-}
-
-.all-stores {
-  position: absolute;
-}
-
-.stores-btn {
-
 }
 
 .map-section {
