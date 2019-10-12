@@ -43,11 +43,6 @@ permalink: /map
   </div>
 </div>
 
-
-
-
-
-<div id="all-stores">
 <div class="d-flex flex-column">
 
 <div class="row">
@@ -59,17 +54,13 @@ permalink: /map
               <h5 class="card-title">{{ place.name }}</h5>
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ place.img }}" alt="Card image cap" />
         <p class="card-text">{{ place.type }}</p>
-        <p class="card-text">{{ place.desc | truncate: 70 }}.</p>
+        <p class="card-text">{{ place.desc | truncate: 80 }}.</p>
         <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark" style="color: #fff;" target="_blank;">Read More</a>
       </div>
     </div>
   </div>
     {% endfor %}
 </div>
-
-
-<br>
-<br>
   <div class="map-section">
     <div class="d-flex flex-column">
   {% include embeds/leafletmap.html data=site.data.locations %}
