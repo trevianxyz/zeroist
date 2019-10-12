@@ -43,34 +43,44 @@
   Never miss a zero waste tip!
 </h3>
 
-<div class="d-flex flex-column justify-content-center">
-  <div class="mx-auto" id="mc_embed_signup">
+<div class="container">
+  <div class="row">
+  <div id="mc_embed_signup">
     <form action="https://gmail.us20.list-manage.com/subscribe/post?u=d9c3538edd36cd06686ef5db3&amp;id=41a30a33a2" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-      <div class="form-row align-items-center">
+      <div class="row">
+        <div class="col-4">
         <div class="mc-field-group">
           <label for="mce-FNAME">First Name </label>
           <input type="text" value="" name="FNAME" class="" id="mce-FNAME">
         </div>
+      </div>
+      <div class="col-4">
         <div class="mc-field-group">
           <label for="mce-LNAME">Last Name </label>
           <input type="text" value="" name="LNAME" class="" id="mce-LNAME">
         </div>
       </div>
-      <div class="form-row align-items-center">
-          <div class="mc-field-group">
+      </div>
+      <div class="row">
+          <div class="col-4 mc-field-group">
             <label for="mce-EMAIL">Email Address<span class="asterisk">*</span>
           </label>
             <input type="email" value="" name="EMAIL" class="required email" id="mce-EMAIL">
           </div>
           <!--<div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_d9c3538edd36cd06686ef5db3_41a30a33a2" tabindex="-1" value=""></div>-->
-          <div class="clear"><input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button btn btn-dark"></div>
+      <div class="col-4">
+        <div class="subscribe-button-mailchimp">
+      <div class="clear"><input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button btn btn-dark ml-3"></div>
           <div id="mce-responses" class="clear">
   		<div class="response" id="mce-error-response" style="display:none"></div>
   		<div class="response" id="mce-success-response" style="display:none"></div>
   	    </div>
+        </div>
+      </div>
       </div>
     </form>
   </div>
+</div>
 </div>
 
   <hr>
@@ -93,7 +103,7 @@
       slidesToShow: 4,
       slidesToScroll: 2,
       arrows: true,
-      autoplay: false,
+      autoplay: true,
       prevArrow:"<button type='button' class='slick-prev float-left'><i class='fa fa-angle-left' aria-hidden='true'></i></button>",
       nextArrow:"<button type='button' class='slick-next float-right'><i class='fa fa-angle-right' aria-hidden='true'></i></button>",
       responsive: [

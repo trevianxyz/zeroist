@@ -5,21 +5,18 @@ permalink: /zeroist-method-to-tackling-waste
 ---
 
 
-<div class="d-flex page-layout">
-<div class="d-flex method-img-div d-none d-lg-block">
+<div class="row">
+<div class="col-4 method-img-div">
   <img src="{{ site.baseurl }}/assets/img/methodpic.jpeg" class="method-main" />
 </div>
-  <div class="d-flex page-text">
+<div class="col-8">
   <h3 class="para">Tackling the “Getting Started” Hump</h3>
-  <p class="para">
-Zero waste is a series of small and simple changes that when done consistently, add up to a lifestyle. But, with so much single-use plastic in our faces at all times, doing things consistently can sometimes be a challenge.
-
-Through ‘zero-wasting’ my own life, and helping others do the same, I’ve developed a simple method to systematically and radically reduce the waste at home and on the go in just a few months. My method is about making simple changes – starting with easy swaps and moving towards changes that require a little more time and thought – to radically reduce everyday waste, particularly single-use, disposable plastics.
-
-And while I know everyone’s path is a little different, having a method that breaks it down definitely makes getting started easier!
+  <p class="para"> Zero waste is a series of small and simple changes that when done consistently, add up to a lifestyle. But, with so much single-use plastic in our faces at all times, doing things consistently can sometimes be a challenge.
+  Through ‘zero-wasting’ my own life, and helping others do the same, I’ve developed a simple method to systematically and radically reduce the waste at home and on the go in just a few months. My method is about making simple changes – starting with easy swaps and moving towards changes that require a little more time and thought – to radically reduce everyday waste, particularly single-use, disposable plastics. And while I know everyone’s path is a little different, having a method that breaks it down definitely makes getting started easier!
   </p>
 </div>
 </div>
+
 <hr>
 <div class="w-75 mx-auto">
 <h5> THE ZEROIST METHOD </h5>

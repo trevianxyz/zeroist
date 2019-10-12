@@ -278,8 +278,8 @@ img.post-page-img {
 }
 
 img.stepsroll-image {
-  min-width: 385px;
-  min-height: 288px;
+  max-width: 385px;
+  height: 288px;
   padding: 1rem;
 }
 
@@ -424,13 +424,12 @@ img.blogroll-img {
 /* end blogroll-layout styling. include: blogroll-layout.html to display posts on topic/tips/swaps pages*/
 
 /* START ZEROIST METHOD, CALLED STEPS. include: steps-post-page.html */
-
+/*
 div.method-img-div {
   display: flex;
   flex-direction: row;
   width: 25%;
-}
-
+}*/
 
 div.steps-img-div {
   width: 50%;
@@ -470,6 +469,7 @@ div.map-img-div {
 img.method-main {
   margin-bottom: 30px;
   padding-bottom: 30px;
+  width: 100%;
 }
 
 div.blogpost-headline {
@@ -513,10 +513,10 @@ div.store-collapse-button {
   margin-left: auto;
   margin-right: auto;
 }
-
+/*
 .mc-field-group {
   padding-right: 0px;
-}
+}*/
 
 .header-text-mailchimp {
     font-family: 'Lato', sans-serif;
@@ -528,6 +528,13 @@ div.store-collapse-button {
 
 .form-row {
   line-height: 1.75;
+}
+
+.subscribe-button-mailchimp {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 32px;
 }
 
 /* END - MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
@@ -592,12 +599,6 @@ div.steps-img-div {
 
 .para {
   padding: none;
-}
-
-
-img.method-image {
-  margin-bottom: 5px;
-  padding-bottom: 5px;
 }
 
 img.blogroll-img {
