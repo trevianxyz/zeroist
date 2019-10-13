@@ -47,7 +47,12 @@ permalink: /map
 
 <div class="row">
 {% assign store_data = site.data.locations.markers | uniq %}
-    {% for place in store_data %}
+{% assign store_titles = store_data | map: 'name' | uniq %}
+
+{% for title in store_titles offset: 4 %}
+  {% assign places = store_data | where: 'name', title %}
+  {% assign place = places | first %}
+
   <div class="col-3">
     <div class="collapse multi-collapse" id="multiCollapseExample1">
       <div class="card card-body">
@@ -59,7 +64,8 @@ permalink: /map
       </div>
     </div>
   </div>
-    {% endfor %}
+{% endfor %}
+
 </div>
   <div class="map-section">
     <div class="d-flex flex-column">
