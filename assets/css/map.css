@@ -59,8 +59,8 @@
 }
 
 .popup__img {
-    height: 15vh;
-    height: calc(15vh + 3vw);
+    height: 35vh;
+    height: calc(35vh + 3vw);
     background-size: cover;
     background-position: top;
     margin-bottom: 3rem;
