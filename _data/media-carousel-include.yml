@@ -1,6 +1,6 @@
 blogs:
   - title: "7 Ways To Reduce Kitchen Waste"
-    image: "assets/img/bathroom-swaps.jpg"
+    image: "assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-Food-store-resized-1.jpg"
     action:
       url: /simple-says-reduce-kitchen-waste
       title: Read More
@@ -25,7 +25,7 @@ blogs:
       url: "/kids"
       title: "Read More"
   - title: "5 Ways to Store Food Without Plastic"
-    image: "assets/images/2019-05-20-5-ways-to-store-food-without-plastic-food-storage-resized.jpg"
+    image: "assets/images/5-waysfood-storage-resized.jpg"
     action:
       url: "/5-ways-to-store-food-without-plastic"
       title: "Read More"

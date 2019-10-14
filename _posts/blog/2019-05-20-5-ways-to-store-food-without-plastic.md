@@ -14,8 +14,6 @@ About 8 years ago I stopped using all disposables in the kitchen - Ziploc plasti
 
 
 
-
-
 *   **It's easy!** Storing food without plastic is simple and straightforward. Most of the time all you need is a jar.&nbsp;
 *   **Produce lasts longer. **Contrary to popular belief, produce needs to breath. When fruits and veggies are stored in a plastic bag, they spoil faster.
 *   **It saves money and time. **Never againdo I need to run to the store to replace items because I'm not buying them in the first place.
