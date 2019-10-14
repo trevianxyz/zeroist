@@ -54,12 +54,12 @@ icons['{{ index[0] }}'] = L.AwesomeMarkers.icon({
 });
 {% endfor %}
 
-console.log(icons);
+//console.log(icons);
 
 var marker;
 {% for marker in data.markers %}
-console.log('{{ marker.index }}')
-console.log(icons['{{ marker.index }}'].options.markerColor)
+//console.log('{{ marker.index }}')
+//console.log(icons['{{ marker.index }}'].options.markerColor)
 marker = L.marker([{{ marker.lat }}, {{ marker.lng }}], {icon: icons['{{ marker.index }}']}).addTo(_lmap);
 marker.on('click', function() {
     popup(true, `
