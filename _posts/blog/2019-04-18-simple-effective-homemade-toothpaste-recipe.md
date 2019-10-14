@@ -17,28 +17,28 @@ My dentist says my teeth look good and to keep up what I'm doing (this, plus flo
 
 
 
-#### **There are two main reasons to avoid conventional toothpaste.**
+#### There are two main reasons to avoid conventional toothpaste.
 
 
 
 
 
-**The first is that many big toothpaste brands contain a series of questionable ingredients.**  Even if you don't ingest toothpaste, toxins can be absorbed by the lining of your mouth. These ingredients can include:
+The first is that many big toothpaste brands contain a series of questionable ingredients.  Even if you don't ingest toothpaste, toxins can be absorbed by the lining of your mouth. These ingredients can include:
 
 
 
 
 
-*   **Titanium Dioxide,** potentially cancer causing, added to make toothpaste appear white, not to actually do anything for teeth.
-*   **Triclosan, **a pesticide and hormone disruptor, added for its antimicrobial properties but can actually promote drug-resistant infections.
-*   **Sodium Lauryl Sulfate (SLS),** a detergent also used in shampoos, cleaners and soaps, used to make toothpaste foam up.  It does nothing for teeth and research suggests it's an irritant on gums.
+*   Titanium Dioxide, potentially cancer causing, added to make toothpaste appear white, not to actually do anything for teeth.
+*   Triclosan, a pesticide and hormone disruptor, added for its antimicrobial properties but can actually promote drug-resistant infections.
+*   Sodium Lauryl Sulfate (SLS), a detergent also used in shampoos, cleaners and soaps, used to make toothpaste foam up.  It does nothing for teeth and research suggests it's an irritant on gums.
 
-*   **Food coloring**, linked to ADHD in children, added to make toothpaste blue or green. It does nothing for teeth.
-
-
+*   Food coloring, linked to ADHD in children, added to make toothpaste blue or green. It does nothing for teeth.
 
 
-**The second reason is that even when you buy "natural" toothpaste, many still come in a plastic tube. **In most cities, toothpaste tubes and their caps are not recyclable. Nor are they biodegradable; they take around 700 years to break down. This means every tube of toothpaste we've ever used, from our childhoods until now, is still perfectly intact, sitting somewhere in a landfill or on a beach or in the ocean.
+
+
+The second reason is that even when you buy "natural" toothpaste, many still come in a plastic tube. In most cities, toothpaste tubes and their caps are not recyclable. Nor are they biodegradable; they take around 700 years to break down. This means every tube of toothpaste we've ever used, from our childhoods until now, is still perfectly intact, sitting somewhere in a landfill or on a beach or in the ocean.
 
 
 
@@ -50,33 +50,26 @@ When I make my own toothpaste, I can avoid toothpaste tubes altogether. I use a 
 
 
 
-#### **The recipe.**
+#### The recipe.
 
 
 
 
 
-**Making your own toothpaste is easy. **
+Making your own toothpaste is easy.
 
 
-
-<!-- wp:image {"id":808} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/Toothpaste2.png" >
-
-
-
-
-Ingredients**:**
+Ingredients:
 
 
 
 
 
-*   **Coconut oil,** has antibacterial properties, initial research suggests it helps to reduce the bacteria that cause
+*   Coconut oil, has antibacterial properties, initial research suggests it helps to reduce the bacteria that cause
 cavities. &nbsp;
-*   **Baking soda,** effective&nbsp;for&nbsp;whitening teeth and removing stains, maintaining a neutral
+*   Baking soda, effective&nbsp;for&nbsp;whitening teeth and removing stains, maintaining a neutral
 pH in the mouth, mildly abrasive to help polish teeth.
-*   **Essential peppermint oil, **for flavor.
+*   Essential peppermint oil, for flavor.
 
 
 
@@ -125,16 +118,10 @@ When I started making this for my kids I followed the above recipe and added 1 t
 
 
 
-#### **Usage & Storage**
+#### Usage & Storage
 
 
 
 
 
 Store in a glass jar. Because coconut oil melts in heat, the toothpaste will be harder or softer depending on the climate. It doesn't foam like conventional toothpaste but the usage remains the same -just scrape a pea sized amount on your toothbrush and brush away.
-
-
-
-
-
-
