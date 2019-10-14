@@ -21,6 +21,7 @@ permalink: /map
 
 
   <div class="d-flex flex-column">
+  <h5 class="text-center">Featured Shops</h5>
     <div class="card-group flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
       <div class="card m-1 p-1 w-25" style="background-color: #fff;">
