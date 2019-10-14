@@ -130,7 +130,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3524094
     lng: 4.8898065
-    img: assets/img/map-ams/studiojux.jpg
+    img: /assets/img/map-ams/studiojux.jpg
     name: "studio JUX"
     type: "Lifestyle"
     index: 'lifestyle'
@@ -138,7 +138,7 @@ markers:
     url: "/jux-co"
   - lat:
     lng:
-    img: assets/img/map-ams/oodlespinches.jpg
+    img: /assets/img/map-ams/oodlespinches.jpg
     name: "Oodles and Pinches"
     type: "Online"
     index: "Online"
@@ -146,7 +146,7 @@ markers:
     url: "/oodles-pinches"
   - lat: 52.3539798
     lng: 4.8652377
-    img: assets/img/map-ams/demeesterslijpers.jpg
+    img: /assets/img/map-ams/demeesterslijpers.jpg
     name: "De Meesterslijpers"
     type: "Kitchen & Gear"
     index: "kitchenGear"
@@ -155,7 +155,7 @@ markers:
     public-url: "https://www.meesterslijpers.nl/"
   - lat: 52.3686034
     lng: 4.9242214
-    img: assets/img/map-ams/instock.jpg
+    img: /assets/img/map-ams/instock.jpg
     name: "Instock"
     type: "Food"
     index: "eat"
@@ -164,7 +164,7 @@ markers:
     public-url: "https://www.instock.nl/en/"
   - lat: 52.3459483
     lng: 4.8885161
-    img: assets/img/map-ams/mooi.jpeg
+    img: /assets/img/map-ams/mooi.jpeg
     name: "Mooi Tweedehands"
     type: "Food"
     index: "eat"
@@ -173,7 +173,7 @@ markers:
     public-url: "https://mooi2hk.nl/"
   - lat: 52.37899
     lng: 4.88555
-    img: assets/img/map-ams/deliciousfoods.jpg
+    img: /assets/img/map-ams/deliciousfoods.jpg
     name: "Delicious Food"
     type: "Food"
     index: "eat"
@@ -182,7 +182,7 @@ markers:
     public-url: "https://www.deliciousfood.nl/"
   - lat: 52.3459483
     lng: 4.8885161
-    img: assets/img/map-ams/plasticfreeamsterdam.jpg
+    img: /assets/img/map-ams/plasticfreeamsterdam.jpg
     name: "Plastic Free Amsterdam"
     type: "Online"
     index: "Online"
