@@ -289,10 +289,16 @@ img.stepsroll-image {
 
 .card-title {
   font-family: "Source Sans Pro", sans-serif;
-  align-items: center;
-  z-index: 9999;
   position: absolute;
   top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+}
+
+.card-title-map {
+  position: absolute;
+  top: 25%;
   left: 50%;
   transform: translate(-50%, -50%);
   color: #fff;
@@ -584,9 +590,9 @@ height: 60% !important;
 
 .card-title {
   position: absolute;
- top: 50%;
- left: 50%;
- transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 
