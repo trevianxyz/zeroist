@@ -136,12 +136,12 @@ markers:
     index: 'lifestyle'
     desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
     url: "/jux-co"
-  - lat:
-    lng:
+  - lat: 52.398033
+    lng: 4.886469
     img: /assets/img/map-ams/oodlespinches.jpg
     name: "Oodles and Pinches"
     type: "Online"
-    index: "Online"
+    index: "online"
     desc: "Getting started on de-wasting your bathroom?  Then head straight to OodlesandPinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
     url: "/oodles-pinches"
   - lat: 52.3539798
@@ -180,12 +180,12 @@ markers:
     desc: "This is a great spot to stock up on organic bulk items and grocery staples, as well as pick up freshly baked goods, coffee and homemade prepared dishes.  They have a fantastic selection of bulk items, from pastas and grains to olive oil and dried fruits… but don’t forget to bring your own re-usable bags as they only offer plastic ones (though you can buy re-usable bags in case you forget).  In business for 16 years, the shop still has quite a bit of products in plastic and other un-sustainable materials, but if you plan ahead and bring your own containers, you can walk away with a big chunk of your weekly shopping and not an ounce of waste to leave behind."
     url: "/deliciousfood"
     public-url: "https://www.deliciousfood.nl/"
-  - lat: 52.3459483
-    lng: 4.8885161
+  - lat: 52.404595
+    lng: 4.878546
     img: /assets/img/map-ams/plasticfreeamsterdam.jpg
     name: "Plastic Free Amsterdam"
     type: "Online"
-    index: "Online"
+    index: "online"
     desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
     url: "/plastic-free-amsterdam"
     public-url: "https://www.plasticfreeamsterdam.com"
