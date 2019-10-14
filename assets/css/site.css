@@ -270,6 +270,10 @@ img.card-img-top:hover {
   transition: .5s ease;
 }
 
+.card-img-top {
+height: 488px;
+}
+
 img.post-page-img {
   min-width: 385px;
   min-height: 288px
@@ -287,6 +291,11 @@ img.stepsroll-image {
   font-family: "Source Sans Pro", sans-serif;
   align-items: center;
   z-index: 9999;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
 }
 
 .card {
@@ -567,14 +576,19 @@ flex-direction: column;
     display: block;
   }
 
+
 .card-img-top {
 height: 60% !important;
 }
 
+
 .card-title {
-  align-items: flex-start;
-  z-index: 9999;
+  position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
 }
+
 
 div.steps-img-div {
   width: 100%;
