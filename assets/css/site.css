@@ -425,7 +425,8 @@ flex-direction: row;
 }
 
 img.blogpost-image {
-  border-radius: 4px;
+width: auto;
+height: 400px;
 }
 
 img.blogroll-img {

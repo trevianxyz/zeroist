@@ -91,46 +91,20 @@ One more great thing about this all purpose spray is that it's completely safe t
 <!-- wp:list {"ordered":true} -->
 
 1.  Put citrus skins in a jar, add white vinegar until it covers the peels. Let soak in a dark place for 1-2 weeks.
-2.  Fill an empty spray bottle up ¾ with vinegar mixture, straining out the peels.
-3.
-4.  Dilute with a little water
-5.  Shake and spray!
-6.
-
-
-<!-- wp:gallery {"ids":[872,870,874,871],"columns":4} -->
-
-*   <figure>![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_288-4.jpg)<figcaption>In a jar, soak white vinegar & citrus peels for 1-2 weeks</figcaption></figure>
-*   <figure>![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg)<figcaption>Fill an empty spray bottle up ¾ with vinegar mixture (no peels)</figcaption></figure>
-*   <figure>![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-S3-add-water-JPG-1-1160x1740.jpg)<figcaption>Dilute with a little water</figcaption></figure>
-*   <figure>![](/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_286-2.jpg)<figcaption>Shake and spray!</figcaption></figure>
-<!-- /wp:gallery -->
-
-
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_288-4.jpg" ><br><br>
+2.  Fill an empty spray bottle up ¾ with vinegar mixture, straining out the peels.<br>
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" ><br><br>
+4.  Dilute with a little water<br>
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-add-water.jpg" ><br><br>
+5.  Shake and spray!<br>
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_286-2.jpg" ><br>
 
 If you want to add scented oils, lavender, basil, tea tree and eucalyptus are my favorites. Add more or less depending on how strong you would like it to smell.
 
-
-
-
-
 _Note:_If you don't have access to a bulk store, buy the largest bottle of white vinegar available at the supermarket and recycle the bottle. For the spray bottle, refilling an old empty cleaner spray bottle works fine.
-
-
-
 
 
 This spray is great for any surface except marble and raw wood, which
 the acid in vinegar can damage over time.
 
-
-
-
-
 Enjoy the good smells and clean kitchen!
-
-
-
-<!-- wp:image {"id":817} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-image-7.png" >
-
