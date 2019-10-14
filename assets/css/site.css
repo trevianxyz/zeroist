@@ -275,10 +275,8 @@ height: 488px;
 }
 
 img.post-page-img {
-  min-width: 385px;
-  min-height: 288px
-  max-width: 100%;
-  object-fit: cover;
+  height: 588px;
+  width: 100%;
 }
 
 img.stepsroll-image {
