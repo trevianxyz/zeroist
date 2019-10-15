@@ -54,7 +54,7 @@ permalink: /map
   {% assign places = store_data | where: 'name', title %}
   {% assign place = places | first %}
 
-  <div class="col-3">
+  <div class="col-12 col-md-3">
     <div class="collapse multi-collapse" id="multiCollapseExample1">
       <div class="card card-body">
         <h5 class="card-title-map">{{ place.name }}</h5>
