@@ -15,12 +15,12 @@ I have three small kids, so I'm the first to admit that kids make waste reductio
 But, there are some zero waste swaps for kids that are really simple to do. Like switching from markers (unrecyclable, plus you leave the cap off and their toast) to colored pencils (no plastic, no caps to lose!) Many zero waste swaps for kids also encourage healthy eating and non-toxic alternatives, too. Win for our kids, win for their planet.
 
 
-<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" >
+<img class="post-page-img zoom mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V35.jpg" >
 
 
-<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" >
+<img class="post-page-img zoom mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V36.jpg" >
 
- 
-<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
+
+<img class="post-page-img zoom mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
 
 _What are some of your favorite swaps for kids?_

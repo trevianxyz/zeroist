@@ -275,11 +275,10 @@ height: 488px;
 }
 
 img.post-page-img {
-  width: 50%;
+  width: 80%;
   margin-left: auto;
   margin-right: auto;
   display: block;
-  z-index: 9999 !important
 }
 
 img.stepsroll-image {
@@ -546,7 +545,6 @@ div.store-collapse-button {
     margin-left: auto;
     margin-right: auto;
     align-items: center;
-    z-index: 1111;
 }
 
 .form-row {
@@ -575,12 +573,11 @@ div.store-collapse-button {
 .zoom {
   transition: transform .8s; /* Animation */
   transition-delay: .2s;
-  z-index: 9999;
 }
 
 .zoom:hover {
-  transform: scale(2.0); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
-  z-index: 9999;
+  transform: scale(1.5); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+  z-index: 999;
 }
 
 
