@@ -14,7 +14,7 @@ I love eating lunch out, whether it’s at my favorite take out sushi spot or so
 
 I just keep a “zero waste tote” by the door and grab it on my way out. Just like my wallet or phone, grabbing my toteis now second nature.  Depending on where I’m headed, I may switch up what’s included in the bag.
 
-**What you’ll need:**
+What you’ll need:
 
 1. Reusable water bottle– never be thirsty again
 2. Reusable utensil set with cloth napkin– avoid unnecessary disposables, and the napkin is also useful for drying hands

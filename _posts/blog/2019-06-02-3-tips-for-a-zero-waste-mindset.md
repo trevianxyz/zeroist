@@ -14,9 +14,9 @@ headline: |
 
 Here are the guidelines I use to incorporating zero waste thinking into the way I shop. As a result I buy less which means I save time and spend less money, and I have higher-quality items which I really enjoy owning.
 
-1.  **_Buy less._**
+1.  _Buy less._
  If there's one thing we learned from Marie Kondo is that we all have too much stuff. There is an environmental and human impact to everything we purchase, and consuming less stuff is one of the easiest things any of us can do to preserve our beautiful planet. Second-hand and consignment stores are also great ways to buy "new" without making a big impact.2.
-3.  **_Eliminate what you don't need from your routine._**
+3.  _Eliminate what you don't need from your routine._
 
 
 
@@ -27,7 +27,7 @@ Before looking to any "zero waste replacements" to items you have, have a think 
 
 
 
-**_3. Always choose a plastic-free alternative._**
+_3. Always choose a plastic-free alternative._
 
 
 
@@ -49,7 +49,7 @@ My mother-in-law has stainless steel cups that were hers as a kid and now my kid
 
 
 
-**_4. Buy to last._**
+_4. Buy to last._
 
 
 

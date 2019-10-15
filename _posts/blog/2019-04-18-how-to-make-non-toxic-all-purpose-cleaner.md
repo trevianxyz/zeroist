@@ -46,7 +46,7 @@ better than the DIY version. Bottom line: not a great value.
 
 
 
-#### **Why this cleaner works.**
+#### Why this cleaner works.
 
 
 
@@ -64,13 +64,13 @@ One more great thing about this all purpose spray is that it's completely safe t
 
 
 
-#### **The recipe.**
+#### The recipe.
 
 
 
 
 
-**Ingredients:**
+Ingredients:
 
 
 
@@ -84,7 +84,7 @@ One more great thing about this all purpose spray is that it's completely safe t
 
 
 
-**Instructions:**
+Instructions:
 
 
 

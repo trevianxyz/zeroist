@@ -21,17 +21,17 @@ I just keep a "zero waste tote" by the door and grab it on my way out.&nbsp;Just
 
 
 
-#### **What you'll need.**
+#### What you'll need.
 
 
 
 <!-- wp:list {"ordered":true} -->
 
-1.  **Reusable water bottle**- never be thirsty again
-2.  **Reusable utensil set with cloth napkin**- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;
-3.  **A container**- for eating from when the only other option is plastic, or for taking home leftovers.&nbsp;Stainless steel containers,&nbsp;plastic Tupperware&nbsp;or even a mason jar work.&nbsp;
-4.  **Shopping tote bag**- so you can avoid taking the plastic shopping bag&nbsp;
-5.  **Reusable&nbsp;****coffee cup**- if you're a coffee on-the-go type of person
+1.  Reusable water bottle- never be thirsty again
+2.  Reusable utensil set with cloth napkin- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;
+3.  A container- for eating from when the only other option is plastic, or for taking home leftovers.&nbsp;Stainless steel containers,&nbsp;plastic Tupperware&nbsp;or even a mason jar work.&nbsp;
+4.  Shopping tote bag- so you can avoid taking the plastic shopping bag&nbsp;
+5.  Reusable&nbsp;coffee cup- if you're a coffee on-the-go type of person
 
 
 

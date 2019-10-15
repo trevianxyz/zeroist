@@ -20,7 +20,7 @@ If you've followed&nbsp;this 5 step method so far, you've radically reduced your
 
 
 
-If you weren't able to do everything but still made some changes towards zero waste, well done, too! Zero waste isn't about being perfect**. **It's about doing lots of little things as consistently as you can. Every change to reduce waste is a positive one.
+If you weren't able to do everything but still made some changes towards zero waste, well done, too! Zero waste isn't about being perfect. It's about doing lots of little things as consistently as you can. Every change to reduce waste is a positive one.
 
 
 
@@ -38,7 +38,7 @@ Beyond the basics, here are my rules for incorporating zero waste thinking into 
 
 
 
-**_1. Eliminate what you don't need_**
+_1. Eliminate what you don't need_
 
 
 
@@ -50,7 +50,7 @@ Before looking to any "zero waste replacements" to items you have, have a think 
 
 
 
-**_2. Always choose a plastic-free alternative._**
+_2. Always choose a plastic-free alternative._
 
 
 
@@ -68,7 +68,7 @@ It just takes getting into the habit of thinking twice before making that next p
 
 
 
-**_3. Buy to last.&nbsp;_**
+_3. Buy to last.&nbsp;_
 
 
 

@@ -16,7 +16,7 @@ Zero waste is a series of small and simple changes that when done consistently, 
 
 
 
-Through 'zero-wasting' my own life, and helping others do the same, I've developed a simple method to systematically and radically reduce the waste at home and on the go in just a few months. My method is about making simple changes - starting with easy swaps and moving towards changes that require a little more time and thought - to **radically reduce everyday waste, particularly single-use, disposable plastics**.
+Through 'zero-wasting' my own life, and helping others do the same, I've developed a simple method to systematically and radically reduce the waste at home and on the go in just a few months. My method is about making simple changes - starting with easy swaps and moving towards changes that require a little more time and thought - to radically reduce everyday waste, particularly single-use, disposable plastics.
 
 
 

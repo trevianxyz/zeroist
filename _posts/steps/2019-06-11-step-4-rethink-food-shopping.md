@@ -12,7 +12,7 @@ headline: |
 ---
 
 
-It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;**highest effort**but also the&nbsp;highest reward**activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
+It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;highest effortbut also the&nbsp;highest rewardactivity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
 
 
 
@@ -30,7 +30,7 @@ Here's how to get started with zero waste food shopping.
 
 
 
-**_1. Stock up on jars and tins._**
+_1. Stock up on jars and tins._
 
 
 
@@ -48,7 +48,7 @@ Glass canisters with an attached lid are my preference for storing most items. A
 
 
 
-**_2. Move packaged food into their new homes_**
+_2. Move packaged food into their new homes_
 
 
 
@@ -66,7 +66,7 @@ You will also see immediately how calming and clean a zero waste kitchen is, and
 
 
 
-**_3. Gather cloth bags_**_._
+_3. Gather cloth bags__._
 
 
 
@@ -90,7 +90,7 @@ Now that you've got your gear all ready to go!
 
 
 
-**_4. Make a meal plan (and a shopping list)&nbsp;_**
+_4. Make a meal plan (and a shopping list)&nbsp;_
 
 
 
@@ -126,7 +126,7 @@ Sometimes on the nights before I go shopping we have an "eat out the fridge nigh
 
 
 
-**_5. Find places to buy package-free food near you._**
+_5. Find places to buy package-free food near you._
 
 
 
@@ -144,7 +144,7 @@ If shopping at your regular supermarket, check out my tips to zero waste shoppin
 
 
 
-**_6. Lastly, make peace with the things you can't let go._**
+_6. Lastly, make peace with the things you can't let go._
 
 
 

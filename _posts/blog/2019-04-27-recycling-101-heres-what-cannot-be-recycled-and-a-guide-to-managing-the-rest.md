@@ -16,7 +16,7 @@ We all know that we&nbsp;_should_ recycle, but it seems like very few of us were
 
 
 
-**And it is important to do it properly. Because recycling poorly is kind of like ruining the party for everyone else. **
+And it is important to do it properly. Because recycling poorly is kind of like ruining the party for everyone else. 
 
 
 
@@ -34,7 +34,7 @@ In the U.S., the average recycling contamination rate is 25%, meaning 1 in 4 ite
 
 
 
-#### **How clean does recycling need to be?**
+#### How clean does recycling need to be?
 
 
 
@@ -61,7 +61,7 @@ Waste reduction should always be the primary goal as recycling itself can be ene
 
 
 
-**Still, not all recycling is created equally. **
+Still, not all recycling is created equally. 
 
 
 
@@ -73,7 +73,7 @@ This is especially true for plastic, whose recycling rates are a joke (<10% of p
 
 
 
-#### **Items you can****&nbsp;****recycle****.**
+#### Items you can&nbsp;recycle.
 
 
 
@@ -85,7 +85,7 @@ In most places, the following items can be recycled.
 
 
 
-*   &nbsp;**Paper **
+*   &nbsp;Paper 
 
         *   _Helpful tip: Remove plastic labels and tape if possible to make sure the load is "clean"_
     *   White or light-colored writing paper
@@ -94,16 +94,16 @@ In most places, the following items can be recycled.
     *   Newspapers
     *   Glossy magazines
     *   Wrapping paper that does not contain foil or glittero Envelopes with plastic film (try to remove and discard plastic film if possible)
-*   **Metal**
+*   Metal
 
         *   Aluminium soda cans
     *   Aluminium foil (collect it, make sure it's clean and scrunch it all together to make it easier for recycling facility to sort and not miss any)
     *   Steel and tin cans (e.g. soup, vegetable, tuna and coffee cans)
     *   Metal lids and bottle tops
-*   **Glass&nbsp;**
+*   Glass&nbsp;
 
         *   White, brown and green glass (remove and discard plastic pour spouts, recycle metal screw caps). Some countries will require you sort between white and colored.
-*   **Plastic**:
+*   Plastic:
 
         *   _Not to preach, but I hate to even include plastic as recyclable, because the rates of what is actually made into new materials versus put in landfill are so dismal. For example, less than 1% of Ziploc bags are actually recycled, and less than 30% of even milk jugs are recycled. Still these are the items most commonly collected. _
     *   Soft drink and water bottles (No. 1 PETE)
@@ -116,7 +116,7 @@ In most places, the following items can be recycled.
     *   Butter and yogurt containers (No. 5 PP)
     *   Cereal bags (No. 5 PP)
     *   Take out containers that are thoroughly washed with no grease residue
-*   **Mixed material**
+*   Mixed material
 
         *   Milk or juice cartons (if marked for recycling)
 
@@ -145,7 +145,7 @@ Read about how to recycle in Amsterdam&nbsp;here.
 
 
 
-#### **Items you can't recycle.**
+#### Items you can't recycle.
 
 
 
@@ -157,7 +157,7 @@ Here's a list of items that typically cannot be recycled. But before you throw t
 
 
 
-*   **Non-recyclable  paper products &nbsp;**
+*   Non-recyclable  paper products &nbsp;
 
         *   Brightly colored paper
     *   Shredded paper (compost it!)
@@ -167,7 +167,7 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Dirty napkins (compost it!)
     *   Dirty paper towels (compost it!)
     *   Dirty tissues (compost it!)
-*   **Non-recyclable plastic products **
+*   Non-recyclable plastic products 
 
         *   Plastic straws
     *   Toothbrushes
@@ -182,13 +182,13 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Dry cleaner bags
     *   Clamshell food containers
     *   Any plastic without a recycling number on it
-*   **Non-recyclable glass and ceramic products **
+*   Non-recyclable glass and ceramic products 
 
         *   Plates and crockery
     *   Pyrex baking dishes
     *   Window glass
     *   Eyeglass glass
-*   **Other non-recyclable items **
+*   Other non-recyclable items 
 
         *   Styrofoam of any kind
     *   Chip bags

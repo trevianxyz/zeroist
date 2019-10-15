@@ -30,13 +30,13 @@ When I don't have my&nbsp;essentialswith me, I tend to skip the impromptu&nbsp;f
 
 
 
-**What you'll need:**
+What you'll need:
 
-*   **Reusable water bottle**- never be thirsty again
-*   **Reusable utensil set with cloth napkin**- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;
-*   **A container**- for eating from when the only other option is plastic, or for taking home leftovers. I use a stainless steel container, but a mason jar or plastic Tupperware work too if that's what you already own
-*   **Shopping tote bag**- so you can avoid taking the plastic shopping bag at all costs!&nbsp;
-*   **Reusable coffee cup**- if you're a coffee on-the-go type of person
+*   Reusable water bottle- never be thirsty again
+*   Reusable utensil set with cloth napkin- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;
+*   A container- for eating from when the only other option is plastic, or for taking home leftovers. I use a stainless steel container, but a mason jar or plastic Tupperware work too if that's what you already own
+*   Shopping tote bag- so you can avoid taking the plastic shopping bag at all costs!&nbsp;
+*   Reusable coffee cup- if you're a coffee on-the-go type of person
 
 
 {% include next-steps-slick-slider.html %}
