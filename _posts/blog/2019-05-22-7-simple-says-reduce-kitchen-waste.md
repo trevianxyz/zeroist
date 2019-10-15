@@ -24,10 +24,7 @@ All of these simple kitchen swaps can go into the compost when you're finished, 
 
 Here's my list of zero waste kitchen swaps:
 
-
-
-<!-- wp:image {"id":1383,"align":"center"} -->
-<img class="post-page-img mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" >
+<img class="post-page-img zoom" src="{{ site.baseurl }}/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" >
 
 
 
