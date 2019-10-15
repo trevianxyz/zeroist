@@ -24,7 +24,7 @@ permalink: /map
   <h5 class="text-center">Featured Shops</h5>
     <div class="card-group flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
-      <div class="card m-1 p-1 w-25" style="background-color: #fff;">
+      <div class="card m-1 p-1" style="background-color: #fff;">
         <img class="card-img-top img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body">
           <h5 class="card-title-map">{{ store.name }}</h5>
