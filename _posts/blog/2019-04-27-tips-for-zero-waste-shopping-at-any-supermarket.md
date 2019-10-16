@@ -66,14 +66,6 @@ And of course, don't forget your reusable shopping bag. In Amsterdam we have to 
 
 Some things are simple to make yourself, so give it a try. Of course, we won't all have the time or desire to make everything from scratch but doing it for even a few things but can really help reduce waste. I also make my own [toothpaste](http://thezeroist.com/bath-beauty/simple-effective-homemade-toothpaste-recipe/)&nbsp;and&nbsp;[multipurpose&nbsp;cleaner](http://thezeroist.com/cleaning/how-to-make-non-toxic-all-purpose-cleaner/), waste free. &nbsp;When I make things like cookies from scratch (because they are harder to find without plastic packaging) to cut the work I make a big batch and save extra in the freezer for next time.
 
-
-
-
-
 If you're getting started, challenge yourself to make a few zero or low waste meals per week using the above tips. You'll see how easy a few plastic-free meals can be!
-
-
-
-
 
 _How do you shop plastic-free at a regular supermarket? Share your tips in the comments. I'm always looking for ways to make this easier!_
