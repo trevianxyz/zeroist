@@ -1,7 +1,7 @@
   <div class="slicky-slider">
   {% for step in site.data.zerosteps.steps %}
     <div class="col">
-      <a href="{{ site.baseurl }}{{ step.action.url }}"> <img src="{{ site.baseurl }}/{{ step.image }}" class="rounded">
+      <a href="{{ site.baseurl }}{{ step.action.url }}"> <img src="{{ site.baseurl }}/{{ step.image }}" class="img-thumbnail rounded">
       <h3 class="text-center">Step {{ step.order }}: {{ step.title }}</h3>
        </a>
     </div>

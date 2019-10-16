@@ -16,9 +16,9 @@ layout: default
 
 <div class="mx-auto">
   {% if page.show-image-first %}
-  <img src="{{ site.baseurl }}{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
+  <img src="{{ page.show-image-first }}" class="post-page-img mx-auto mb-4" />
     {% else %}
-  <img src="{{ site.baseurl }}{{ page.image }}" class="post-page-img mb-4" />
+  <img src="{{ page.image }}" class="post-page-img mx-auto mb-4" />
   {% endif %}
 </div>
 
