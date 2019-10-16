@@ -3,7 +3,6 @@ layout: "step-post-page"
 title: "Beyond the Method: Principles for Future Purchases"
 date: "2019-06-11"
 tags:
-  - "travel-lifestyle"
   - "step6"
   - "steps"
   - "The Zeroist Method"
