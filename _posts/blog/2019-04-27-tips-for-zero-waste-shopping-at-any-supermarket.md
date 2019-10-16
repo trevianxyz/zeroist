@@ -4,7 +4,7 @@ title: "7 Tips for Plastic-Free Shopping at any Supermarket"
 date: "2019-04-27"
 tags:
   - "Kitchen & Food"
-image: /assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg
+image: /assets/img/supermarketTips.png
 headline: |
   Don't let proximity to a bulk store or farmers market discourage you from plastic-free shopping. Embrace it if you start to be known as the "container lady," like me.
 ---
@@ -57,7 +57,7 @@ If your supermarket has a fresh bakery section, toss rolls or pastries straight 
 6) Bring your own&nbsp;shopping&nbsp;bag&nbsp;
 
 <!-- wp:image {"id":841} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}assets/img/supermarketTips.png" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/supermarketTips2.png" >
 
 
 And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping.
