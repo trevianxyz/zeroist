@@ -4,7 +4,7 @@ title: "Easy Swaps to Reduce Waste When You’re On The Go"
 date: "2019-05-22"
 tags:
   - "travel-lifestyle"
-image: /assets/img/tips-swaps/OntheGo2.jpg
+image: /assets/img/tips-swaps/onthego.png
 headline: |
   Bye-bye plastic forks and plastic-lidded coffee. Get prepared with a few essentials and avoid plastic when you’re on the go.
 permalink: /easy-steps-on-the-go
