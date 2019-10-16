@@ -30,7 +30,7 @@ blogs:
       url: "/5-ways-to-store-food-without-plastic"
       title: "Read More"
   - title: "Easy Swaps When You’re On The Go"
-    image: "assets/img/steps/step1.jpg"
+    image: "assets/img/tips-swaps/onthego.png"
     action:
       url: "/easy-steps-on-the-go"
       title: "Read More"
