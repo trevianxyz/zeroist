@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Easy Swaps to Reduce Waste When You’re On The Go"
-date: "2019-05-22"
+date: "2019-05-20"
 tags:
   - "travel-lifestyle"
 image: /assets/img/tips-swaps/onthego.png
