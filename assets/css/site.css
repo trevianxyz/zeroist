@@ -281,6 +281,14 @@ img.post-page-img {
   display: block;
 }
 
+
+img.post-page-img:hover {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  z-index: 6;
+}
+
 img.stepsroll-image {
   max-width: 385px;
   height: 288px;
