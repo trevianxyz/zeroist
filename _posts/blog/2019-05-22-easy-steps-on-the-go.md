@@ -3,7 +3,7 @@ layout: "post"
 title: "Easy Swaps to Reduce Waste When You’re On The Go"
 date: "2019-05-22"
 tags:
-  - "On the go"
+  - "travel-lifestyle"
 image: /assets/img/tips-swaps/OntheGo2.jpg
 headline: |
   Bye-bye plastic forks and plastic-lidded coffee. Get prepared with a few essentials and avoid plastic when you’re on the go.
@@ -22,4 +22,4 @@ What you’ll need:
 4. Shopping tote bag– so you can avoid taking the plastic shopping bag
 5. Reusable coffee cup– if you’re a coffee on-the-go type of person
 
-<img class="img-responsive mx-auto" src="{{ site.baseurl }}/assets/img/tips-swaps/OntheGo2.jpg" >
+<img class="post-page-img zoom mx-auto mb-4" src="{{ site.baseurl }}/assets/img/tips-swaps/OntheGo2.jpg" >
