@@ -57,7 +57,7 @@ If your supermarket has a fresh bakery section, toss rolls or pastries straight 
 6) Bring your own&nbsp;shopping&nbsp;bag&nbsp;
 
 <!-- wp:image {"id":841} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-27-tips-for-zero-waste-shopping-at-any-supermarket-7-tips-for-shopping-photo.jpg" >
+<img class="blogpost-image rounded" src="{{ site.baseurl }}assets/img/supermarketTips.png" >
 
 
 And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping.
