@@ -4,28 +4,12 @@ layout: page
 permalink: /map
 ---
 
-<!--
-{% assign data = site.data.locations.markers | uniq %}
-<div class="slicky-slider">
-  {% for store in data %}
-  <div class="col">
-    <a href="{{ site.baseurl }}{{ store.url }}"> <img src="{{ site.baseurl }}{{ store.img }}" class="rounded">
-    <h5 class="card-title">{{ store.name }}</h5>
-    </a>
-    <p class="card-text">{{ store.type }}</p>
-    <p class="card-text">{{ store.desc | truncate: 100 }}</p>
-    <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark" style="color: #fff;">Read More</a>
-  </div>
-  {% endfor %}
-</div> -->
-
-
   <div class="d-flex flex-column">
   <h5 class="text-center">Featured Shops</h5>
     <div class="card-group flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
       <div class="card m-1 p-1" style="background-color: #fff;">
-        <img class="card-img-top img-thumbnail" src="{{ site.baseurl | append: '{{ store.img }}'" alt="Card image cap" />
+        <img class="card-img-top img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body">
           <h5 class="card-title-map">{{ store.name }}</h5>
           <p class="card-text">{{ store.type }}</p>
@@ -66,8 +50,8 @@ permalink: /map
     </div>
   </div>
 {% endfor %}
-
 </div>
+
   <div class="map-section">
     <div class="d-flex flex-column">
   {% include embeds/leafletmap.html data=site.data.locations %}
