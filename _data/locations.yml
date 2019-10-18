@@ -26,7 +26,7 @@ index:
 markers:
   - lat: 52.3496307
     lng: 4.7470402
-    img: '/assets/img/stores/ekoplaza-copy.jpg'
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
     name: "Ekoplaza"
     type: "Food"
     index: 'food'
@@ -35,7 +35,7 @@ markers:
     featured: true
   - lat: 52.3562017
     lng: 4.8977465
-    img: '/assets/img/stores/diy-soap.jpg'
+    img: '/assets/img/map-ams/diy-soap.jpg'
     name: "DIYS Soap"
     type: "Bath & Cleaning"
     index: 'bathCleaning'
@@ -43,7 +43,7 @@ markers:
     url: "/diysoap"
   - lat: 52.3837964
     lng: 4.8644848
-    img: '/assets/img/stores/ecologish.jpg'
+    img: '/assets/img/map-ams/ecologish.jpg'
     name: "Eco-Logisch"
     type: "Bath & Cleaning"
     index: 'bathCleaning'
@@ -52,7 +52,7 @@ markers:
     public-url: "https://www.eco-logisch.nl/"
   - lat: 52.3785465
     lng: 4.8927628
-    img: '/assets/img/stores/dillekamille.jpg'
+    img: '/assets/img/map-ams/dillekamille.jpg'
     name: "Dille & Kamille"
     type: "Kitchen & Gear"
     index: 'kitchenGear'
@@ -60,7 +60,7 @@ markers:
     url: "/dille-kamille"
   - lat: 52.3793193
     lng: 4.8844743
-    img: '/assets/img/stores/noordemarkt.jpg'
+    img: '/assets/img/map-ams/noordemarkt.jpg'
     name: "Noordermarkt"
     type: "Food"
     index: 'food'
@@ -68,7 +68,7 @@ markers:
     url: "/noordermarkt"
   - lat: 52.3552735
     lng: 4.8733222
-    img: '/assets/img/stores/zuidermarkt.jpg'
+    img: '/assets/img/map-ams/zuidermarkt.jpg'
     name: "ZuiderMRKT"
     type: "Food"
     index: 'food'
@@ -76,7 +76,7 @@ markers:
     url: /zuidermrkt
   - lat: 52.365311
     lng: 4.8756699
-    img: '/assets/img/stores/littleplant.jpg'
+    img: '/assets/img/map-ams/littleplant.jpg'
     name: "Little Plant Pantry"
     type: "Food"
     index: 'food'
@@ -85,7 +85,7 @@ markers:
     public-url: "http://littleplantpantry.com/"
   - lat: 52.3678471
     lng: 4.9238546
-    img: '/assets/img/stores/odin.jpg'
+    img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
     index: 'food'
@@ -94,7 +94,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3786044
     lng: 4.8481741
-    img: '/assets/img/stores/odin.jpg'
+    img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
     index: 'food'
@@ -103,7 +103,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3741092
     lng: 4.8722228
-    img: '/assets/img/stores/odin.jpg'
+    img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
     index: 'food'
@@ -112,7 +112,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3740478
     lng: 4.9354459
-    img: '/assets/img/stores/odin.jpg'
+    img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
     index: 'food'
@@ -121,7 +121,7 @@ markers:
     public-url: "https://www.odin.nl/"
   - lat: 52.3522345
     lng: 4.8860284
-    img: '/assets/img/stores/odin.jpg'
+    img: '/assets/img/map-ams/odin.jpg'
     name: "Odin Coöperatieve Supermarkt"
     type: "Food"
     index: 'food'
