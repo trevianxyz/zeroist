@@ -4,7 +4,20 @@ layout: page
 permalink: /map
 ---
 
+<style>
 
+.map-card {
+  background-color: #f1f2f6;
+}
+
+.map-card:hover {
+  transform: scale(1.2);
+ /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+ transition-duration: .5s;
+transition-timing-function: ease-out;
+}
+
+</style>
   <div class="d-flex flex-column">
 
 <p class="text-center">Here are some of my favorite zero waste and package-free stores in Amsterdam. Have a suggestion? Send me a message or a DM at @thezeroist on Instagram</p>
@@ -42,13 +55,12 @@ permalink: /map
 
   <div class="col-12 col-md-3">
     <div class="collapse multi-collapse" id="multiCollapseExample1">
-      <div class="card card-body">
+        <a href="{{ site.baseurl }}{{ place.url }}" style="color: #000;"><div class="card card-body map-card">
         <h5 class="card-title-map">{{ place.name }}</h5>
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ place.img }}" alt="Card image cap" />
-        <strong><p class="card-text">{{ place.type }}</p></strong>
+        <strong><p class="card-text type">{{ place.type }}</p></strong>
         <p class="card-text">{{ place.desc | truncate: 80 }}.</p>
-        <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark" style="color: #fff;" target="_blank;">Read More</a>
-      </div>
+      </div></a>
     </div>
   </div>
 {% endfor %}

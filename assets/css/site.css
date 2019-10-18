@@ -76,6 +76,12 @@ hr {
   padding-right: 5px;
 }
 
+.map-card {
+  background-color: gray; 
+}
+p.type {
+  text-transform: capitalize;
+}
 /*.card-body {
   top: 200px;
   z-index: 999;
