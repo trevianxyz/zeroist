@@ -14,7 +14,7 @@ permalink: /map
         <img class="card-img-top img-thumbnail" src="{{ site.baseurl }}{{ store.img }}" alt="Card image cap" />
         <div class="card-body">
           <h5 class="card-title-map">{{ store.name }}</h5>
-          <p class="card-text">{{ store.type }}</p>
+          <p class="card-text"><strong>{{ store.type }}</strong></p>
           <p class="card-text">{{ store.desc | truncate: 70 }}.</p>
           <a href="{{ site.baseurl }}{{ store.url }}" class="btn btn-dark" style="color: #fff;" target="_blank;" >Read More</a>
         </div>
@@ -45,7 +45,7 @@ permalink: /map
       <div class="card card-body">
         <h5 class="card-title-map">{{ place.name }}</h5>
         <img class="img-thumbnail" src="{{ site.baseurl }}{{ place.img }}" alt="Card image cap" />
-        <p class="card-text">{{ place.type }}</p>
+        <strong><p class="card-text">{{ place.type }}</p></strong>
         <p class="card-text">{{ place.desc | truncate: 80 }}.</p>
         <a href="{{ site.baseurl }}{{ place.url }}" class="btn btn-dark" style="color: #fff;" target="_blank;">Read More</a>
       </div>
