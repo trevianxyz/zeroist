@@ -77,8 +77,9 @@ hr {
 }
 
 .map-card {
-  background-color: gray; 
+  background-color: gray;
 }
+
 p.type {
   text-transform: capitalize;
 }
