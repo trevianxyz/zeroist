@@ -58,6 +58,7 @@ markers:
     index: 'kitchenGear'
     desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
     url: "/dille-kamille"
+    featured: true
   - lat: 52.3793193
     lng: 4.8844743
     img: '/assets/img/map-ams/noordemarkt.jpg'
@@ -83,6 +84,7 @@ markers:
     desc: "A fantastic addition to the Amsterdam zero-waste scene, Little Plant Pantry is a plant-based zero-waste wholefoods store on the charming and family-friendly Bosboom Toussaintstraat. With a focus on ethical consumerism and sustainability, owners Maria and Winter offer healthy, natural plant-based products and try to minimize waste by completely avoiding plastic, selling in bulk and finding compostable alternatives to traditional packaging. Sit down for a delicious coffee (with fresh homemade almond milk) and Winter will happily tell you all about it! Find here a wide range of cupboard staples including grains and legumes, loose leaf teas, dried fruits and seeds as well as oils, vinegars, and even Canadian maple syrup. They also sell a great range of zero-waste containers like mason jars and cotton bags, and their own-label brand of beauty and hygiene products – Winter Romanov. This is the place to go to get started on your zero-waste journey… and we’re sure you’ll be a regular in no time."
     url: "/little-plant-pantry"
     public-url: "http://littleplantpantry.com/"
+    featured: true
   - lat: 52.3678471
     lng: 4.9238546
     img: '/assets/img/map-ams/odin.jpg'
@@ -162,6 +164,7 @@ markers:
     desc: "Looking for an excuse to go out to eat tonight?  Look no further than Instock, a fabulous restaurant in Central Amsterdam near the Eastern Docklands. They are on a serious mission to reduce food waste, buy collecting surplus food from grocery stores and turning them into delicious dishes. Think blemished fruits and veg, one-day-old bread, and meat and fish leftovers that would otherwise be tossed… the creative chefs at Instock work their magic every day on whatever turns up. They have also opened up a Food Rescue Centre where other horecas can buy surplus food to scale their impact. Serving up an international menu for breakfast, lunch and dinner, run don’t walk to go and rescue some food."
     url: "/instock"
     public-url: "https://www.instock.nl/en/"
+    featured: true
   - lat: 52.3459483
     lng: 4.8885161
     img: /assets/img/map-ams/mooi.jpeg

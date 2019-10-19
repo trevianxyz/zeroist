@@ -72,24 +72,20 @@ hr {
   width: 100%;
   text-align: center;
   position: relative;
-  padding-left: 5px;
-  padding-right: 5px;
 }
 
-.map-card {
-  background-color: gray;
+.card {
+border: 2px solid #000;
 }
 
-p.type {
-  text-transform: capitalize;
+.card-body {
+  padding: 5px !important;
 }
-/*.card-body {
-  top: 200px;
-  z-index: 999;
-  right: 25px;
-  left: 25px;
-  position: absolute;
-}*/
+
+p.card-text.type {
+  text-transform: uppercase;
+  font-weight: bolder;
+}
 
 .carousel-inner img {
   width: 100%;
@@ -319,10 +315,6 @@ img.stepsroll-image {
   color: #fff;
 }
 
-.card {
-  border: none !important;
-}
-
 button.btn {
   font-family: Montserrat, sans-serif;
     font-size: 0.688rem;
@@ -471,10 +463,14 @@ div.steps-img-div {
 
 /* END ZEROIST METHOD, CALLED STEPS. */
 
-/* END MAP SHOPPING GUIDE STYLING ON MAP.MD*/
+/* Start MAP cards ON MAP.MD; the actual map is leaflets.js */
 
 div.map-img-div {
   width: 25%;
+}
+
+.map-card {
+  height: 350px;
 }
 
 /* END MAP SHOPPING GUIDE STYLING ON MAP.MD*/
@@ -613,8 +609,8 @@ flex-direction: column;
   }
 
 
-.card-img-top {
-height: 60% !important;
+.img-thumbnail {
+min-height: 200px !important;
 }
 
 
