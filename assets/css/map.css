@@ -122,6 +122,6 @@
     }
 
     .popup__container {
-        overflow-y: auto;
+        overflow-y: hidden;
     }
 }
