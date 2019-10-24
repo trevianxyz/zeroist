@@ -176,7 +176,7 @@ markers:
     public-url: "https://mooi2hk.nl/"
   - lat: 52.37899
     lng: 4.88555
-    img: /assets/img/map-ams/deliciousfoods.jpg
+    img: /assets/img/map-ams/deliciousfood.jpg
     name: "Delicious Food"
     type: "Food"
     index: "eat"

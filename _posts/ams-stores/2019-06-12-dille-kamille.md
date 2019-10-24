@@ -1,7 +1,7 @@
 ---
 layout: "post"
 date: "2019-06-12"
-image: '/assets/img/map-ams/DilleKamille.JPG'
+image: '/assets/img/map-ams/dillekamille.jpg'
 title: "Dille & Kamille"
 permalink: /dille-kamille
 ---
