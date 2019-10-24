@@ -1,6 +1,6 @@
 ---
 layout: "post"
-image: '/assets/img/map-ams/oodles-pinches.jpeg'
+image: '/assets/img/map-ams/plasticfreeamsterdam.jpg'
 title: "Plastic Free Amsterdam"
 date: "2019-06-12"
 tags:
