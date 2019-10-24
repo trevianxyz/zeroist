@@ -1,6 +1,6 @@
 ---
 layout: "post"
-image: '/assets/img/map-ams/oodles-pinches.jpeg'
+image: '/assets/img/map-ams/oodlespinches.jpg'
 title: "Oodles & Pinches"
 date: "2019-06-12"
 tags:
