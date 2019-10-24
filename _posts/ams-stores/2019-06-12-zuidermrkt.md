@@ -7,7 +7,7 @@ tags:
   - "City Guides"
   - "farmersmarket"
 permalink: /zuidermrkt
-image: /assets/images/2019-06-12-zuidrmarkt-zuider.jpg
+image: /assets/img/map-ams/zuidermarkt.jpg
 ---
 
 
@@ -31,5 +31,3 @@ Zero waste tips:&nbsp; Refill your olive oil bottle at Methoni,
 bring your own bags to fill up on nuts and dried fruits at The Nuthouse, and
 return your used glass jars of soups and sauces from Elleke's Keuken or vegan
 deli items from zUURBEK.
-
-
