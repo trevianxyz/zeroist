@@ -7,7 +7,7 @@ permalink: /zeroist-method-to-tackling-waste
 
 <div class="row">
 <div class="col-sm-12 col-md-4 method-img-div">
-  <img src="{{ site.baseurl }}/assets/img/methodpic.jpeg" class="method-main" />
+  <img src="{{ site.baseurl }}/assets/img/page-imgs/new-methods-img.png" class="method-main" />
 </div>
 <div class="col-sm-12 col-md-8">
   <h3 class="para">Tackling the “Getting Started” Hump</h3>
