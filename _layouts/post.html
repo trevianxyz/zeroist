@@ -11,6 +11,12 @@ layout: default
   <div class="mx-auto blogpost-headline pl-5 pr-5 text-center text-secondary">{{ page.headline }}</div>
   {% endif %}
 
+  {% for store in site.data.locations.markers %}
+      {% if store.name == page.title %}
+  <p class="card-text type text-center"><strong>{{ store.type }}</strong></p>
+      {% endif %}
+  {% endfor %}
+
 {% include social-buttons.html %}
 <!--<div class="text-secondary mx-auto text-center" style="text-transform: uppercase;">By Erica</div>-->
 
@@ -24,7 +30,7 @@ layout: default
 
 <div class="align-items-center">
     {{ content }}
-   
+
 </div>
 
 </div>
