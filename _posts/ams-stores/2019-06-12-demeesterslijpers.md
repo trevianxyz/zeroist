@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "DeMeesterslijpers"
+title: "De Meesterslijpers"
 date: "2019-06-12"
 tags:
   - "Amsterdam"
