@@ -63,7 +63,6 @@
     height: calc(35vh + 3vw);
     background-size: cover;
     background-position: top;
-    margin-bottom: 3rem;
     background-color: #c23616;
     padding-bottom: 3rem;
 }
@@ -78,7 +77,6 @@
 
 .popup__text {
     font-size: 1.15em;
-    margin-bottom: 3rem;
 }
 
 .popup__subheading {
@@ -88,12 +86,11 @@
 
 .popup__heading {
     color: #c23616;
-    margin-bottom: 3rem;
 }
 
 .popup__button {
     display: inline-block;
-    margin-top: 2rem;
+    margin-top: 1rem;
 
     text-transform: uppercase;
     text-decoration: none;
