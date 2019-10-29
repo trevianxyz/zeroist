@@ -192,6 +192,10 @@ a.social-link:visited {
   color: white;
 }
 
+a.hyperlink {
+  color: #747d8c; 
+}
+
 /* MODAL */
 
 .map-behind {

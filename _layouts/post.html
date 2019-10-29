@@ -41,7 +41,9 @@ layout: default
   <div class="col-6">
   </div>
   <div class="col-6">
-  <a href="{{ site.baseurl }}/map"><p class="card-text type text-center"><strong>Back to Map</strong></p></a>
+  {% if page.tags contains "Amsterdam" %}
+  <a href="{{ site.baseurl }}/map" class="hyperlink"><p class="card-text type text-center"><strong>Back to Map</strong></p></a>
+  {% endif %}
   </div>
 </div>
 
