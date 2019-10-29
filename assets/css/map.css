@@ -60,7 +60,7 @@
 
 .popup__img {
     height: 35vh;
-    height: calc(35vh + 3vw);
+    height: calc(28vh + 3vw);
     background-size: cover;
     background-position: top;
     background-color: #c23616;
@@ -95,7 +95,7 @@
     text-transform: uppercase;
     text-decoration: none;
     font-size: 0.85em;
-    padding: 1rem 2rem;
+    padding: 0.5rem 0.5rem;
     background-color: #c23616;
     color: #FFF !important;
 }
