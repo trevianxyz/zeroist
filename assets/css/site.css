@@ -193,10 +193,16 @@ a.social-link:visited {
 }
 
 a.hyperlink {
-  color: #747d8c; 
+  color: #747d8c;
 }
 
 /* MODAL */
+
+div.store-address, a.store-address {
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
 
 .map-behind {
   z-index: -1 !important;
