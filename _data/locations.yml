@@ -24,48 +24,6 @@ index:
     color: '#eb4d4b'
 
 markers:
-  - lat: 52.3562017
-    lng: 4.8977465
-    img: '/assets/img/map-ams/diy-soap.jpg'
-    name: "DIY Soap"
-    type: "Bath & Cleaning"
-    index: 'bathCleaning'
-    desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
-    url: "/diysoap"
-  - lat: 52.3837964
-    lng: 4.8644848
-    img: '/assets/img/map-ams/ecologish.jpg'
-    name: "Eco-Logisch"
-    type: "Bath & Cleaning"
-    index: 'bathCleaning'
-    desc: "Visit this warehouse-like store in West or their webshop to transform your home into an oasis of sustainability. Just about anything you need for maintaining your home in a sustainable way can be found here: compost bins, cleaning products, paint, laundry care, stationery, pet care, and a wide array of kitchen, personal care, and baby and child products are all on offer. They stock all the well-known brands like Ecover and Dr. Brommers, but also lots of harder-to-find items like menstrual cups and EcoEgg laundry eggs."
-    url: /eco-logisch
-    public-url: "https://www.eco-logisch.nl/"
-  - lat: 52.3785465
-    lng: 4.8927628
-    img: '/assets/img/map-ams/dillekamille.jpg'
-    name: "Dille & Kamille"
-    type: "Kitchen & Gear"
-    index: 'kitchenGear'
-    desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
-    url: "/dille-kamille"
-    featured: true
-  - lat: 52.3793193
-    lng: 4.8844743
-    img: '/assets/img/map-ams/noordemarkt.jpg'
-    name: "Noordermarkt"
-    type: "Food"
-    index: 'food'
-    desc: "The most well-known of all Amsterdam farmers markets, this bustling market serves up organic products and produce from a variety of vendors selling fresh fruit and veg, dairy products, meats and seafood, baked goods, textiles and vintage bric-a-brac and so much more. The highlight here is the huge variety of specialty mushrooms from portabella to morels, and bakery stalls piled high. Beyond the many locals doing their weekly shop this market does attract quite a few tourists – so get there early and when you’ve finished grab a slice of appeltaart at Winkel 43 and watch the crowds go by."
-    url: "/noordermarkt"
-  - lat: 52.3552735
-    lng: 4.8733222
-    img: '/assets/img/map-ams/zuidermarkt.jpg'
-    name: "ZuiderMRKT"
-    type: "Food"
-    index: 'food'
-    desc: "Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals’ market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste. Zero waste tips: Refill your olive oil bottle at Methoni, bring your own bags to fill up on nuts and dried fruits at The Nuthouse, and return your used glass jars of soups and sauces from Elleke’s Keuken or vegan deli items from zUURBEK."
-    url: /zuidermrkt
   - lat: 52.365311
     lng: 4.8756699
     img: '/assets/img/map-ams/littleplant.jpg'
@@ -76,6 +34,93 @@ markers:
     url: "/little-plant-pantry"
     public-url: "http://littleplantpantry.com/"
     featured: true
+  - lat: 52.398033
+    lng: 4.886469
+    img: /assets/img/map-ams/oodlespinches.jpg
+    name: "Oodles & Pinches"
+    type: "Online"
+    index: "online"
+    desc: "Getting started on de-wasting your bathroom?  Then head straight to OodlesandPinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
+    url: "/oodles-pinches"
+  - lat: 52.3686034
+    lng: 4.9242214
+    img: /assets/img/map-ams/instock.jpg
+    name: "Instock"
+    type: "Food"
+    index: "food"
+    desc: "Looking for an excuse to go out to eat tonight?  Look no further than Instock, a fabulous restaurant in Central Amsterdam near the Eastern Docklands. They are on a serious mission to reduce food waste, buy collecting surplus food from grocery stores and turning them into delicious dishes. Think blemished fruits and veg, one-day-old bread, and meat and fish leftovers that would otherwise be tossed… the creative chefs at Instock work their magic every day on whatever turns up. They have also opened up a Food Rescue Centre where other horecas can buy surplus food to scale their impact. Serving up an international menu for breakfast, lunch and dinner, run don’t walk to go and rescue some food."
+    url: "/instock"
+    public-url: "https://www.instock.nl/en/"
+    featured: true
+  - lat: 52.3839408
+    lng: 4.882736
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.404595
+    lng: 4.878546
+    img: /assets/img/map-ams/plasticfreeamsterdam.jpg
+    name: "Plastic Free Amsterdam"
+    type: "Online"
+    index: "online"
+    desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
+    url: "/plastic-free-amsterdam"
+    public-url: "https://www.plasticfreeamsterdam.com"
+  - lat: 52.3552735
+    lng: 4.8733222
+    img: '/assets/img/map-ams/zuidermarkt.jpg'
+    name: "ZuiderMRKT"
+    type: "Food"
+    index: 'food'
+    desc: "Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals’ market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste. Zero waste tips: Refill your olive oil bottle at Methoni, bring your own bags to fill up on nuts and dried fruits at The Nuthouse, and return your used glass jars of soups and sauces from Elleke’s Keuken or vegan deli items from zUURBEK."
+    url: /zuidermrkt
+  - lat: 52.3785465
+    lng: 4.8927628
+    img: '/assets/img/map-ams/dillekamille.jpg'
+    name: "Dille & Kamille"
+    type: "Kitchen & Gear"
+    index: 'kitchenGear'
+    desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
+    url: "/dille-kamille"
+    featured: true
+  - lat: 52.3539798
+    lng: 4.8652377
+    img: /assets/img/map-ams/demeesterslijpers.jpg
+    name: "De Meesterslijpers"
+    type: "Kitchen & Gear"
+    index: "kitchenGear"
+    desc: "Update your kitchen for zero waste living at this kitchen emporium chock-full of any and every kitchen item you could ever dream of.    The friendly staff will guide you to the best items for cutting waste – which they are stocking more and more of now – like Bee’s Wrap, Foodhuggers, reusable snack bags, Stasher silicon storage bags, Bionootje bags for making your own nut milks, wooden cutlery, cotton tea towels, cardboard and stainless steel straws, bamboo everything… the list goes on and on!  Make your own carbonated drinks with a SodaStream, or make smoothies out of your over-ripe fruits and vegetables with a Nutribullet.  De Meesterslijpers makes you see how easy it can be to cut down on unnecessary waste."
+    url: "/demeesterslijpers"
+    public-url: "https://www.meesterslijpers.nl/"
+  - lat: 52.3837964
+    lng: 4.8644848
+    img: '/assets/img/map-ams/ecologish.jpg'
+    name: "Eco-Logisch"
+    type: "Bath & Cleaning"
+    index: 'bathCleaning'
+    desc: "Visit this warehouse-like store in West or their webshop to transform your home into an oasis of sustainability. Just about anything you need for maintaining your home in a sustainable way can be found here: compost bins, cleaning products, paint, laundry care, stationery, pet care, and a wide array of kitchen, personal care, and baby and child products are all on offer. They stock all the well-known brands like Ecover and Dr. Brommers, but also lots of harder-to-find items like menstrual cups and EcoEgg laundry eggs."
+    url: /eco-logisch
+    public-url: "https://www.eco-logisch.nl/"
+  - lat: 52.3562017
+    lng: 4.8977465
+    img: '/assets/img/map-ams/diy-soap.jpg'
+    name: "DIY Soap"
+    type: "Bath & Cleaning"
+    index: 'bathCleaning'
+    desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
+    url: "/diysoap"
+  - lat: 52.3793193
+    lng: 4.8844743
+    img: '/assets/img/map-ams/noordemarkt.jpg'
+    name: "Noordermarkt"
+    type: "Food"
+    index: 'food'
+    desc: "The most well-known of all Amsterdam farmers markets, this bustling market serves up organic products and produce from a variety of vendors selling fresh fruit and veg, dairy products, meats and seafood, baked goods, textiles and vintage bric-a-brac and so much more. The highlight here is the huge variety of specialty mushrooms from portabella to morels, and bakery stalls piled high. Beyond the many locals doing their weekly shop this market does attract quite a few tourists – so get there early and when you’ve finished grab a slice of appeltaart at Winkel 43 and watch the crowds go by."
+    url: "/noordermarkt"
   - lat: 52.3678471
     lng: 4.9238546
     img: '/assets/img/map-ams/odin.jpg'
@@ -129,42 +174,6 @@ markers:
     index: 'lifestyle'
     desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
     url: "/jux-co"
-  - lat: 52.398033
-    lng: 4.886469
-    img: /assets/img/map-ams/oodlespinches.jpg
-    name: "Oodles & Pinches"
-    type: "Online"
-    index: "online"
-    desc: "Getting started on de-wasting your bathroom?  Then head straight to OodlesandPinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
-    url: "/oodles-pinches"
-  - lat: 52.3539798
-    lng: 4.8652377
-    img: /assets/img/map-ams/demeesterslijpers.jpg
-    name: "De Meesterslijpers"
-    type: "Kitchen & Gear"
-    index: "kitchenGear"
-    desc: "Update your kitchen for zero waste living at this kitchen emporium chock-full of any and every kitchen item you could ever dream of.    The friendly staff will guide you to the best items for cutting waste – which they are stocking more and more of now – like Bee’s Wrap, Foodhuggers, reusable snack bags, Stasher silicon storage bags, Bionootje bags for making your own nut milks, wooden cutlery, cotton tea towels, cardboard and stainless steel straws, bamboo everything… the list goes on and on!  Make your own carbonated drinks with a SodaStream, or make smoothies out of your over-ripe fruits and vegetables with a Nutribullet.  De Meesterslijpers makes you see how easy it can be to cut down on unnecessary waste."
-    url: "/demeesterslijpers"
-    public-url: "https://www.meesterslijpers.nl/"
-  - lat: 52.3686034
-    lng: 4.9242214
-    img: /assets/img/map-ams/instock.jpg
-    name: "Instock"
-    type: "Food"
-    index: "food"
-    desc: "Looking for an excuse to go out to eat tonight?  Look no further than Instock, a fabulous restaurant in Central Amsterdam near the Eastern Docklands. They are on a serious mission to reduce food waste, buy collecting surplus food from grocery stores and turning them into delicious dishes. Think blemished fruits and veg, one-day-old bread, and meat and fish leftovers that would otherwise be tossed… the creative chefs at Instock work their magic every day on whatever turns up. They have also opened up a Food Rescue Centre where other horecas can buy surplus food to scale their impact. Serving up an international menu for breakfast, lunch and dinner, run don’t walk to go and rescue some food."
-    url: "/instock"
-    public-url: "https://www.instock.nl/en/"
-    featured: true
-  - lat: 52.3459483
-    lng: 4.8885161
-    img: /assets/img/map-ams/mooi.jpeg
-    name: "Mooi Tweedehands"
-    type: "Lifestyle"
-    index: "lifestyle"
-    desc: "Located in the family-friendly Rivierenbuurt, this second-hand store has a small but well-edited selection of both adult and kids’ clothing, shoes and accessories. The friendly staff will offer you a drink and happily help you navigate the racks.  Items are all in great condition, and you won’t find here any cheap, fast-fashion brands.  Great quality, great prices, and of course great for mother earth when you give someone else’s used goods a second life. You won’t leave empty-handed!"
-    url: "/mooi-tweedehands"
-    public-url: "https://mooi2hk.nl/"
   - lat: 52.37899
     lng: 4.88555
     img: /assets/img/map-ams/deliciousfood.jpg
@@ -174,24 +183,15 @@ markers:
     desc: "This is a great spot to stock up on organic bulk items and grocery staples, as well as pick up freshly baked goods, coffee and homemade prepared dishes.  They have a fantastic selection of bulk items, from pastas and grains to olive oil and dried fruits… but don’t forget to bring your own re-usable bags as they only offer plastic ones (though you can buy re-usable bags in case you forget).  In business for 16 years, the shop still has quite a bit of products in plastic and other un-sustainable materials, but if you plan ahead and bring your own containers, you can walk away with a big chunk of your weekly shopping and not an ounce of waste to leave behind."
     url: "/deliciousfood"
     public-url: "https://www.deliciousfood.nl/"
-  - lat: 52.404595
-    lng: 4.878546
-    img: /assets/img/map-ams/plasticfreeamsterdam.jpg
-    name: "Plastic Free Amsterdam"
-    type: "Online"
-    index: "online"
-    desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
-    url: "/plastic-free-amsterdam"
-    public-url: "https://www.plasticfreeamsterdam.com"
-  - lat: 52.3839408
-    lng: 4.882736
-    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
-    name: "Ekoplaza"
-    type: "Food"
-    index: 'food'
-    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
-    url: "/ekoplaza"
-    featured: true
+  - lat: 52.3459483
+    lng: 4.8885161
+    img: /assets/img/map-ams/mooi.jpeg
+    name: "Mooi Tweedehands"
+    type: "Lifestyle"
+    index: "lifestyle"
+    desc: "Located in the family-friendly Rivierenbuurt, this second-hand store has a small but well-edited selection of both adult and kids’ clothing, shoes and accessories. The friendly staff will offer you a drink and happily help you navigate the racks.  Items are all in great condition, and you won’t find here any cheap, fast-fashion brands.  Great quality, great prices, and of course great for mother earth when you give someone else’s used goods a second life. You won’t leave empty-handed!"
+    url: "/mooi-tweedehands"
+    public-url: "https://mooi2hk.nl/"
   - lat: 52.3496307
     lng: 4.7470402
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'
