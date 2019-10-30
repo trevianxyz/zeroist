@@ -68,7 +68,7 @@ marker.on('click', function() {
     <h5 class="popup__subheading">{{ marker.type }}</h5>
     <h3 class="popup__heading">{{ marker.name }}</h3>
     <p class="popup__text">
-        {{ marker.desc | truncate: 100 }}
+        {{ marker.desc | truncate: 80 }}
         <br>
         <a class="popup__button" href="{{ site.baseurl }}{{ marker.url }}">Read More</a>
     </p>

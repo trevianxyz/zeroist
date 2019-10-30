@@ -24,15 +24,6 @@ index:
     color: '#eb4d4b'
 
 markers:
-  - lat: 52.3496307
-    lng: 4.7470402
-    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
-    name: "Ekoplaza"
-    type: "Food"
-    index: 'food'
-    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
-    url: "/ekoplaza"
-    featured: true
   - lat: 52.3562017
     lng: 4.8977465
     img: '/assets/img/map-ams/diy-soap.jpg'
@@ -169,8 +160,8 @@ markers:
     lng: 4.8885161
     img: /assets/img/map-ams/mooi.jpeg
     name: "Mooi Tweedehands"
-    type: "Food"
-    index: "food"
+    type: "Lifestyle"
+    index: "lifestyle"
     desc: "Located in the family-friendly Rivierenbuurt, this second-hand store has a small but well-edited selection of both adult and kids’ clothing, shoes and accessories. The friendly staff will offer you a drink and happily help you navigate the racks.  Items are all in great condition, and you won’t find here any cheap, fast-fashion brands.  Great quality, great prices, and of course great for mother earth when you give someone else’s used goods a second life. You won’t leave empty-handed!"
     url: "/mooi-tweedehands"
     public-url: "https://mooi2hk.nl/"
@@ -192,3 +183,75 @@ markers:
     desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
     url: "/plastic-free-amsterdam"
     public-url: "https://www.plasticfreeamsterdam.com"
+  - lat: 52.3839408
+    lng: 4.882736
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.3496307
+    lng: 4.7470402
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.3496307
+    lng: 4.9259223
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.363535
+    lng: 4.7470402
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.358872
+    lng: 4.8058424
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.351281
+    lng: 4.8552702
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.348024
+    lng: 4.8613806
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
+  - lat: 52.3319119
+    lng: 4.874235
+    img: '/assets/img/map-ams/ekoplaza-copy.jpg'
+    name: "Ekoplaza"
+    type: "Food"
+    index: 'food'
+    desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
+    url: "/ekoplaza"
+    featured: true
