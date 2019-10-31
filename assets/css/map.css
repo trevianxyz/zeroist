@@ -59,8 +59,8 @@
 }
 
 .popup__img {
-    height: 30vh;
-    height: calc(36vh + 3vw);
+    height: 28vh;
+    height: calc(29vh + 3vw);
     background-size: cover;
     background-position: top;
     background-color: #c23616;
