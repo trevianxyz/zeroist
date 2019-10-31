@@ -59,8 +59,8 @@
 }
 
 .popup__img {
-    height: 28vh;
-    height: calc(28vh + 3vw);
+    height: 30vh;
+    height: calc(36vh + 3vw);
     background-size: cover;
     background-position: top;
     background-color: #c23616;
@@ -72,7 +72,7 @@
 .popup__text {
     text-align: center;
     font-family: 'Lato', sans-serif;
-    margin: 1rem 3rem 0;
+    margin: 1rem 0rem 0;
 }
 
 .popup__text {
@@ -90,8 +90,7 @@
 
 .popup__button {
     display: inline-block;
-    margin-top: 1rem;
-
+    margin-top: .8rem;
     text-transform: uppercase;
     text-decoration: none;
     font-size: 0.85em;
