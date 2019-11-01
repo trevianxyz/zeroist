@@ -61,15 +61,14 @@ markers:
     desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
     url: "/ekoplaza"
     featured: true
-  - lat: 52.404595
-    lng: 4.878546
-    img: /assets/img/map-ams/plasticfreeamsterdam.jpg
-    name: "Plastic Free Amsterdam"
-    type: "Online"
-    index: "online"
-    desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
-    url: "/plastic-free-amsterdam"
-    public-url: "https://www.plasticfreeamsterdam.com"
+  - lat: 52.3524094
+    lng: 4.8898065
+    img: /assets/img/map-ams/studiojux.jpg
+    name: "studio JUX"
+    type: "Lifestyle"
+    index: 'lifestyle'
+    desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
+    url: "/jux-co"
   - lat: 52.3552735
     lng: 4.8733222
     img: '/assets/img/map-ams/zuidermarkt.jpg'
@@ -166,14 +165,15 @@ markers:
     desc: "Reminiscent of an age gone by, this 100% organic grocery co-operative has been in business since 1983 with several locations in Amsterdam. By becoming a member you not only get great savings on your groceries, you become a part-owner of a farm and a bee-keeping facility, and most importantly, play an active role in making organic farming a sustainable enterprise. Pop in to pick up loose, fresh fruits and vegetables, or better yet sign up for a weekly bag to be delivered for pick-up at a number of convenient local shops around town. Almost all of the produce in the weekly bags are package-free. Odin is also on their own zero-waste journey, encouraging customers to bring their own bread bags, getting rid of plastic bread-bag clips, and ultimately aiming to eliminate plastic bags entirely."
     url: /odin
     public-url: "https://www.odin.nl/"
-  - lat: 52.3524094
-    lng: 4.8898065
-    img: /assets/img/map-ams/studiojux.jpg
-    name: "studio JUX"
-    type: "Lifestyle"
-    index: 'lifestyle'
-    desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
-    url: "/jux-co"
+  - lat: 52.404595
+    lng: 4.878546
+    img: /assets/img/map-ams/plasticfreeamsterdam.jpg
+    name: "Plastic Free Amsterdam"
+    type: "Online"
+    index: "online"
+    desc: "Finding zero waste essentials is a breeze thanks to Plastic Free Amsterdam (PFA), an online-only one stop-shop for eco-friendly and plastic-free products to jumpstart your zero waste lifestyle. Founded by two students in Amsterdam with a vision to make sustainable products more accessible to the average shopper, Plastic Free Amsterdam carries bathroom, kitchen, cleaning and on-the-go products ranging that range from shaving kits and sunscreen to solid dish soap and cotton produce bags. The shop also has some harder to find products like plastic-free dental floss, reusable sanitary pads and liquid shampoo in an aluminium bottle – a good alternative for those that aren’t sold on shampoo bars. As expected, all orders are shipped in an upcycled or post-consumer cardboard box with paper tape, making all shipping materials 100% recyclable, compostable or, of course, reusable."
+    url: "/plastic-free-amsterdam"
+    public-url: "https://www.plasticfreeamsterdam.com"
   - lat: 52.37899
     lng: 4.88555
     img: /assets/img/map-ams/deliciousfood.jpg
