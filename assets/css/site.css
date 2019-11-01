@@ -287,6 +287,9 @@ img.card-img-top:hover {
 height: 488px;
 }
 
+.store-card-image-top {
+height: 50% !important;   
+}
 img.post-page-img {
   width: 80%;
   margin-left: auto;
