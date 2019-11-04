@@ -6,6 +6,7 @@ tags:
   - "Amsterdam"
   - "City Guides"
   - "farmersmarket"
+exclude: true
 permalink: /zuidermrkt
 image: /assets/img/map-ams/zuidermarkt.jpg
 ---

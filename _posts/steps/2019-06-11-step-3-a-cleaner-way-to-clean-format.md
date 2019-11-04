@@ -8,6 +8,7 @@ tags:
   - "The Zeroist Method"
   - "steps"
   - "step3"
+exclude: true
 permalink: /step-3-a-cleaner-way-to-clean-format
 image: /assets/img/steps/step3.jpg
 headline: |

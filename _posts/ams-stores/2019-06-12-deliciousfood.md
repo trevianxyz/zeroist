@@ -5,6 +5,7 @@ date: "2019-06-12"
 tags:
   - "Amsterdam"
   - "City Guides"
+store: true
 permalink: /deliciousfood
 image: /assets/img/map-ams/deliciousfood.jpg
 ---
