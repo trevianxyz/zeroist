@@ -8,6 +8,7 @@ image: /assets/img/steps/step5.jpg
 permalink: /step-5-start-to-compost
 headline: |
   Goal - Take food out of the waste stream__and put it back into the earth.
+exclude: true
 ---
 
 

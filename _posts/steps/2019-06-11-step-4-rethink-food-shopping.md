@@ -9,6 +9,7 @@ image: assets/img/steps/step4.jpg
 permalink: /step-4-rethink-food-shopping
 headline: |
   Goal - Establish your low-waste food shopping routine.
+exclude: true
 ---
 
 

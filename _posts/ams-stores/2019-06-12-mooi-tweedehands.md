@@ -7,6 +7,7 @@ tags:
   - "City Guides"
 permalink: /mooi-tweedehands
 image: /assets/img/map-ams/mooi.jpeg
+exclude: true
 ---
 
 [Scheldestraat 58, 1078 GM Amsterdam](https://goo.gl/maps/L5PrbWCT6DdKhuAs7)

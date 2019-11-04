@@ -6,6 +6,7 @@ title: "Dille & Kamille"
 permalink: /dille-kamille
 tags:
   - "Amsterdam"
+exclude: true
 ---
 <div class="store-address">
 <a class="mx-auto hyperlink" href="https://www.google.com/maps/place/Dille+%26+Kamille+-+Amsterdam/@52.3785465,4.8927575,17z/data=!3m1!4b1!4m5!3m4!1s0x47c609c86ad16215:0x92a6e232e22af10!8m2!3d52.3785465!4d4.8949515?hl=en">Nieuwendijk 16-18, 1012 MK Amsterdam</a>

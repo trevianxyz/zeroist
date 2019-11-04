@@ -18,10 +18,4 @@ Through 'zero-wasting' my own life, and helping others do the same, I've develop
 
 And while I know everyone's path is a little different, having a method that breaks it down definitely makes getting started easier!
 
-<!-- wp:shortcode -->
-[powerkit_posts title="Next Steps" count="10" category="method" tag="step1, step2, step3, step4, step5, step6" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
-
-<!-- wp:shortcode -->
-[powerkit_posts title="Previous Steps" count="10" category="method3" tag="getstarted" ids="" orderby="date" order="ASC" time_frame="" image_size="pk-thumbnail" template="grid-4"]
-<!-- /wp:shortcode -->
+{% include next-steps-slick-slider.html %}

@@ -7,6 +7,7 @@ tags:
   - "City Guides"
 permalink: /demeesterslijpers
 image: /assets/img/map-ams/demeesterslijpers.jpg
+exclude: true
 ---
 <div class="store-address">
 <a class="mx-auto hyperlink" href="https://goo.gl/maps/NmK8ZyLpB72LrDga8">Scheldestraat 58, 1078 GM Amsterdam</a>

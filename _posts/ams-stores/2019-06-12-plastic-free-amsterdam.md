@@ -7,6 +7,7 @@ tags:
   - "Amsterdam"
   - "City Guides"
 permalink: /plastic-free-amsterdam
+exclude: true
 ---
 [Online only](https://www.plasticfreeamsterdam.com)
 

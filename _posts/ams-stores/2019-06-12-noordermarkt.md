@@ -7,6 +7,7 @@ tags:
   - "City Guides"
 permalink: /noordermarkt
 image: /assets/img/map-ams/noordemarkt.jpg
+exclude: true
 ---
 [Noordermarkt 42B, 1015 NA Amsterdam](https://www.google.com/maps/place/Noordermarkt/@52.3793193,4.884469,17z/data=!3m1!4b1!4m5!3m4!1s0x47c609cfaed62855:0x97c8220ee3517663!8m2!3d52.3793193!4d4.886663?hl=en)
 

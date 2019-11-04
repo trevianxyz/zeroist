@@ -9,6 +9,7 @@ tags:
 exclude: true
 permalink: /zuidermrkt
 image: /assets/img/map-ams/zuidermarkt.jpg
+exclude: true
 ---
 
 [Jacob Obrechtstraat, Johannes Verhulststraat, 1071 MR Amsterdam, Netherlands](https://www.google.com/maps/place/ZuiderMRKT/@52.3552735,4.8733169,17z/data=!3m1!4b1!4m5!3m4!1s0x47c609fb1f8c3fcd:0x8e81c2fc9a77ddf9!8m2!3d52.3552735!4d4.8755109?hl=en)

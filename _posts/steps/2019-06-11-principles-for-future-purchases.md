@@ -8,6 +8,7 @@ tags:
   - "The Zeroist Method"
 permalink: /principles-for-future-purchases
 image: /assets/img/steps/beyond-method.jpg
+exclude: true
 headline: |
   Goal - tackle remaining household waste and apply zero waste thinking to future purchases'
 ---
