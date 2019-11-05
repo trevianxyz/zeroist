@@ -6,6 +6,14 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="{{ page.url }}" />
+    <meta property="og:title" content="{{ page.title }}" />
+    {% if page.image == "" %}
+    <meta property="og:image" content="http://127.0.0.1:4000/assets/img/thezeroist-family.jpg" />
+    {% else %}
+    <meta property="og:image" content="{{ site.baseurl | append: page.image }}" />
+    {% endif %}
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="{{ site.baseurl | append: '/assets/css/posts.css' }}" />
     <link rel="stylesheet" href="{{ site.baseurl | append: '/assets/css/libs/leaflet.css' }}" />
@@ -17,8 +25,17 @@
   </head>
 <body>
 
-    <!-- top bar with logo and site title -->
+  <!-- Load Facebook SDK for JavaScript -->
+  <div id="fb-root"></div>
+  <script>(function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) return;
+    js = d.createElement(s); js.id = id;
+    js.src = "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.0";
+    fjs.parentNode.insertBefore(js, fjs);
+  }(document, 'script', 'facebook-jssdk'));</script>
 
+<!-- top bar with logo and site title -->
 <div class="d-flex justify-content-center top">
   <a class="home-link" href="{{ site.baseurl | append: '/' }}">
     <img class="logo" src="{{ site.baseurl | append: '/assets/img/zeroist-logo-yellow.png' }}">
@@ -97,7 +114,8 @@
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
   <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js">
   </script>
-  <script type="text/javascript" src="{{ site.baseurl }}/assets/js/instafeed.min.js"></script>
+
+  <!-- <script type="text/javascript" src="{{ site.baseurl }}/assets/js/instafeed.min.js"></script> -->
 
   <script>
     $('.slicky-slider').slick({

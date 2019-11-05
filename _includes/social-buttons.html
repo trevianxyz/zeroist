@@ -1,5 +1,20 @@
-<div class="row mobile-social-icons pt-3 justify-content-center">
-  <a href="#" class="social-share facebook" target="_blank"><i class="fab fa-facebook-square fa-2x p-2"></i></a>
-  <a href="#" class="social-share instagram" target="_blank"><i class="fab fa-instagram fa-2x p-2"></i></a>
-  <a href="#" class="social-share twitter" target="_blank">  <i class="fab fa-twitter fa-2x p-2"></i></a>
+<!-- Your share button code
+https://developers.facebook.com/docs/plugins/share-button/-->
+
+<div class="row mobile-social-icons p-3 justify-content-center">
+  <div class="fb-share-button"
+    data-href="{{ page.url }}"
+    data-layout="button">
+  </div>
+  <!-- <a
+    id="shareFB"
+    href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | url_encode }}&t={{ page.title | url_encode }}"
+    onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=300,width=600');return false;"
+    target="_blank"
+    title="Share on Facebook"
+    class="social-share facebook"
+  >
+    <i class="fab fa-facebook-square fa-2x p-2"></i>
+  </a> -->
+
 </div>
