@@ -103,10 +103,9 @@ Instructions:
 
 If you want to add scented oils, lavender, basil, tea tree and eucalyptus are my favorites. Add more or less depending on how strong you would like it to smell.
 
-_Note:_If you don't have access to a bulk store, buy the largest bottle of white vinegar available at the supermarket and recycle the bottle. For the spray bottle, refilling an old empty cleaner spray bottle works fine.
+Note: If you don't have access to a bulk store, buy the largest bottle of white vinegar available at the supermarket and recycle the bottle. For the spray bottle, refilling an old empty cleaner spray bottle works fine.
 
 
-This spray is great for any surface except marble and raw wood, which
-the acid in vinegar can damage over time.
+This spray is great for any surface except marble and raw wood, which the acid in vinegar can damage over time.
 
 Enjoy the good smells and clean kitchen!
