@@ -34,13 +34,16 @@ markers:
     url: "/little-plant-pantry"
     public-url: "http://littleplantpantry.com/"
     featured: true
+    address: 'Bosboom Toussaintstraat 45-H, 1054 AN Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9745.126997810057!2d4.8756699!3d52.365311!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x1a12030b82164827!2sLittle%20Plant%20Pantry!5e0!3m2!1sen!2sus!4v1573388895176!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.398033
     lng: 4.886469
     img: /assets/img/map-ams/oodlespinches.jpg
     name: "Oodles & Pinches"
     type: "Online"
     index: "online"
-    desc: "Getting started on de-wasting your bathroom?  Then head straight to OodlesandPinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
+    desc: "Getting started on de-wasting your bathroom?  Then head straight to Oodles & Pinches.nl to kick things off with a fantastic selection of zero-waste products spanning, hair, skin, and oral care as well as accessories.  This one-woman shop is continually expanding its offering, adding zero-waste items for the kitchen and laundry, and even some foods. The selection of high-quality and locally-made soaps, shampoos and conditioner bars will keep you coming back for more. They do have a shop in Haarlem, but their home delivery is fast – usually delivered the next day –  and emission-free if you request the bike-courier option!  This is a zero-waste destination in its purest form, with the added bonus of supporting a seriously passionate female entrepreneur."
     url: "/oodles-pinches"
   - lat: 52.3686034
     lng: 4.9242214
@@ -52,6 +55,9 @@ markers:
     url: "/instock"
     public-url: "https://www.instock.nl/en/"
     featured: true
+    address: 'Czaar Peterstraat 21, 1018 NW Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.0979236902053!2d4.924291751270419!3d52.36864437968661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609d59ede2739%3A0x2a12a3e7f11d7135!2sInstock%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401314672!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3839408
     lng: 4.882736
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'
@@ -69,6 +75,9 @@ markers:
     index: 'lifestyle'
     desc: "Shopping second-hand is the ultimate zero waste solution, but sometimes you need to buy a gift or something that’s hard to find vintage. Head to studio JUX, a stylish sustainable Dutch fashion and lifestyle destination, featuring their own collection as well as other ethical labels. Focused on maximizing social impact while minimizing environmental impact, own-label items are produced in their own factory in Kathmandu supporting women empowerment projects and social enterprises. Whether its jeans from recycled yarn, a dress made of vegan silk or beautiful handmade ceramics, you know that a purchase from studio JUX has positive impacts throughout their value chain."
     url: "/jux-co"
+    address: 'Ceintuurbaan 252, 1072 GH Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9747.972623067506!2d4.8898065!3d52.3524094!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x49a82553ebd8d54a!2sstudio%20JUX%20%2B%20co.%20flagship%20store!5e0!3m2!1sen!2sus!4v1573401247974!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3552735
     lng: 4.8733222
     img: '/assets/img/map-ams/zuidermarkt.jpg'
@@ -77,6 +86,9 @@ markers:
     index: 'food'
     desc: "Located in the tranquil Oud Zuid neighborhood of Amsterdam, this is a true locals’ market where residents meet to shop, eat, and mingle. High quality fresh fruits and vegetables, baked goods, dairy products, seafood and prepared foods are all on offer, and much more. Great vibe, great assortment, and a true community focused on sustainability and minimizing packaging waste. Zero waste tips: Refill your olive oil bottle at Methoni, bring your own bags to fill up on nuts and dried fruits at The Nuthouse, and return your used glass jars of soups and sauces from Elleke’s Keuken or vegan deli items from zUURBEK."
     url: /zuidermrkt
+    address: 'Jacob Obrechtstraat, Johannes Verhulststraat, 1071 MR Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.828059383328!2d4.8735609158013276!3d52.35540367978324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609fb1f8c3fcd%3A0x8e81c2fc9a77ddf9!2sZuiderMRKT!5e0!3m2!1sen!2sus!4v1573401128724!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3785465
     lng: 4.8927628
     img: '/assets/img/map-ams/dillekamille.jpg'
@@ -86,6 +98,9 @@ markers:
     desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
     url: "/dille-kamille"
     featured: true
+    address: 'Nieuwendijk 16-18, 1012 MK Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5518043283982!2d4.892762815802202!3d52.37854647978761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609c86ad16215%3A0x92a6e232e22af10!2sDille%20%26%20Kamille%20-%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401041551!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3539798
     lng: 4.8652377
     img: /assets/img/map-ams/demeesterslijpers.jpg
@@ -95,6 +110,9 @@ markers:
     desc: "Update your kitchen for zero waste living at this kitchen emporium chock-full of any and every kitchen item you could ever dream of.    The friendly staff will guide you to the best items for cutting waste – which they are stocking more and more of now – like Bee’s Wrap, Foodhuggers, reusable snack bags, Stasher silicon storage bags, Bionootje bags for making your own nut milks, wooden cutlery, cotton tea towels, cardboard and stainless steel straws, bamboo everything… the list goes on and on!  Make your own carbonated drinks with a SodaStream, or make smoothies out of your over-ripe fruits and vegetables with a Nutribullet.  De Meesterslijpers makes you see how easy it can be to cut down on unnecessary waste."
     url: "/demeesterslijpers"
     public-url: "https://www.meesterslijpers.nl/"
+    address: 'Scheldestraat 58, 1078 GM Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2373.9211584448517!2d4.861407488066035!3d52.365135386812476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e20bab9d5c0b%3A0x5febcc2116f2c7f8!2sMaster%20Grinders%20-%20Cooking%20stuff%20and%20engraving!5e0!3m2!1sen!2sus!4v1573400562539!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3837964
     lng: 4.8644848
     img: '/assets/img/map-ams/ecologish.jpg'
@@ -104,6 +122,9 @@ markers:
     desc: "Visit this warehouse-like store in West or their webshop to transform your home into an oasis of sustainability. Just about anything you need for maintaining your home in a sustainable way can be found here: compost bins, cleaning products, paint, laundry care, stationery, pet care, and a wide array of kitchen, personal care, and baby and child products are all on offer. They stock all the well-known brands like Ecover and Dr. Brommers, but also lots of harder-to-find items like menstrual cups and EcoEgg laundry eggs."
     url: /eco-logisch
     public-url: "https://www.eco-logisch.nl/"
+    address: 'Van Slingelandtplein 9, 1051 DD Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19482.097855112243!2d4.8644848!3d52.3837964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e2795200d1f5%3A0x8fb83ddeafe76f79!2sEco-Logisch!5e0!3m2!1sen!2sus!4v1573400681141!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3562017
     lng: 4.8977465
     img: '/assets/img/map-ams/diy-soap.jpg'
@@ -111,6 +132,9 @@ markers:
     type: "Bath & Cleaning"
     index: 'bathCleaning'
     desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
+    address: 'Van Woustraat 48, 1073 LM Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.7840587264527!2d4.897746515801377!3d52.3562016797836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c68e23f39555%3A0x8a3f01279b39bcb9!2sDIYS%20Soap!5e0!3m2!1sen!2sus!4v1573399662626!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
     url: "/diysoap"
   - lat: 52.3793193
     lng: 4.8844743
@@ -120,6 +144,9 @@ markers:
     index: 'food'
     desc: "The most well-known of all Amsterdam farmers markets, this bustling market serves up organic products and produce from a variety of vendors selling fresh fruit and veg, dairy products, meats and seafood, baked goods, textiles and vintage bric-a-brac and so much more. The highlight here is the huge variety of specialty mushrooms from portabella to morels, and bakery stalls piled high. Beyond the many locals doing their weekly shop this market does attract quite a few tourists – so get there early and when you’ve finished grab a slice of appeltaart at Winkel 43 and watch the crowds go by."
     url: "/noordermarkt"
+    address: 'Noordermarkt 42B, 1015 NA Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5091799009156!2d4.884474315802245!3d52.37931927978789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609cfaed62855%3A0x97c8220ee3517663!2sNoordermarkt!5e0!3m2!1sen!2sus!4v1573400759952!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3678471
     lng: 4.9238546
     img: '/assets/img/map-ams/odin.jpg'
@@ -183,6 +210,9 @@ markers:
     desc: "This is a great spot to stock up on organic bulk items and grocery staples, as well as pick up freshly baked goods, coffee and homemade prepared dishes.  They have a fantastic selection of bulk items, from pastas and grains to olive oil and dried fruits… but don’t forget to bring your own re-usable bags as they only offer plastic ones (though you can buy re-usable bags in case you forget).  In business for 16 years, the shop still has quite a bit of products in plastic and other un-sustainable materials, but if you plan ahead and bring your own containers, you can walk away with a big chunk of your weekly shopping and not an ounce of waste to leave behind."
     url: "/deliciousfood"
     public-url: "https://www.deliciousfood.nl/"
+    address: 'Westerstraat 24, 1015 MJ Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9742.109366623858!2d4.88555!3d52.37899!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xec23d2966aa052bb!2sDelicious%20Food!5e0!3m2!1sen!2sus!4v1573400274797!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3459483
     lng: 4.8885161
     img: /assets/img/map-ams/mooi.jpeg
@@ -192,6 +222,9 @@ markers:
     desc: "Located in the family-friendly Rivierenbuurt, this second-hand store has a small but well-edited selection of both adult and kids’ clothing, shoes and accessories. The friendly staff will offer you a drink and happily help you navigate the racks.  Items are all in great condition, and you won’t find here any cheap, fast-fashion brands.  Great quality, great prices, and of course great for mother earth when you give someone else’s used goods a second life. You won’t leave empty-handed!"
     url: "/mooi-tweedehands"
     public-url: "https://mooi2hk.nl/"
+    address: 'Scheldestraat 58, 1078 GM Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2437.34830098782!2d4.8885056512695035!3d52.345967879682405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609f5530f057f%3A0x6c7a836d7576020b!2sMOOI!5e0!3m2!1sen!2sus!4v1573400871324!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3496307
     lng: 4.7470402
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'

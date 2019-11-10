@@ -1,0 +1,26 @@
+{% for store in site.data.locations.markers %}
+  {% if store.name == page.title %}
+  {% assign div_id = 0 %}
+  {% assign collapse_nu = 0 %}
+  {% assign heading_nu = 0 %}
+<div id="accordion">
+  <div class="card">
+    <div class="card-header" id="heading{{ div_id }}">
+      <h5 class="mb-0">
+        <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapse{{ collapse_nu }}" aria-expanded="false" aria-controls="{{ collapse_nu }}">
+          {{ store.address }}
+        </button>
+      </h5>
+    </div>
+    <div id="collapse{{ collapse_nu }}" class="collapse" aria-labelledby="heading{{ heading_nu }}" data-parent="#heading{{ div_id }}">
+      <div class="card-body">
+       {{ store.google-map-embed }}
+      </div>
+    </div>
+  </div>
+</div>
+{% assign div_id = div_id | plus: 1 %}
+{% assign collapse_nu = collapse_nu | plus: 1 %}
+{% assign heading_nu = heading_nu | plus: 1 %}
+  {% endif %}
+{% endfor %}
