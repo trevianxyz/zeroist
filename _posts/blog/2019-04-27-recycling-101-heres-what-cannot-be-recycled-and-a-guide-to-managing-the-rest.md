@@ -2,6 +2,7 @@
 layout: "post"
 title: "Recycling 101: A Guide to What Can and Cannot be Recycled"
 date: "2019-04-27"
+exclude: true
 tags:
   - "Recycling"
 image: /assets/images/2019-04-27-recycling-101-heres-what-cannot-be-recycled-and-a-guide-to-managing-the-rest-recycling3.jpg
@@ -16,7 +17,7 @@ We all know that we&nbsp;_should_ recycle, but it seems like very few of us were
 
 
 
-And it is important to do it properly. Because recycling poorly is kind of like ruining the party for everyone else. 
+And it is important to do it properly. Because recycling poorly is kind of like ruining the party for everyone else.
 
 
 
@@ -61,7 +62,7 @@ Waste reduction should always be the primary goal as recycling itself can be ene
 
 
 
-Still, not all recycling is created equally. 
+Still, not all recycling is created equally.
 
 
 
@@ -85,7 +86,7 @@ In most places, the following items can be recycled.
 
 
 
-*   &nbsp;Paper 
+*   &nbsp;Paper
 
         *   _Helpful tip: Remove plastic labels and tape if possible to make sure the load is "clean"_
     *   White or light-colored writing paper
@@ -167,7 +168,7 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Dirty napkins (compost it!)
     *   Dirty paper towels (compost it!)
     *   Dirty tissues (compost it!)
-*   Non-recyclable plastic products 
+*   Non-recyclable plastic products
 
         *   Plastic straws
     *   Toothbrushes
@@ -182,13 +183,13 @@ Here's a list of items that typically cannot be recycled. But before you throw t
     *   Dry cleaner bags
     *   Clamshell food containers
     *   Any plastic without a recycling number on it
-*   Non-recyclable glass and ceramic products 
+*   Non-recyclable glass and ceramic products
 
         *   Plates and crockery
     *   Pyrex baking dishes
     *   Window glass
     *   Eyeglass glass
-*   Other non-recyclable items 
+*   Other non-recyclable items
 
         *   Styrofoam of any kind
     *   Chip bags
@@ -199,5 +200,3 @@ Here's a list of items that typically cannot be recycled. But before you throw t
 
 
 I update this list periodically. If I missed anything important that you'd like to see added let me know in the comments.
-
-
