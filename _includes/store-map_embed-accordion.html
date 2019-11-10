@@ -1,5 +1,6 @@
 {% for store in site.data.locations.markers %}
   {% if store.name == page.title %}
+  {% if store.google-map-embed %}
   {% assign div_id = 0 %}
   {% assign collapse_nu = 0 %}
   {% assign heading_nu = 0 %}
@@ -22,5 +23,6 @@
 {% assign div_id = div_id | plus: 1 %}
 {% assign collapse_nu = collapse_nu | plus: 1 %}
 {% assign heading_nu = heading_nu | plus: 1 %}
+  {% endif %}
   {% endif %}
 {% endfor %}
