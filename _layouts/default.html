@@ -176,21 +176,13 @@
 
   <script>
     $(document).ready(function() {
-        $('.facebook').click(function() {
+        $('.fb-share-button').click(function() {
             var link = $(this).attr("href");
             var url = "https://www.facebook.com/sharer.php?u=+encodeURIComponent(u)+&t=+encodeURIComponent(t)" + link;
             document.location.href=url;
         });
     });
   </script>
-
-
-<script type="text/javascript">
-FB.ui({
-  method: 'share',
-  href: 'https://developers.facebook.com/docs/',
-}, function(response){});
-</script>
 
   <script type='text/javascript' src='//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js'></script><script type='text/javascript'>(function($) {window.fnames = new Array(); window.ftypes = new Array();fnames[1]='FNAME';ftypes[1]='text';fnames[2]='LNAME';ftypes[2]='text';fnames[0]='EMAIL';ftypes[0]='email';}(jQuery));var $mcj = jQuery.noConflict(true);</script>
   <!--End mc_embed_signup-->
