@@ -90,14 +90,16 @@ Instructions:
 
 <!-- wp:list {"ordered":true} -->
 
-1.  Put citrus skins in a jar, add white vinegar until it covers the peels. Let soak in a dark place for 1-2 weeks.
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_288-4.jpg" ><br><br>
-2.  Fill an empty spray bottle up ¾ with vinegar mixture, straining out the peels.<br>
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_271-3.jpg" ><br><br>
-4.  Dilute with a little water<br>
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-add-water.jpg" ><br><br>
-5.  Shake and spray!<br>
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner-zerowaste_286-2.jpg" ><br>
+  <div class="row">
+  {% for item in site.data.cleaner-reciepe-steps.steps %}
+    <div class="col-sm-12 col-md-3">
+      <a class="w-100" href="{{ site.baseurl }}{{ item.action.url }}">
+        <img src="{{ site.baseurl }}/{{ item.image }}" class="img-thumbnail rounded mx-auto">
+      </a>
+      <h5 class="text-center">{{ item.title }}</h5>
+    </div>
+    {% endfor %}
+  </div>
 
 If you want to add scented oils, lavender, basil, tea tree and eucalyptus are my favorites. Add more or less depending on how strong you would like it to smell.
 
