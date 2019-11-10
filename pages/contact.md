@@ -14,9 +14,10 @@ img:
 
 <div class="col-sm-12 col-md-8">
 <p class="p-3">
-Have questions, comments, tips, collaborations, or just want to nerd out on Zeroist ideas? I’d love to connect!
 
-Sign up for my newsletter below or DM me on <a href="https://www.instagram.com/thezeroist/">Instagram</a>!
+Have questions, comments, tips, collaborations, or just want to nerd out on planet saving ideas? I’d love to connect!
+
+Sign up for my newsletter below or DM me on Instagram at @_zeroish.
 </p>
 
 </div>
