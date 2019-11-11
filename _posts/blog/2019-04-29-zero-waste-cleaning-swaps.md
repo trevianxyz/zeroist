@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Zero Waste Cleaning Swaps"
-date: "2019-05-29"
+date: "2019-04-29"
 tags:
   - "Cleaning"
   - "DIY"
