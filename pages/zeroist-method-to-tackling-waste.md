@@ -4,7 +4,6 @@ layout: page
 permalink: /zeroist-method-to-tackling-waste
 ---
 
-
 <div class="row">
 <div class="col-sm-12 col-md-4 method-img-div">
   <img src="{{ site.baseurl }}/assets/img/page-imgs/new-methods-img.png" class="method-main" />

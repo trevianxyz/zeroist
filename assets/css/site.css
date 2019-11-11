@@ -510,8 +510,7 @@ div.map-img-div {
 
 
 img.method-main {
-  margin-bottom: 30px;
-  padding-bottom: 30px;
+  padding-bottom: 10px;
   width: 100%;
 }
 
@@ -604,7 +603,7 @@ div.store-collapse-button {
 }
 
 .snapwidget .embed-pagination {
-  
+  top: 0px !important;
 }
 
 @media (max-width: 767.98px) {
