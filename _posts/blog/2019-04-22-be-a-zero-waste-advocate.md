@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "How to Advocate for a Low Waste World"
-date: "2019-05-22"
+date: "2019-04-22"
 tags:
   - "Activism"
   - "climate change"
@@ -54,5 +54,3 @@ Only when we speak out, act and provide the demand for zero waste will governmen
 
 
 The possibilities for a zero waste future&nbsp;are endless! Beyond the basics, what are your ideas to be a zero waste advocate?&nbsp;
-
-

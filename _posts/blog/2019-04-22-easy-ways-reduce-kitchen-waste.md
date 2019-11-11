@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Easy Ways To Reduce Kitchen Waste"
-date: "2019-05-22"
+date: "2019-04-22"
 permalink: /easy-ways-reduce-kitchen-waste
 tags:
   - "Kitchen & Food"

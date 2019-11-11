@@ -288,7 +288,7 @@ height: 488px;
 }
 
 .store-card-image-top {
-height: 50% !important;   
+height: 50% !important;
 }
 img.post-page-img {
   width: 80%;
@@ -603,6 +603,9 @@ div.store-collapse-button {
   z-index: 999;
 }
 
+.snapwidget .embed-pagination {
+  
+}
 
 @media (max-width: 767.98px) {
 

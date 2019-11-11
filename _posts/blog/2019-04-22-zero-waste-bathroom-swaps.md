@@ -1,7 +1,7 @@
 ---
 layout: "post"
-title: "Easy Swaps to Reduce Waste in Your Bathroom"
-date: "2019-05-22"
+title: "Easy Swaps to Reduce Plastic Waste in Your Bathroom"
+date: "2019-04-22"
 tags:
   - "bathBeauty"
 image: /assets/images/bathroom-swaps-post.jpg
