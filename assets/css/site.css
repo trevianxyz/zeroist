@@ -582,10 +582,6 @@ div.store-collapse-button {
 
 /* END - MAILCHIMP SUBSCRIBE ON DEFAULT LAYOUT*/
 
-.collapse {
-  margin-top: 50px;
-}
-
 .jumbotron {
   padding-bottom: 15px !important;
   margin-bottom: 15px !important;
@@ -604,6 +600,14 @@ div.store-collapse-button {
 
 .snapwidget .embed-pagination {
   top: 0px !important;
+}
+
+span.x-close {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  font-size: 2rem;
+  color: #000
 }
 
 @media (max-width: 767.98px) {

@@ -60,7 +60,7 @@
               let myFilter = createFilter('hsl(7, 68%, 50%)',options.markerColor)
               div.style.filter = myFilter;
               div.style.webkitFilter = myFilter;
-              
+
               //div.style.color = options.markerColor;
             }
 

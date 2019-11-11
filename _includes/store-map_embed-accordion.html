@@ -14,9 +14,14 @@
       </h5>
     </div>
     <div id="collapse{{ collapse_nu }}" class="collapse" aria-labelledby="heading{{ heading_nu }}" data-parent="#heading{{ div_id }}">
+      <div class="d-flex flex-column justify-content-center">
+      <button class="btn btn-link collapsed" data-toggle="collapse" data-target="#collapse{{ collapse_nu }}" aria-expanded="false" aria-controls="{{ collapse_nu }}">
+      <span class="x-close pb-3" aria-hidden="true">&times;</span>
+      </button>
       <div class="card-body">
        {{ store.google-map-embed }}
       </div>
+    </div>
     </div>
   </div>
 </div>
