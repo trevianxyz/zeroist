@@ -36,7 +36,7 @@ markers:
     featured: true
     address: 'Bosboom Toussaintstraat 45-H, 1054 AN Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9745.126997810057!2d4.8756699!3d52.365311!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x1a12030b82164827!2sLittle%20Plant%20Pantry!5e0!3m2!1sen!2sus!4v1573388895176!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9745.126997810057!2d4.8756699!3d52.365311!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x1a12030b82164827!2sLittle%20Plant%20Pantry!5e0!3m2!1sen!2sus!4v1573388895176!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.398033
     lng: 4.886469
     img: /assets/img/map-ams/oodlespinches.jpg
@@ -57,7 +57,7 @@ markers:
     featured: true
     address: 'Czaar Peterstraat 21, 1018 NW Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.0979236902053!2d4.924291751270419!3d52.36864437968661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609d59ede2739%3A0x2a12a3e7f11d7135!2sInstock%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401314672!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.0979236902053!2d4.924291751270419!3d52.36864437968661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609d59ede2739%3A0x2a12a3e7f11d7135!2sInstock%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401314672!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3839408
     lng: 4.882736
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'
@@ -77,7 +77,7 @@ markers:
     url: "/jux-co"
     address: 'Ceintuurbaan 252, 1072 GH Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9747.972623067506!2d4.8898065!3d52.3524094!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x49a82553ebd8d54a!2sstudio%20JUX%20%2B%20co.%20flagship%20store!5e0!3m2!1sen!2sus!4v1573401247974!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9747.972623067506!2d4.8898065!3d52.3524094!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x49a82553ebd8d54a!2sstudio%20JUX%20%2B%20co.%20flagship%20store!5e0!3m2!1sen!2sus!4v1573401247974!5m2!1sen!2sus" width="600" height="450" class="embed-responsive-item" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3552735
     lng: 4.8733222
     img: '/assets/img/map-ams/zuidermarkt.jpg'
@@ -88,7 +88,7 @@ markers:
     url: /zuidermrkt
     address: 'Jacob Obrechtstraat, Johannes Verhulststraat, 1071 MR Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.828059383328!2d4.8735609158013276!3d52.35540367978324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609fb1f8c3fcd%3A0x8e81c2fc9a77ddf9!2sZuiderMRKT!5e0!3m2!1sen!2sus!4v1573401128724!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.828059383328!2d4.8735609158013276!3d52.35540367978324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609fb1f8c3fcd%3A0x8e81c2fc9a77ddf9!2sZuiderMRKT!5e0!3m2!1sen!2sus!4v1573401128724!5m2!1sen!2sus" width="600" height="450" class="embed-responsive-item" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3785465
     lng: 4.8927628
     img: '/assets/img/map-ams/dillekamille.jpg'
@@ -100,7 +100,7 @@ markers:
     featured: true
     address: 'Nieuwendijk 16-18, 1012 MK Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5518043283982!2d4.892762815802202!3d52.37854647978761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609c86ad16215%3A0x92a6e232e22af10!2sDille%20%26%20Kamille%20-%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401041551!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5518043283982!2d4.892762815802202!3d52.37854647978761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609c86ad16215%3A0x92a6e232e22af10!2sDille%20%26%20Kamille%20-%20Amsterdam!5e0!3m2!1sen!2sus!4v1573401041551!5m2!1sen!2sus" width="600" height="450" class="embed-responsive-item" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3539798
     lng: 4.8652377
     img: /assets/img/map-ams/demeesterslijpers.jpg
@@ -112,7 +112,7 @@ markers:
     public-url: "https://www.meesterslijpers.nl/"
     address: 'Scheldestraat 58, 1078 GM Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2373.9211584448517!2d4.861407488066035!3d52.365135386812476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e20bab9d5c0b%3A0x5febcc2116f2c7f8!2sMaster%20Grinders%20-%20Cooking%20stuff%20and%20engraving!5e0!3m2!1sen!2sus!4v1573400562539!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2373.9211584448517!2d4.861407488066035!3d52.365135386812476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e20bab9d5c0b%3A0x5febcc2116f2c7f8!2sMaster%20Grinders%20-%20Cooking%20stuff%20and%20engraving!5e0!3m2!1sen!2sus!4v1573400562539!5m2!1sen!2sus" width="600" height="450" frameborder="0" class="embed-responsive-item" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3837964
     lng: 4.8644848
     img: '/assets/img/map-ams/ecologish.jpg'
@@ -124,7 +124,7 @@ markers:
     public-url: "https://www.eco-logisch.nl/"
     address: 'Van Slingelandtplein 9, 1051 DD Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19482.097855112243!2d4.8644848!3d52.3837964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e2795200d1f5%3A0x8fb83ddeafe76f79!2sEco-Logisch!5e0!3m2!1sen!2sus!4v1573400681141!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19482.097855112243!2d4.8644848!3d52.3837964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5e2795200d1f5%3A0x8fb83ddeafe76f79!2sEco-Logisch!5e0!3m2!1sen!2sus!4v1573400681141!5m2!1sen!2sus" width="600" class="embed-responsive-item" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3562017
     lng: 4.8977465
     img: '/assets/img/map-ams/diy-soap.jpg'
@@ -134,7 +134,7 @@ markers:
     desc: "One of the original destinations for zero-waste living, DIY Soap in the vibrant, trendy de Pijp neighborhood is exactly what its name suggests, and plus a little more. Here you can make your own soaps, scrubs, and body creams, or just pick up pre-made skin, hair, and body products. They have a (limited) selection of bulk refills for shampoo, shower gel and liquid soap, but any item you purchase in regular packaging can be brought back empty to be reused earning you a discount on your next purchase. Also on offer are lots of zero-waste accessories like containers, washable bamboo makeup removal pads, and the fantastic Konjac sponge, a vegetable-based sponge for face and body."
     address: 'Van Woustraat 48, 1073 LM Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.7840587264527!2d4.897746515801377!3d52.3562016797836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c68e23f39555%3A0x8a3f01279b39bcb9!2sDIYS%20Soap!5e0!3m2!1sen!2sus!4v1573399662626!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.7840587264527!2d4.897746515801377!3d52.3562016797836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c5c68e23f39555%3A0x8a3f01279b39bcb9!2sDIYS%20Soap!5e0!3m2!1sen!2sus!4v1573399662626!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
     url: "/diysoap"
   - lat: 52.3793193
     lng: 4.8844743
@@ -146,7 +146,7 @@ markers:
     url: "/noordermarkt"
     address: 'Noordermarkt 42B, 1015 NA Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5091799009156!2d4.884474315802245!3d52.37931927978789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609cfaed62855%3A0x97c8220ee3517663!2sNoordermarkt!5e0!3m2!1sen!2sus!4v1573400759952!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.5091799009156!2d4.884474315802245!3d52.37931927978789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609cfaed62855%3A0x97c8220ee3517663!2sNoordermarkt!5e0!3m2!1sen!2sus!4v1573400759952!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3678471
     lng: 4.9238546
     img: '/assets/img/map-ams/odin.jpg'
@@ -212,7 +212,7 @@ markers:
     public-url: "https://www.deliciousfood.nl/"
     address: 'Westerstraat 24, 1015 MJ Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9742.109366623858!2d4.88555!3d52.37899!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xec23d2966aa052bb!2sDelicious%20Food!5e0!3m2!1sen!2sus!4v1573400274797!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9742.109366623858!2d4.88555!3d52.37899!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xec23d2966aa052bb!2sDelicious%20Food!5e0!3m2!1sen!2sus!4v1573400274797!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3459483
     lng: 4.8885161
     img: /assets/img/map-ams/mooi.jpeg
@@ -224,7 +224,7 @@ markers:
     public-url: "https://mooi2hk.nl/"
     address: 'Scheldestraat 58, 1078 GM Amsterdam'
     google-map-embed: |
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2437.34830098782!2d4.8885056512695035!3d52.345967879682405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609f5530f057f%3A0x6c7a836d7576020b!2sMOOI!5e0!3m2!1sen!2sus!4v1573400871324!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2437.34830098782!2d4.8885056512695035!3d52.345967879682405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609f5530f057f%3A0x6c7a836d7576020b!2sMOOI!5e0!3m2!1sen!2sus!4v1573400871324!5m2!1sen!2sus" class="embed-responsive-item" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
   - lat: 52.3496307
     lng: 4.7470402
     img: '/assets/img/map-ams/ekoplaza-copy.jpg'
