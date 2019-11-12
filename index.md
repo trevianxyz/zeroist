@@ -2,8 +2,6 @@
 layout: home
 ---
 
-
-
 <div class="d-flex flex-column">
 {% include components/carousel.html %}
 {% include components/3-cards.html %}
