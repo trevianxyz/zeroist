@@ -88,9 +88,12 @@ p.card-text.type {
 }
 
 .carousel-inner img {
-  width: 100%;
   max-width: 1160px;
   height: 600px;
+}
+
+.carousel-img {
+    width: 100%;
 }
 
 .popular-header {
@@ -391,6 +394,7 @@ color: #000 !important;
 }
 
 span.carousel-header {
+  width: 100%;
   font-size: 4.5rem;
   font-family: 'Lato', sans-serif;
 }
@@ -611,6 +615,10 @@ span.x-close {
 }
 
 @media (max-width: 767.98px) {
+
+span.carousel-header {
+  font-size: 2.5rem;
+  }
 
 
 .cards3, .popular {
