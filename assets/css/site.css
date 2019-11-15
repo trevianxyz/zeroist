@@ -294,18 +294,10 @@ height: 488px;
 height: 50% !important;
 }
 img.post-page-img {
-  width: 80%;
+  width: 100%;
   margin-left: auto;
   margin-right: auto;
   display: block;
-}
-
-
-img.post-page-img:hover {
-  margin-left: auto;
-  margin-right: auto;
-  display: block;
-  z-index: 6;
 }
 
 .card-title {
