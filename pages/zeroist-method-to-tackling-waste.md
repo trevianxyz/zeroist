@@ -21,7 +21,7 @@ permalink: /zeroist-method-to-tackling-waste
   {% for step in site.data.zerosteps.steps %}
   <div class="d-flex page-layout">
   <div class="ml-auto steps-img-div">
-      <img src="{{ site.baseurl }}/{{ step.image }}" class="stepsroll-image" alt="Image" />
+      <img src="{{ site.baseurl }}/{{ step.image }}" class="img-thumbnail" alt="Image" />
   </div>
   <div class="mr-auto page-text">
         <h2 class="para-header">

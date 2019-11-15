@@ -308,12 +308,6 @@ img.post-page-img:hover {
   z-index: 6;
 }
 
-img.stepsroll-image {
-  max-width: 385px;
-  height: 288px;
-  padding: 1rem;
-}
-
 .card-title {
   font-family: "Source Sans Pro", sans-serif;
   position: absolute;
