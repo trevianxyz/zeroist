@@ -21,11 +21,11 @@ Although I'm usually not a fan of do-it-yourself projects, I make an exception f
 
 
 
-<!-- wp:image {"id":1674,"align":"center"} -->
+
 
 <img src="{{ site.baseurl }}/assets/images/2019-05-29-zero-waste-cleaning-swaps-swaps-for-website-V34.jpg" class="post-page-img zoom mx-auto mb-4" />
 
 
 
-
-_What are some of your favorite cleaning swaps?_
+<!-- 
+_What are some of your favorite cleaning swaps?_-->

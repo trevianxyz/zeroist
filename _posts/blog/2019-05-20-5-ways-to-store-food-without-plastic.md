@@ -60,4 +60,4 @@ Freeze food in glass. Freezing food in glass is absolutely possible and your jar
 Silicone bags also work great for freezing.
 
 
-<!--If you want to go even further, you can find my full list of zero waste kitchen swaps [here](http://thezeroist.com/kitchen/easy-zero-waste-kitchen-swaps/).&nbsp;-->
+If you want to go even further, you can find my full list of zero waste kitchen swaps [here](/easy-ways-reduce-kitchen-waste).&nbsp;

@@ -23,4 +23,4 @@ But, there are some zero waste swaps for kids that are really simple to do. Like
 
 <img class="post-page-img zoom mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-14-simple-zero-waste-swaps-for-kids-swaps-for-website-V37.jpg" >
 
-_What are some of your favorite swaps for kids?_
+<!--_What are some of your favorite swaps for kids?_-->

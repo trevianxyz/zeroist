@@ -18,4 +18,5 @@ Here's my list of zero waste kitchen swaps:
 
 <img class="post-page-img zoom" src="{{ site.baseurl }}/assets/images/2019-05-22-easy-zero-waste-kitchen-swaps-swaps-for-website-V42.jpg" >
 
-_What are some of your favorite kitchen swaps?_
+<!--
+_What are some of your favorite kitchen swaps?_-->

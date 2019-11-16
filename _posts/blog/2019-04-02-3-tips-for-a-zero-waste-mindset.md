@@ -28,4 +28,4 @@ When you do need to buy new, opt for buying high quality items over cheaper alte
 
 In a world that promotes consumption and disposal, and keeping up with new trends, keeping things for 50 years is a bit of a weird idea. But it works.  Buying to last is necessary if we want to reduce our waste.
 
-If you want to continue on the zero waste journey even further, <a>here </a>are some ideas to [become a zero waste advocate](http://thezeroist.com/lifestyle/be-a-zero-waste-advocate/).
+If you want to continue on the zero waste journey even further, here are some ideas to become a zero waste [advocate](/be-a-zero-waste-advocate/).

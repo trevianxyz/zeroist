@@ -21,7 +21,7 @@ Here is an extremely simple and delicious recipe for banana bread, and the darke
 
 #### First, here are 3 reasons to love those brown, overripe bananas.
 
-1. Overripe bananas have more antioxidant. 
+1. Overripe bananas have more antioxidant.
 
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/images/2019-04-18-5-ingredient-banana-bread-IMG-9150-1160x867.jpg" >
 
@@ -126,6 +126,6 @@ Bon appétit!
 
 
 
-<!-- wp:paragraph {"customFontSize":0} -->
+<!--
 
-_If you made these, please let me know if you liked it in the comments!_
+_If you made these, please let me know if you liked it in the comments!_-->

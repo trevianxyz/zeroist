@@ -28,10 +28,10 @@ Here are some of my favorite bathroom swaps:
 
 
 
-<!-- wp:image {"id":1682,"align":"center"} -->
 <img class="post-page-img zoom mx-auto" src="{{ site.baseurl }}/assets/images/2019-05-22-zero-waste-bathroom-swaps-swaps-for-website-V33-4.jpg" >
 
 
 
 
-_What are some of your favorite bathroom swaps?_
+<!--
+_What are some of your favorite bathroom swaps?_-->
