@@ -97,7 +97,7 @@ p.card-text.type {
 }
 
 .popular-header {
-  font-size: 13px;
+  font-size: 23px;
   text-transform: uppercase;
   font-weight: 900;
 }
@@ -395,6 +395,11 @@ span.carousel-header {
 
 img.beeka-pic {
   border-radius: 50%;
+}
+
+img.beeka-pic:hover {
+  transform: scale(1.03);
+  transition: .5s ease-in-out;
 }
 
 div.header-title {
