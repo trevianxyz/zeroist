@@ -438,7 +438,7 @@ flex-direction: row;
 
 img.blogpost-image {
 width: 100%;
-max-height: 400px;
+height: 400px;
 margin-left: auto;
 margin-right: auto;
 display: block;

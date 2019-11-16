@@ -55,12 +55,14 @@ Does your supermarket have an amazing deli? Don't miss out! Just ask that things
 If your supermarket has a fresh bakery section, toss rolls or pastries straight from the bins into your own bags. Or ask the person working behind the counter to put bread directly into one of your bags before it's wrapped in a plastic one. When you get home store bread in an airtight container (like a Tupperware or breadbox) in the fridge to keep it fresh, or store in the freezer.
 
 ##### _6. Bring your own&nbsp;shopping&nbsp;bag&nbsp;_
-
-<!-- wp:image {"id":841} -->
-<img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/supermarketTips2.png" >
-
-
-And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping.
+<div class="row justify-content">
+  <div class="col-sm-8">
+  And of course, don't forget your reusable shopping bag. In Amsterdam we have to pay 25 cents for plastic shopping bags, incentivising people to bring their own. Keep forgetting your bags? Leave one in your purse, your car or by the front door. I always try to carry one with me for impromptu shopping.
+    </div>
+    <div class="col-sm-12 col-md-4 align-items-center">
+    <img class="blogpost-image rounded p-3" src="{{ site.baseurl }}/assets/img/supermarketTips2.png" style="width: auto; float: right;">
+  </div>
+</div>
 
 ##### _7. Make it yourself!_
 
