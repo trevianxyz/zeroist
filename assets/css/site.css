@@ -289,6 +289,7 @@ height: 488px;
 .store-card-image-top {
 height: 50% !important;
 }
+
 img.post-page-img {
   width: 100%;
   margin-left: auto;
@@ -621,7 +622,7 @@ span.x-close {
   }
 
 .carousel-caption-header {
-  font-size: 2rem; 
+  font-size: 2rem;
 }
 
 .page-title-text {
@@ -706,6 +707,14 @@ img.blogroll-img {
   text-transform: none !important;
   font-family: 'Montserrat', sans-serif !important;
   font-weight: 600 !important;
+}
+
+img.post-page-img {
+  width: 130%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  margin-left: -40px; 
 }
 
 
