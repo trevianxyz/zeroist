@@ -38,7 +38,7 @@ Beyond the basics, here are my rules for incorporating zero waste thinking into 
 
 
 
-_1. Eliminate what you don't need_
+**_1. Eliminate what you don't need_**
 
 
 
@@ -50,7 +50,7 @@ Before looking to any "zero waste replacements" to items you have, have a think 
 
 
 
-_2. Always choose a plastic-free alternative._
+**_2. Always choose a plastic-free alternative._**
 
 
 
@@ -68,7 +68,7 @@ It just takes getting into the habit of thinking twice before making that next p
 
 
 
-_3. Buy to last.&nbsp;_
+**_3. Buy to last.&nbsp;_**
 
 
 
@@ -78,9 +78,7 @@ When you do need to buy new, opt for buying high quality items over cheaper alte
 
 
 
-
-
-If you want to&nbsp;continue on the zero waste&nbsp;journey&nbsp;even further,&nbsp;here are some ideas to become a [zero waste advocate](http://thezeroist.com/lifestyle/be-a-zero-waste-advocate/).&nbsp;
+If you want to&nbsp;continue on the zero waste&nbsp;journey&nbsp;even further,&nbsp;here are some ideas to become a [zero waste advocate](/be-a-zero-waste-advocate/).&nbsp;
 
 
 {% include next-steps-slick-slider.html %}

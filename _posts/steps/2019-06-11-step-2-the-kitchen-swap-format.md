@@ -25,7 +25,7 @@ Here are three ways to go zero waste with your kitchen routine.&nbsp;
 
 
 
-_1. Tackle&nbsp;__your__paper waste&nbsp;_
+**_1. Tackle&nbsp; your paper waste&nbsp;_**
 
 
 
@@ -55,7 +55,7 @@ You can also take old clothing likeshirts and towels and cut them into ragsin li
 
 
 
-_2. Go for plastic-free food storage_
+**_2. Go for plastic-free food storage_**
 
 
 
@@ -76,7 +76,7 @@ Plastic-free food storage is just so easy there's really no reason not to give i
 
 
 
-_3. Swap out cooking gear as necessary_
+**_3. Swap out cooking gear as necessary_**
 
 
 
@@ -88,6 +88,6 @@ There are also some kitchen items that are not overnight fixes - like swapping p
 
 
 
-You can find some more of my favorite kitchen swaps [here](http://thezeroist.com/category/kitchen/).
+You can find some more of my favorite kitchen swaps [here](/kitchen-and-food).
 
 {% include next-steps-slick-slider.html %}

@@ -31,7 +31,7 @@ When I don't have my&nbsp;essentialswith me, I tend to skip the impromptu&nbsp;f
 
 
 
-What you'll need:
+**What you'll need:**
 
 *   Reusable water bottle- never be thirsty again
 *   Reusable utensil set with cloth napkin- avoid unnecessary disposables, and the napkin is also useful for drying hands&nbsp;

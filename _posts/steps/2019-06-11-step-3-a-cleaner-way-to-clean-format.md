@@ -22,7 +22,7 @@ Bathroom and cleaning items are tackled together because they all tend to be slo
 
 
 
-_1. Make a list and check it twice... and cross out what you don't need &nbsp;_
+**_1. Make a list and check it twice... and cross out what you don't need &nbsp;_**
 
 
 
@@ -52,7 +52,7 @@ Bottom line: List out what you have, keep or find an alternative that you love, 
 
 
 
-_2. Locate the alternatives&nbsp;_
+**_2. Locate the alternatives&nbsp;_**
 
 
 
@@ -70,7 +70,7 @@ Researching where to buy new products usually includes a mix of looking online t
 
 
 
-_3. Assign a shopping day&nbsp;_
+**_3. Assign a shopping day&nbsp;_**
 
 
 
@@ -82,7 +82,7 @@ Expect to replace bathroom & cleaning items every 6 to 8 weeks. Because most zer
 
 
 
-_4. Get handy: make your own!_
+**_4. Get handy: make your own!_**
 
 
 
@@ -100,6 +100,6 @@ However, I've found that there are a few things that are so quick, simple and in
 
 
 
-Find my full list of [zero waste cleaning swaps](http://thezeroist.com/cleaning/zero-waste-cleaning-swaps/) here.
+Find my full list of [zero waste cleaning swaps](/cleaning) here.
 
 {% include next-steps-slick-slider.html %}
