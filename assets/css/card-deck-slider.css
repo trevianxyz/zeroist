@@ -127,7 +127,8 @@ h2{
 .slick-next, .slick-prev {
   background-color: #000;
   display: block;
-  z-index: 9999;
+ margin-left: 12px;
+ margin-right: 12px;
 }
 
 .slick-prev {

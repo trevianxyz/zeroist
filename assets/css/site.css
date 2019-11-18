@@ -283,7 +283,9 @@ img.card-img-top:hover {
 }
 
 .card-img-top {
-height: 488px;
+width: 90%;
+height: 455px;
+padding: 10px;
 }
 
 .store-card-image-top {
@@ -610,15 +612,24 @@ span.x-close {
 @media (max-width: 767.98px) {
 
 
-  .carousel-img {
-      width: 100%;
-      max-height: 300px;
+  .card-img-top {
+  width: 85% !important;
+  padding: 10px;
+  height: auto;
   }
 
+  .card {
+    border: none !important; 
+  }
 
-  .carousel-caption {
+  .carousel-img {
+    width: 130%;
+
+  }
+
+.carousel-caption {
     top: 20px !important;
-    font-size:
+    font-size: 1.5rem;
   }
 
 .carousel-caption-header {
@@ -710,11 +721,11 @@ img.blogroll-img {
 }
 
 img.post-page-img {
-  width: 130%;
+  width: 200%;
   margin-left: auto;
   margin-right: auto;
   display: block;
-  margin-left: -40px; 
+  margin-left: -120px;
 }
 
 
