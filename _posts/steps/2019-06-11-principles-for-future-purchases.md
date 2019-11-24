@@ -1,6 +1,6 @@
 ---
 layout: "step-post-page"
-title: "Beyond the Method: Principles for Future Purchases"
+title: "Step 6: Beyond the Method: Principles for Future Purchases"
 date: "2019-06-11"
 tags:
   - "step6"

@@ -14,7 +14,7 @@ exclude: true
 
 If you've followed Steps 1 through 4, you've eliminated most single-use plastic and waste from your house.&nbsp;With fewer labels and single-use plastic packaging in your kitchen and bathroom, those rooms are looking pretty good, too!&nbsp;
 
-Are you ready to take things to the next level with composting?&nbsp;Keeping food out of the waste stream is one of the most important thing any of us can do for the planet.&nbsp;&nbsp;Once food is&nbsp;entombed intoa landfill it does not decompose and it begins to emit high levels of methane, a powerful greenhouse gas that contributes to climate change. So, while composting takes some effort to get started, its positive impact on the planet is huge. Plus, my kids think it's tremendously fun to collect our scraps and dump them into the bin... It's the little things. &nbsp;
+Are you ready to take things to the next level with composting?&nbsp;Keeping food out of the waste stream is one of the most important thing any of us can do for the planet.&nbsp;&nbsp;Once food is&nbsp;entombed into a landfill it does not decompose and it begins to emit high levels of methane, a powerful greenhouse gas that contributes to climate change. So, while composting takes some effort to get started, its positive impact on the planet is huge. Plus, my kids think it's tremendously fun to collect our scraps and dump them into the bin... It's the little things. &nbsp;
 
 I get that composting can either be super simple or more difficult, depending on where you live and whether or not you have outdoor space. Here's a quick overview on how to get started composting, no matter where you live, with the 3 most common ways to compost.
 
@@ -24,9 +24,9 @@ With several different ways to compost, the first step is to know your options a
 
 ###### Commercial composting organized and collected by your city or another organization on a large scale.
 
-_How it works:_ You drop compost at a collection point. This could be in a bin provided by your city, at the farmers' market, a garden center or anywhere else compost is collected.&nbsp;Itmay require some Googling to see what commercial composting options are available near you.&nbsp;
+_How it works:_ You drop compost at a collection point. This could be in a bin provided by your city, at the farmers' market, a garden center or anywhere else compost is collected.&nbsp;It may require some Googling to see what commercial composting options are available near you.&nbsp;
 
-_Best for:_ Anyone! This isby farmy preferred way to compost, especiallyif you live in a city or don't have any outdoor space, because it's so easy.&nbsp;
+_Best for:_ Anyone! This is by farmy preferred way to compost, especially if you live in a city or don't have any outdoor space, because it's so easy.&nbsp;
 
 _What you'll need:_ If your municipality collects the compost, it will usually provide specific bags or bins for your compost. Otherwise, you need paper or compostable bags (most supermarkets sell them), or a small sealable bin for transporting the compost to the collection point.&nbsp;
 
