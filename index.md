@@ -14,7 +14,7 @@ layout: home
 <h3 class="mx-auto">Meet Erica</h3>
 <a class="mx-auto" href="{{ site.baseurl | append: '/meet-erica' }}">
 <img src="{{ site.baseurl | append: '/assets/img/homepage_bio.png' }}" class="beeka-pic rounded-circle mx-auto" width="250" height="250" focusable="false"></a>
-<p class="mx-auto pt-3">Founder of The Zeroist.</p>
+<p class="mx-auto pt-3">Founder of Zeroist.</p>
 <p class="mx-auto">Living an imperfect zero waste life with her husband and three kids in Amsterdam.</p>
 <p class="mx-auto">Read more about Erica <a href="/meet-erica">here</a>.</p>
 </div>

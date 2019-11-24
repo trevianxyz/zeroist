@@ -24,17 +24,9 @@ Bathroom and cleaning items are tackled together because they all tend to be slo
 
 **_1. Make a list and check it twice... and cross out what you don't need &nbsp;_**
 
+On a day when you have 30 minutes, make a list (yes, an actual list) of all the bathroom and cleaning products in your home. This is to build awareness of the things we use as part of our daily hygiene and cleaning routines. People usually have waaaay more than they thought they did. (How many lotions are we hoarding in the bathroom cupboard?!
 
-
-
-
-On a day when you have 30 minutes, make a list (yes, an actual list) of all the bathroom and cleaning products in your home. Thisis to build awareness of the things we use as part of our daily hygiene and cleaning routines. People usually have waaaay more than they thought they did. (How many lotions are we hoarding in the bathroom cupboard?! How many spray cleaners for the counter top?!)
-
-
-
-
-
-Then ask youself if you _really _need all of your products. I used to have about 5 different bottles of shampoo in my shower at one time, I kept buying a different product before one ran out because I wanted one that worked better. The irony is my skin and hair actually look much better since eliminating many products and switching to natural, zero wastealternatives, but that's another story...
+Then ask youself if you _really_ need all of your products. I used to have about 5 different bottles of shampoo in my shower at one time, I kept buying a different product before one ran out because I wanted one that worked better. The irony is my skin and hair actually look much better since eliminating many products and switching to natural, zero waste alternatives, but that's another story...
 
 
 

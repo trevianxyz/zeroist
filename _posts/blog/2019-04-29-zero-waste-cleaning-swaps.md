@@ -17,7 +17,7 @@ Swapping out cleaning items won't happen overnight, because it takes  time to us
 
 
 
-Although I'm usually not a fan of do-it-yourself projects, I make an exception for recipies that are super easy and effective, like my [all-purpose cleaner](http://thezeroist.com/cleaning/how-to-make-non-toxic-all-purpose-cleaner/). I regularly update this list based on cleaning methods I use in my house.
+Although I'm usually not a fan of do-it-yourself projects, I make an exception for recipies that are super easy and effective, like my [all-purpose cleaner](/how-to-make-non-toxic-all-purpose-cleaner). I regularly update this list based on cleaning methods I use in my house.
 
 
 
@@ -27,5 +27,5 @@ Although I'm usually not a fan of do-it-yourself projects, I make an exception f
 
 
 
-<!-- 
+<!--
 _What are some of your favorite cleaning swaps?_-->

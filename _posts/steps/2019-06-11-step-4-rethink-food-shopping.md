@@ -13,7 +13,7 @@ exclude: true
 ---
 
 
-It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;highest effortbut also the&nbsp;highest rewardactivity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
+It's time to change the way you shop and eliminate single-use plastic from food packaging. It is perhaps the&nbsp;highest effort but also the&nbsp;highest reward activity you can take on. This does require planning and having the right bags and containers for shopping and storing, access to the right stores and sometimes getting creative! I've simplified the process into a few steps to make it as easy as possible.
 
 
 
@@ -55,7 +55,7 @@ Glass canisters with an attached lid are my preference for storing most items. A
 
 
 
-Next, transfer your existing food into your containers (and recycle the disposable packaging).&nbsp;_This is not cheating!_This helps you determine how many jars you will typically need. If you don't have enough containers to fit what's in your pantry, that's your indication that you need to gather some more.&nbsp;
+Next, transfer your existing food into your containers (and recycle the disposable packaging).&nbsp; _This is not cheating!_ This helps you determine how many jars you will typically need. If you don't have enough containers to fit what's in your pantry, that's your indication that you need to gather some more.&nbsp;
 
 
 
@@ -103,7 +103,7 @@ Zero waste is a lot easier when you can avoid last-minute trips to the convenien
 
 
 
-I used to be intimidated by the idea of meal planning because 1) it involved making a plan (how could I possibly plan Friday night dinner on Tuesday?!), and 2) I was afraid I'd lose the spontaneity of cooking based on my mood.&nbsp;
+I used to be intimidated by the idea of meal planning because 1) it involved making a plan (how could I possibly plan Friday night dinner on Tuesday?!) and 2) I was afraid I'd lose the spontaneity of cooking based on my mood.&nbsp;
 
 
 
@@ -151,7 +151,7 @@ If shopping at your regular supermarket, check out my tips to zero waste shoppin
 
 
 
-Zero waste shopping will naturally push you away from packaged, processed food which typically comes in unrecyclable containers and wrappers and toward whole, cleaner eating. You will find yourself buying more fresh foods without packaging and&nbsp;maybe findingalternatives to snacks you love. But there may just be things you don't want to live without- like your favorite packaged snack -&nbsp;&nbsp;and that's okay.&nbsp;
+Zero waste shopping will naturally push you away from packaged, processed food which typically comes in unrecyclable containers and wrappers and toward whole, cleaner eating. You will find yourself buying more fresh foods without packaging and&nbsp;maybe finding alternatives to snacks you love. But there may just be things you don't want to live without- like your favorite packaged snack -&nbsp;&nbsp;and that's okay.&nbsp;
 
 
 

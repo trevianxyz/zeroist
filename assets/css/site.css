@@ -721,12 +721,10 @@ img.blogroll-img {
 }
 
 img.post-page-img {
-  width: 200%;
+  width: 100%;
   margin-left: auto;
   margin-right: auto;
   display: block;
-  margin-left: -120px;
-}
-
+  }
 
 }
