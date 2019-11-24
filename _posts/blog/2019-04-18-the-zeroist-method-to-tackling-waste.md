@@ -4,7 +4,7 @@ title: "Get Started: the Zeroist Method"
 date: "2019-04-18"
 exclude: true
 tags:
-  - "The Zeroist Method"
+  - "Zeroist Method"
   - "Getting Started"
 image: /assets/images/2019-04-18-the-zeroist-method-to-tackling-waste-zerowaste_569.jpg
 headline: |

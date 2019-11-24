@@ -5,7 +5,7 @@ date: "2019-06-11"
 tags:
   - "step6"
   - "steps"
-  - "The Zeroist Method"
+  - "Zeroist Method"
 permalink: /principles-for-future-purchases
 image: /assets/img/steps/beyond-method.jpg
 exclude: true

@@ -5,7 +5,7 @@ date: "2019-06-11"
 tags:
   - "step2"
   - "steps"
-  - "The Zeroist Method"
+  - "Zeroist Method"
 permalink: /step-2-the-kitchen-swap-format
 image: /assets/img/steps/step2.jpg
 headline: |

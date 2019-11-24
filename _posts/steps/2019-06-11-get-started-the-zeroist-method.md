@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Get Started: the Zeroist Method	"
+title: "Get Started: Zeroist Method	"
 date: "2019-06-11"
 exclude: true
 tags:
