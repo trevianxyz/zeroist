@@ -195,6 +195,10 @@ a.hyperlink {
   color: #747d8c;
 }
 
+navbar .li {
+  font-family: 'Montserrat', sans-serif;
+}
+
 /* MODAL */
 
 div.store-address, a.store-address {
