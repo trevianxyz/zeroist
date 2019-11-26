@@ -288,3 +288,15 @@ markers:
     desc: "Ekoplaza is the pioneering, 100% organic Dutch grocery store who made headlines for launching the world’s first plastic-free pop-up store at their location in West in 2018. The experiment was a success, and now plastic-free items are available across all Ekoplaza stores. Aside from its mostly package-free produce, Ekoplaza has a good selection of items in jars with metal tops like yogurts, soups and peanut butter, which you would not be able to find plastic-free at most other grocers. Some Ekoplaza locations even have a bulk aisle so bring your own bag and get grains, nuts and chocolate-covered goodies package-free. There’s still a long way to go for Ekoplaza – and all the big grocers – in reducing packaging waste, but these guys are definitely off to a great start."
     url: "/ekoplaza"
     featured: true
+  - lat: 52.3528457
+    lng: 4.8878698
+    img: '/assets/img/map-ams/dillekamille.jpg'
+    name: "Dille & Kamille"
+    type: "Kitchen & Gear"
+    index: 'kitchenGear'
+    desc: "Ever wonder how the Dutch achieve that stylishly natural look in their homes? Look no further than Dille & Kamille, a gorgeous oasis in the Jordaan district not far from Central Station. Specialising in goods for the kitchen, bath, and garden, almost everything here is made from glass, wood, or natural fibres. While not necessarily a zero-waste destination, you can find here lots of useful items to help you reduce, such as wooden dish brushes, mason jars, reusable coffee filters and natural soap bars. They even have a specific ‘plastic-free living’ section on their website to help you get inspired, as well as the ‘Rescued’ webshop featuring upcycled items made by social entrepreneurs. Dille & Kamille have got the balance between ethics and aesthetics spot on; so it’s no wonder their eponymous tote bags can be spotted hanging from fashionable shoulders all around town."
+    url: "/dille-kamille"
+    featured: true
+    address: 'Ceintuurbaan 81-H, 1072EW Amsterdam'
+    google-map-embed: |
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.9691009091816!2d4.887875115801239!3d52.35284567978296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c609a688690e7f%3A0x91e3e00960193711!2sDille%20%26%20Kamille!5e0!3m2!1sen!2sus!4v1574765118150!5m2!1sen!2sus" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
