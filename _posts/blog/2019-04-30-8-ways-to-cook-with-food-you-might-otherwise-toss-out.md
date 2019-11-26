@@ -52,7 +52,7 @@ Did you know that a potato cooked with skin can have 175% more&nbsp;vitamin C th
 
 <img class="blogpost-image rounded" src="{{ site.baseurl }}/assets/img/tips-swaps/8WaysCook2.png">
 
-The same seems to go for citrus: the peels are actually more nutrient dense than the meat. Zest citrus peels before you eat the fruit, and freeze the zest for mixing into salad dressings, on pasta, or whenever a recipe calls for it. You can also use citrus peels to make super simple [non-toxic all purpose cleaner](/how-to-make-non-toxic-all-purpose-cleaner). The peels of citrus create millions of pounds of trash each year - let's not let them go to waste!
+The same seems to go for citrus: the peels are actually more nutrient dense than the meat. Zest citrus peels before you eat the fruit, and freeze the zest for mixing into salad dressings, on pasta, or whenever a recipe calls for it. You can also use citrus peels to make super simple [non-toxic all purpose cleaner](/2019-04-18-how-to-make-non-toxic-all-purpose-cleaner). The peels of citrus create millions of pounds of trash each year - let's not let them go to waste!
 
 ##### _3. Use stale bread for crumbs and croutons._
 
