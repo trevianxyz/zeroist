@@ -1,8 +1,8 @@
 title: Zeroish Living
 description:
 
-url: ""
-baseurl: "https://zeroishliving.com"
+baseurl: ""
+url: "https://zeroishliving.com"
 
 mapbox:
   token: 'pk.eyJ1IjoibWp6ZXJvaXN0IiwiYSI6ImNqemJxaXlkdzAwaDEzbG8zMWR6bWx1N20ifQ.315fGBLAIDL0mbw7KjW5YQ'
