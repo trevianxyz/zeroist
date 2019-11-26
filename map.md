@@ -14,7 +14,9 @@ permalink: /map
 
 <div class="d-flex flex-column">
 
-<p class="text-center">Here’s some of my favorite sustainable, plastic-free and package-free stores in Amsterdam. Have a suggestion? Send me a message via [@zeroishliving](https://www.instagram.com/zeroist_/) on Instagram.</p>
+<p class="text-center">Here’s some of my favorite sustainable, plastic-free and package-free stores in Amsterdam. Have a suggestion?
+    {% include signup-insta.html %}
+</p>
     <div class="card-group flex-wrap">
       {% for store in site.data.locations.markers limit:4 %}
         <div class="col-12 col-md-3 p-0">
