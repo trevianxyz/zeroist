@@ -1,8 +1,8 @@
-title: thezeroist
+title: Zeroish Living
 description:
 
 url: ""
-baseurl: "https://trevianxyz.github.io/zeroist"
+baseurl: "https://zeroishliving.com"
 
 mapbox:
   token: 'pk.eyJ1IjoibWp6ZXJvaXN0IiwiYSI6ImNqemJxaXlkdzAwaDEzbG8zMWR6bWx1N20ifQ.315fGBLAIDL0mbw7KjW5YQ'
@@ -10,7 +10,7 @@ mapbox:
 # GitHub information
 # This is used for adding an edit this page link to the footer
 github_info:
-  organization: thezeroist
+  organization: Zeroish Living
   repository: zeroist
   default_branch: master
 
