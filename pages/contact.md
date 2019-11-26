@@ -14,7 +14,7 @@ img:
     <p class="p-3">
     Have questions, comments, tips, collaborations, or just want to nerd out on planet saving ideas? I’d love to connect!
 
-    Sign up for my <a href="#mailchimp">newsletter</a> or send me a message via <a href="https://www.instagram.com/zeroishliving">@zeroishliving</a> on Instagram.
+    {% include signup-insta.html %}
     </p>
   </div>
 </div>
