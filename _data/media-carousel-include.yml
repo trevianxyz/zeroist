@@ -22,7 +22,7 @@ blogs:
   - title: "Simple Swaps for Kids"
     image: "assets/images/kids-swaps.jpg"
     action:
-      url: "/simple-zero-waste-swaps-for-kids"
+      url: "/kids"
       title: "Read More"
   - title: "5 Ways to Store Food Without Plastic"
     image: "assets/images/5-waysfood-storage-resized.jpg"
