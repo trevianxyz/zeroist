@@ -7,6 +7,7 @@ tags:
 image: /assets/images/2019-04-18-5-ingredient-banana-bread-banana-bread-1-1160x774.jpg
 headline: |
   Don't let those brown, overripe bananas go to waste. They're healthier and great for baking.
+permalink: /ingredient-banana-bread
 ---
 
 

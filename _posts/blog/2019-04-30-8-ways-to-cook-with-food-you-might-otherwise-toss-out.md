@@ -73,7 +73,7 @@ are the key ingredients in vegetable stock. So, when you're chopping vegetables 
 
 ##### _6. Use overripe bananas for baking or ice cream_
 
- Ripe bananas have more nutrition and natural sugars than their yellow counterparts, making them superior for baking! My go-to for ripe bananas is banana bread, but you can also freeze and blend for vegan ice cream, and add to pancake batter. Check out my [super simple banana bread recipe](http://thezeroist.com/food-shopping/5-ingredient-banana-bread/) for using up ripe bananas. Banana ice cream takes less than 75 seconds to make: just put a frozen banana in a blender until it looks like the real thing. Add nothing more and serve. My three year old nephew loves this healthy "ice cream" treat!
+ Ripe bananas have more nutrition and natural sugars than their yellow counterparts, making them superior for baking! My go-to for ripe bananas is banana bread, but you can also freeze and blend for vegan ice cream, and add to pancake batter. Check out my [super simple banana bread recipe](/ingredient-banana-bread) for using up ripe bananas. Banana ice cream takes less than 75 seconds to make: just put a frozen banana in a blender until it looks like the real thing. Add nothing more and serve. My three year old nephew loves this healthy "ice cream" treat!
 
 ##### _7. Use the leaves and stems_
 
