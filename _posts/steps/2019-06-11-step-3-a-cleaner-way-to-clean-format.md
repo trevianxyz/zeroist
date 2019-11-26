@@ -5,7 +5,6 @@ date: "2019-06-11"
 tags:
   - "DIY"
   - "sustainable living"
-  - "Zeroist Method"
   - "steps"
   - "step3"
 exclude: true

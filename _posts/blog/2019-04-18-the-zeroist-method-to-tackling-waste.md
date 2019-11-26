@@ -1,10 +1,9 @@
 ---
 layout: "post"
-title: "Get Started: the Zeroist Method"
+title: "Get Started: the Zeroish Living Method"
 date: "2019-04-18"
 exclude: true
 tags:
-  - "Zeroist Method"
   - "Getting Started"
 image: /assets/images/2019-04-18-the-zeroist-method-to-tackling-waste-zerowaste_569.jpg
 headline: |
