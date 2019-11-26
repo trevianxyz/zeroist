@@ -1,11 +1,11 @@
 ---
-title: About the Zero Waste Movement
+title: About Zeroish Living
 layout: page
 permalink: /about-zero-waste-movement
 img:
 ---
 
-## A zero waste lifestyle aims to drastically reduce waste, particularly single-use plastic. Zero waste isn’t about being perfect. It’s about doing lots of little things as consistently as you can.
+## Zeroish Living helps you to drastically reduce waste, particularly single-use plastic. Zeroish Living isn’t about being perfect. It’s about doing lots of little things as consistently as you can.
 
 As a sustainability consultant, I learned that the standard corporate definition of zero waste is “95% diversion of waste from landfill”. So, big companies included, zero waste is not about being perfect or fitting a year’s trash into a jar. It’s nearly impossible to live and make literally no waste. Instead, zero waste is about trying to reduce waste as much as possible and making small, consistent lifestyle changes that make a big impact.
 

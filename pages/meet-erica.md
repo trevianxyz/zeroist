@@ -19,7 +19,7 @@ permalink: /meet-erica
 <br>
 </div>
 <div class="col-sm-12 p-3">
-<h3>Zeroist is the guide I wish I had when I got started. It includes:</h3>
+<h3>Zeroish Livingis the guide I wish I had when I got started. It includes:</h3>
 <br>
 
 <li> <strong> A simple method to tackling unnecessary waste</strong> starting with the easiest swaps first and moving toward harder stuff as you build momentum and gain confidence. </li>
