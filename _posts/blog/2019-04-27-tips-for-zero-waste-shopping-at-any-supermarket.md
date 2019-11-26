@@ -66,7 +66,7 @@ If your supermarket has a fresh bakery section, toss rolls or pastries straight 
 
 ##### _7. Make it yourself!_
 
-Some things are simple to make yourself, so give it a try. Of course, we won't all have the time or desire to make everything from scratch but doing it for even a few things but can really help reduce waste. I also make my own [toothpaste](/simple-effective-homemade-toothpaste-recipe/)&nbsp;and&nbsp;[multipurpose&nbsp;cleaner](/how-to-make-non-toxic-all-purpose-cleaner/), waste free. &nbsp;When I make things like cookies from scratch (because they are harder to find without plastic packaging) to cut the work I make a big batch and save extra in the freezer for next time.
+Some things are simple to make yourself, so give it a try. Of course, we won't all have the time or desire to make everything from scratch but doing it for even a few things but can really help reduce waste. I also make my own [toothpaste](/simple-effective-homemade-toothpaste-recipe)&nbsp;and&nbsp;[multipurpose&nbsp;cleaner](/how-to-make-non-toxic-cleaner), waste free. &nbsp;When I make things like cookies from scratch (because they are harder to find without plastic packaging) to cut the work I make a big batch and save extra in the freezer for next time.
 
 If you're getting started, challenge yourself to make a few zero or low waste meals per week using the above tips. You'll see how easy a few plastic-free meals can be!
 
