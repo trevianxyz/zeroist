@@ -635,6 +635,7 @@ span.x-close {
 .carousel-caption {
     top: 20px !important;
     font-size: 1.5rem;
+    padding-top: 75px !important;
   }
 
 .carousel-caption-header {
