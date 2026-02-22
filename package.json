@@ -13,7 +13,7 @@
     "instafeed.js": "^1.4.1",
     "jquery": "^3.4.1",
     "slick-carousel": "^1.8.1",
-    "uswds": "^1.6.0"
+    "uswds": "^2.14.0"
   },
   "devDependencies": {
     "cached-path-relative": "^1.0.2"
